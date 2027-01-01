@@ -1,0 +1,47 @@
+{
+ "about": "Duskwood, Alliance.",
+ "steps": {
+  "174:do:1": {
+   "text": "Look to the Stars: a Bronze Tube is made by engineers. Herble Baubbletump in Darkshire sells one now and then, or buy it at the Auction House",
+   "made": true,
+   "why": "The arrow pointed far from the data. A crafted or vendor item; its loot spots are stray drops. The arrow went to Stormwind's auction house. A seller stands in Darkshire itself.",
+   "pos": [
+    1431,
+    78.0,
+    48.3
+   ]
+  },
+  "79362:accept": {
+   "pos": [
+    1431,
+    77.7,
+    33.2
+   ],
+   "why": "Grant's Shield is not handed out by anyone; it starts from the item of that name, which Lost Knights drop all over Duskwood. The data's middle spot is across the zone; this pack is the one nearest Darkshire, where the route stands."
+  },
+  "96137:accept": {
+   "pos": [
+    1431,
+    67.8,
+    31.7
+   ],
+   "why": "Ira's Dagger is not handed out by anyone; it starts from the item of that name, which Lost Stalkers drop all over Duskwood. The data's middle spot is across the zone; this pack is the one nearest Darkshire, where the route stands."
+  },
+  "79363:accept": {
+   "pos": [
+    1431,
+    74.9,
+    53.9
+   ],
+   "why": "Silvia's Sword is not handed out by anyone; it starts from the item of that name, which Lost Defenders drop all over Duskwood. The data's middle spot is across the zone; this pack is the one nearest Darkshire, where the route stands."
+  },
+  "96138:accept": {
+   "pos": [
+    1431,
+    62.5,
+    65.8
+   ],
+   "why": "Merrick's Bow is not handed out by anyone; it starts from the item of that name, which Lost Watchers drop all over Duskwood. The data's middle spot is across the zone; this pack is the one nearest Darkshire, where the route stands."
+  }
+ }
+}

@@ -1,0 +1,15 @@
+## Interface: 16001, 16002
+## Title: Embertrace Level 60
+## Notes: Part of Embertrace, so keep it ticked. The Level 60 page and what the card shows once the leveling is over. Loaded only for a level 60.
+## Author: Naki
+## Version: 0.50.410
+## X-License: GPL-3.0 (see LICENSE.txt and THIRD_PARTY.md)
+## LoadOnDemand: 1
+## Dependencies: NakisEmber
+
+Data.lua
+Sixty.lua
+Day.lua
+Learn.lua
+Card.lua
+Page.lua

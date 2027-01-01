@@ -1,0 +1,130 @@
+{
+ "_note": "A weekly check. (1) Lakota'mani, Owatanka, Washte Pawne start from what the beast drops; AllTheThings took its spots off them and a player's own spot in Ashenvale stood in for Owatanka's, so they keep the beasts' places in the Barrens. (2) Find the Gems is handed in at Talvash's Scrying Bowl, which you make with his phial wherever you stand: one player's spot in the Hall of Explorers is no place to send anybody, so it stays beside Talvash, who has the next part. (3) Dawn's Gambit opens after Betina Bigglezink (AllTheThings' source and vanilla), not after Leonid Barthalomew. (4) Aurel Goldleaf and Dukes of the Council can be picked up now, but AllTheThings notes that the cultist set and the crests they need do not drop in Forever, so they stay out until they can be finished. (5) A Little Help From My Friends is Ringo's walk to Marshal's Refuge: its place is where that walk leads, not the canteen AllTheThings names. (6) Ancient Spirit keeps the place it had (49.4,14.5): AllTheThings and forever-db put Arei there; pfQuest's giver spot is farther south. (7) The Torch of Retribution: you wait while Kalaran makes it, nobody to fight.",
+ "quests": {
+  "883": {
+   "start": [
+    "item:5099"
+   ],
+   "start_pos": [
+    [
+     1413,
+     47.6,
+     51.6
+    ]
+   ]
+  },
+  "884": {
+   "start": [
+    "item:5102"
+   ],
+   "start_pos": [
+    [
+     1413,
+     49.6,
+     59.6
+    ]
+   ]
+  },
+  "885": {
+   "start": [
+    "item:5103"
+   ],
+   "start_pos": [
+    [
+     1413,
+     44.8,
+     78.8
+    ]
+   ]
+  },
+  "2201": {
+   "end": [
+    "npc:6826",
+    "object:112877"
+   ],
+   "end_pos": [
+    [
+     1455,
+     36.1,
+     3.9
+    ]
+   ]
+  },
+  "2204": {
+   "start": [
+    "npc:6826",
+    "object:112877"
+   ],
+   "start_pos": [
+    [
+     1455,
+     36.1,
+     3.9
+    ]
+   ]
+  },
+  "4771": {
+   "pre": [
+    5531
+   ]
+  },
+  "8331": {
+   "set_aside": "endgame",
+   "flags": [
+    "foreverdb_only",
+    "vanilla_only"
+   ]
+  },
+  "8332": {
+   "set_aside": "endgame",
+   "flags": [
+    "foreverdb_only",
+    "vanilla_only"
+   ]
+  },
+  "4491": {
+   "objectives": [
+    {
+     "target": "area:0",
+     "area": [
+      [
+       1449,
+       43.7,
+       8.3
+      ]
+     ],
+     "source": "foreverdb"
+    }
+   ]
+  },
+  "4261": {
+   "objectives": [
+    {
+     "target": "area:0",
+     "area": [
+      [
+       1448,
+       49.4,
+       14.5
+      ]
+     ],
+     "source": "foreverdb"
+    }
+   ]
+  },
+  "3453": {
+   "objectives": [
+    {
+     "target": "npc:8479",
+     "kind": "talk",
+     "source": "foreverdb"
+    }
+   ]
+  }
+ },
+ "objects": {
+  "112877": {
+   "pos": []
+  }
+ }
+}

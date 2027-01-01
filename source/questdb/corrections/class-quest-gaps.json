@@ -1,0 +1,27 @@
+{
+ "_note": "Class quest QA: hand-in spots the data lacked. Divine Grace's own text names its taker (High Priestess Laurena in Stormwind); her spot is the recorder's. 98404: the Windborne druid chain's middle quest has no class in the data; 98341 before it and 98738 after it are Druid. 94373: the dwarf shaman's first Call of Earth does not wait for the quest of the same name from Ironforge (96243): that one only says to find Teo Hammerstorm, and Archaic Rune (98581) has already brought you to him.",
+ "quests": {
+  "94373": {
+   "pre": [
+    98581
+   ]
+  },
+  "94778": {
+   "end": [
+    "npc:376"
+   ],
+   "end_pos": [
+    [
+     1453,
+     49.5,
+     44.8
+    ]
+   ]
+  },
+  "98404": {
+   "classes": [
+    11
+   ]
+  }
+ }
+}

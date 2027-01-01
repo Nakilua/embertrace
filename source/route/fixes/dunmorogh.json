@@ -1,0 +1,13 @@
+{
+ "about": "Dun Morogh, dwarf and gnome.",
+ "steps": {
+  "96608:do:1": {
+   "pos": [
+    1426,
+    46.7,
+    53.8
+   ],
+   "why": "Sit by Eric Brighthammer's Basic Campfire (object 460003): QuestieDB's Forever object fix puts it at 46.68, 53.84."
+  }
+ }
+}

@@ -1,0 +1,17 @@
+## Interface: 16001, 16002
+## Title: Embertrace Professions
+## Notes: Part of Embertrace, so keep it ticked. Every recipe, where it comes from and the way from 1 to 300. Loaded only for a character with a crafting profession.
+## Author: Naki
+## Version: 0.50.410
+## X-License: GPL-3.0 (see LICENSE.txt and THIRD_PARTY.md)
+## LoadOnDemand: 1
+## Dependencies: NakisEmber
+
+Prof_Alchemy.lua
+Prof_Blacksmithing.lua
+Prof_Cooking.lua
+Prof_Enchanting.lua
+Prof_Engineering.lua
+Prof_FirstAid.lua
+Prof_Leatherworking.lua
+Prof_Tailoring.lua

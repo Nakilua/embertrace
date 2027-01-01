@@ -1,0 +1,37 @@
+-- Made by route/build_crossings.py from the client's own docks and timetables, as read by Shortest Path Forever
+-- (Cillian Berragan, GPL-3.0-or-later; see THIRD_PARTY.md). Do not edit by hand.
+-- { side, kind, at = where you board { map, x, y }, land = where you get off, to, name, secs = wait and ride,
+--   dock = the game's own pier, same = both ends on one land (a ride that only saves the walk) }
+local _, NR = ...
+NR.crossings = {
+	{ side = "Both", kind = "boat", at = { 1413, 63.71, 38.65 }, land = { 1434, 25.88, 73.05 }, to = "Booty Bay", name = "boat to Booty Bay", secs = 227, dock = true },
+	{ side = "Both", kind = "boat", at = { 1434, 25.88, 73.05 }, land = { 1413, 63.71, 38.65 }, to = "Ratchet", name = "boat to Ratchet", secs = 244, dock = true },
+	{ side = "Horde", kind = "zeppelin", at = { 1434, 31.35, 30.16 }, land = { 1411, 50.47, 12.69 }, to = "Orgrimmar", name = "zeppelin to Orgrimmar", secs = 203, dock = true },
+	{ side = "Horde", kind = "zeppelin", at = { 1411, 50.47, 12.69 }, land = { 1434, 31.35, 30.16 }, to = "Grom'gol", name = "zeppelin to Grom'gol", secs = 176, dock = true },
+	{ side = "Alliance", kind = "boat", at = { 1437, 4.92, 63.44 }, land = { 1445, 71.57, 56.42 }, to = "Theramore", name = "boat to Theramore", secs = 214, dock = true },
+	{ side = "Alliance", kind = "boat", at = { 1445, 71.57, 56.42 }, land = { 1437, 4.92, 63.44 }, to = "Menethil Harbor", name = "boat to Menethil Harbor", secs = 216, dock = true },
+	{ side = "Alliance", kind = "boat", at = { 1438, 54.83, 96.82 }, land = { 1439, 33.18, 39.99 }, to = "Auberdine", name = "boat to Auberdine", secs = 208, dock = true },
+	{ side = "Alliance", kind = "boat", at = { 1439, 33.18, 39.99 }, land = { 1438, 54.83, 96.82 }, to = "Rut'theran Village", name = "boat to Rut'theran Village", secs = 196, dock = true },
+	{ side = "Alliance", kind = "boat", at = { 1437, 4.53, 57.09 }, land = { 1439, 32.33, 43.82 }, to = "Auberdine", name = "boat to Auberdine", secs = 190, dock = true },
+	{ side = "Alliance", kind = "boat", at = { 1439, 32.33, 43.82 }, land = { 1437, 4.53, 57.09 }, to = "Menethil Harbor", name = "boat to Menethil Harbor", secs = 173, dock = true },
+	{ side = "Horde", kind = "zeppelin", at = { 1434, 31.48, 29.10 }, land = { 1420, 61.92, 58.92 }, to = "Undercity", name = "zeppelin to Undercity", secs = 229, dock = true, same = true },
+	{ side = "Horde", kind = "zeppelin", at = { 1420, 61.92, 58.92 }, land = { 1434, 31.48, 29.10 }, to = "Grom'gol", name = "zeppelin to Grom'gol", secs = 208, dock = true, same = true },
+	{ side = "Horde", kind = "zeppelin", at = { 1411, 50.98, 13.91 }, land = { 1420, 60.64, 58.92 }, to = "Undercity", name = "zeppelin to Undercity", secs = 254, dock = true },
+	{ side = "Horde", kind = "zeppelin", at = { 1420, 60.64, 58.92 }, land = { 1411, 50.98, 13.91 }, to = "Orgrimmar", name = "zeppelin to Orgrimmar", secs = 229, dock = true },
+	{ side = "Alliance", kind = "boat", at = { 1444, 31.05, 39.72 }, land = { 1444, 43.31, 42.81 }, to = "the Forgotten Coast", name = "boat to the Forgotten Coast", secs = 164, dock = true, same = true },
+	{ side = "Alliance", kind = "boat", at = { 1444, 43.31, 42.81 }, land = { 1444, 31.05, 39.72 }, to = "Feathermoon Stronghold", name = "boat to Feathermoon Stronghold", secs = 241, dock = true, same = true },
+	{ side = "Alliance", kind = "boat", at = { 1437, 4.53, 57.09 }, land = { 1424, 50.62, 69.68 }, to = "Southshore", name = "boat to Southshore", secs = 329, dock = true, same = true },
+	{ side = "Alliance", kind = "boat", at = { 1424, 50.62, 69.68 }, land = { 1437, 4.53, 57.09 }, to = "Menethil Harbor", name = "boat to Menethil Harbor", secs = 411, dock = true, same = true },
+	{ side = "Alliance", kind = "boat", at = { 1424, 50.62, 69.68 }, land = { 1439, 32.33, 43.82 }, to = "Auberdine", name = "boat to Auberdine", secs = 271, dock = true },
+	{ side = "Alliance", kind = "boat", at = { 1439, 32.33, 43.82 }, land = { 1424, 50.62, 69.68 }, to = "Southshore", name = "boat to Southshore", secs = 468, dock = true },
+	{ side = "Both", kind = "boat", at = { 1446, 68.41, 22.92 }, land = { 2548, 80.40, 54.44 }, to = "Riverglades", name = "boat to Riverglades", secs = 159, dock = true },
+	{ side = "Both", kind = "boat", at = { 2548, 80.40, 54.44 }, land = { 1446, 68.41, 22.92 }, to = "Steamwheedle Port", name = "boat to Steamwheedle Port", secs = 157, dock = true },
+	{ side = "Alliance", kind = "zeppelin", at = { 1416, 12.77, 51.57 }, land = { 2521, 65.83, 83.53 }, to = "Zephras Isle", name = "zeppelin to Zephras Isle", secs = 232, dock = true },
+	{ side = "Alliance", kind = "zeppelin", at = { 2521, 65.83, 83.53 }, land = { 1416, 12.77, 51.57 }, to = "Alterac", name = "zeppelin to Alterac", secs = 255, dock = true },
+	{ side = "Horde", kind = "zeppelin", at = { 1412, 34.27, 25.81 }, land = { 2521, 57.82, 80.74 }, to = "Zephras Isle", name = "zeppelin to Zephras Isle", secs = 205, dock = true },
+	{ side = "Horde", kind = "zeppelin", at = { 2521, 57.82, 80.74 }, land = { 1412, 34.27, 25.81 }, to = "Mulgore", name = "zeppelin to Mulgore", secs = 270, dock = true },
+	{ side = "Alliance", kind = "boat", at = { 1439, 30.63, 41.08 }, land = { 1453, 22.42, 57.05 }, to = "Stormwind", name = "boat to Stormwind", secs = 138, dock = true },
+	{ side = "Alliance", kind = "boat", at = { 1453, 22.42, 57.05 }, land = { 1439, 30.63, 41.08 }, to = "Auberdine", name = "boat to Auberdine", secs = 131, dock = true },
+	{ side = "Alliance", kind = "tram", at = { 1453, 69.58, 30.27 }, land = { 1455, 78.03, 51.38 }, to = "Ironforge", name = "tram to Ironforge", secs = 150, dock = true, same = true },
+	{ side = "Alliance", kind = "tram", at = { 1455, 78.03, 51.38 }, land = { 1453, 69.58, 30.27 }, to = "Stormwind", name = "tram to Stormwind", secs = 150, dock = true, same = true },
+}

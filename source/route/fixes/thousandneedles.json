@@ -1,0 +1,31 @@
+{
+ "about": "Thousand Needles, Horde.",
+ "add": {
+  "96259": "Defending the Dead: the level 29 quests at Skywatcher Plateau, just outside Thunder Bluff. Filed under Mulgore (levels 1 to 12), so no route's level range took them; Thousand Needles already sends you to Thunder Bluff at this level. The data lets orcs, undead, trolls and Skyborne take it.",
+  "96241": "Talkin' bout Toxins, Mon: same plateau, same reason as Defending the Dead.",
+  "96260": "Stronger than Steel: same plateau, same reason as Defending the Dead.",
+  "96261": "The Broodmother: follows Defending the Dead.",
+  "96294": "A Darker Truth: the letter Broodmother Valraxx carries, handed in at the plateau."
+ },
+ "steps": {
+  "5151:do:1": {
+   "text": "Hypercapacitor Gizmo: use the Panther Cage Key from Wizlo on the cage just north, grab the Gizmo, then beat the Enraged Panther (elite)",
+   "why": "the quest hands you the Panther Cage Key (cMaNGOS SrcItem 12942); the Gizmo is in the cage at 22.8,24.6."
+  }
+ },
+ "wait": {
+  "96294": [
+   96261
+  ]
+ },
+ "pace": {
+  "4767": [
+   1,
+   "kept on the pace it had before the newer quests went in: they raised this zone's usual pay, and adding quests must not take one away"
+  ],
+  "1112": [
+   3,
+   "pays about 60% of this zone's usual XP for its time"
+  ]
+ }
+}

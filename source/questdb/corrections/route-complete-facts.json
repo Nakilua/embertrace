@@ -1,0 +1,106 @@
+{
+ "_note": "From the route completeness check. Shadowy Assassin (2434) stands nowhere: it comes beside Magistrate Maleb in Southshore when Foreboding Plans is handed in, and drops Assassin's Contract (cMaNGOS creature_loot_template 3668 at 100%), so its spot is Maleb's and the quest follows Foreboding Plans (510). Ship Schedule (9250) comes out of a Pirate's Footlocker (cMaNGOS item_loot_template 9276, 15%), which the Southsea pirates drop (6%): about 0.9% a pirate. Fishin' Time: Catherine Leland in Stormwind sells both the Nightcrawlers and the Shiny Bauble (vendor rows already in items.json). Wrong-side dungeon quests: In Search of Thaelrid and Important Heirlooms are given in Darnassus and Ironforge (Alliance); Tabetha's Task by the Undercity, Orgrimmar and Thunder Bluff mage trainers (Horde; taken back: AllTheThings names Ironforge's and Stormwind's too, so it is both sides'). Skyborne riding: Learning to Ride and An Epic Ride at Genn Fairweather are for both Skyborne races, and Swift as the Wind and Your First Riding Galestrider have no twin for race 95, so both races take them (inferred from the sister quests; a Recorder pickup by an Alliance Skyborne would settle it). Bodley's Unfortunate Fate for the Alliance is Deliana's in Ironforge (pfQuest, cMaNGOS), not Mokvar's in Orgrimmar, and the Horde's An Imp's Request is handed out by the Horde's warlock trainers, not the one in Stormwind. A Donation of Silk for the Windshapers (99197) was set aside because AllTheThings does not list it, but the game has it: it is in the client's own quest table (QuestV2, build 1.60.1.71542) right between the wool and the mageweave, and the Runecloth one asks for it.",
+ "npcs": {
+  "2434": {
+   "pos": [
+    [
+     1424,
+     48.2,
+     59.3
+    ]
+   ]
+  }
+ },
+ "items": {
+  "9250": {
+   "sources": {
+    "npc:7855": 0.9,
+    "npc:7856": 0.9,
+    "npc:7857": 0.9,
+    "npc:7858": 0.9
+   }
+  }
+ },
+ "quests": {
+  "522": {
+   "pre": [
+    510
+   ]
+  },
+  "95065": {
+   "objectives": [
+    {
+     "target": "item:6529",
+     "from": [
+      "npc:5494"
+     ],
+     "source": "server",
+     "need": 1,
+     "log": "item"
+    },
+    {
+     "target": "item:6530",
+     "from": [
+      "npc:5494"
+     ],
+     "source": "server",
+     "need": 3,
+     "log": "item"
+    }
+   ]
+  },
+  "1198": {
+   "faction": "A"
+  },
+  "96403": {
+   "faction": "A"
+  },
+  "99203": {
+   "races": [
+    95,
+    96
+   ],
+   "faction": "B"
+  },
+  "96996": {
+   "races": [
+    95,
+    96
+   ],
+   "faction": "B"
+  },
+  "8960": {
+   "start": [
+    "npc:16013",
+    "npc:230319"
+   ],
+   "start_pos": [
+    [
+     1455,
+     43.5,
+     52.6
+    ]
+   ]
+  },
+  "8419": {
+   "start": [
+    "npc:3326",
+    "npc:4563"
+   ],
+   "start_pos": [
+    [
+     1454,
+     48.3,
+     45.9
+    ]
+   ]
+  },
+  "99197": {
+   "flags": [
+    "new_in_forever"
+   ],
+   "set_aside": null,
+   "in_client": true
+  }
+ }
+}

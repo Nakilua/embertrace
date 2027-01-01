@@ -1,0 +1,10 @@
+<Bindings>
+	<Binding name="NAKISROAD_NEXT" header="NAKISROAD" category="ADDONS">NakisRoad_Next()</Binding>
+	<Binding name="NAKISROAD_BACK" category="ADDONS">NakisRoad_Back()</Binding>
+	<Binding name="NAKISROAD_CONFIG" category="ADDONS">NakisRoad_Config()</Binding>
+	<Binding name="NAKISROAD_HIDEALL" category="ADDONS">NakisRoad_HideAll()</Binding>
+	<Binding name="CLICK NakisRoadItemButton:LeftButton" category="ADDONS"/>
+	<Binding name="CLICK NakisRoadTargetButton:LeftButton" category="ADDONS"/>
+	<Binding name="CLICK NakisRoadFishButton:LeftButton" category="ADDONS"/>
+	<Binding name="NAKISROAD_FISHING" category="ADDONS">NakisRoad_FishingJournal()</Binding>
+</Bindings>

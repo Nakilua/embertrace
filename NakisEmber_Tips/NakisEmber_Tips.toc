@@ -1,0 +1,11 @@
+## Interface: 16001, 16002
+## Title: Embertrace Tooltips
+## Notes: Part of Embertrace, so keep it ticked. What a tooltip can tell you: where a thing comes from, what your crafts make of it, who sells and who teaches. Loaded the first time you hover something.
+## Author: Naki
+## Version: 0.50.410
+## X-License: GPL-3.0 (see LICENSE.txt and THIRD_PARTY.md)
+## LoadOnDemand: 1
+## Dependencies: NakisEmber
+
+Facts.lua
+Say.lua

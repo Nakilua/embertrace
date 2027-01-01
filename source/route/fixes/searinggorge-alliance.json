@@ -1,0 +1,9 @@
+{
+ "about": "Searing Gorge, Alliance.",
+ "steps": {
+  "3181:accept": {
+   "text": "Accept The Horn of the Beast: kill Margol the Rager for it. He walks a long path through the gorge, so look along it",
+   "why": "After The Runed Scroll: Margol drops the horn and walks a waypoint path (cMaNGOS creature 6825, MovementType 2), so his spawn spot alone can be empty."
+  }
+ }
+}

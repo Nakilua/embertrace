@@ -1,0 +1,13262 @@
+[
+ {
+  "c": 0,
+  "gx": 224,
+  "gy": 1030,
+  "level": 0,
+  "what": "height",
+  "from": 21.0,
+  "to": 11.4,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 225,
+  "gy": 1026,
+  "level": 0,
+  "what": "height",
+  "from": 21.0,
+  "to": 15.1,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 231,
+  "gy": 1000,
+  "level": 0,
+  "what": "height",
+  "from": 12.0,
+  "to": 21.6,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 236,
+  "gy": 1001,
+  "level": 0,
+  "what": "height",
+  "from": 9.0,
+  "to": 4.0,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 253,
+  "gy": 1000,
+  "level": 0,
+  "what": "height",
+  "from": 45.0,
+  "to": 40.7,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 253,
+  "gy": 1006,
+  "level": 0,
+  "what": "height",
+  "from": 33.0,
+  "to": 19.9,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 407,
+  "gy": 809,
+  "level": 0,
+  "what": "height",
+  "from": 105.0,
+  "to": 96.3,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 411,
+  "gy": 823,
+  "level": 0,
+  "what": "height",
+  "from": 63.0,
+  "to": 67.9,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 413,
+  "gy": 814,
+  "level": 0,
+  "what": "height",
+  "from": 99.0,
+  "to": 94.8,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 423,
+  "gy": 827,
+  "level": 0,
+  "what": "height",
+  "from": 57.0,
+  "to": 52.8,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 539,
+  "gy": 975,
+  "level": 0,
+  "what": "height",
+  "from": 33.0,
+  "to": 28.3,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 540,
+  "gy": 977,
+  "level": 0,
+  "what": "height",
+  "from": 36.0,
+  "to": 29.5,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 541,
+  "gy": 978,
+  "level": 0,
+  "what": "height",
+  "from": 42.0,
+  "to": 34.6,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 582,
+  "gy": 896,
+  "level": 0,
+  "what": "height",
+  "from": 63.0,
+  "to": 52.7,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 582,
+  "gy": 904,
+  "level": 0,
+  "what": "height",
+  "from": 60.0,
+  "to": 50.9,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 582,
+  "gy": 907,
+  "level": 0,
+  "what": "height",
+  "from": 63.0,
+  "to": 52.0,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 584,
+  "gy": 907,
+  "level": 0,
+  "what": "height",
+  "from": 60.0,
+  "to": 50.7,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 586,
+  "gy": 904,
+  "level": 0,
+  "what": "height",
+  "from": 96.0,
+  "to": 87.5,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 587,
+  "gy": 888,
+  "level": 0,
+  "what": "height",
+  "from": 57.0,
+  "to": 50.2,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 588,
+  "gy": 889,
+  "level": 0,
+  "what": "height",
+  "from": 54.0,
+  "to": 49.4,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 588,
+  "gy": 890,
+  "level": 0,
+  "what": "height",
+  "from": 51.0,
+  "to": 65.4,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 590,
+  "gy": 906,
+  "level": 0,
+  "what": "height",
+  "from": 102.0,
+  "to": 94.4,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 590,
+  "gy": 907,
+  "level": 0,
+  "what": "height",
+  "from": 99.0,
+  "to": 91.2,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 591,
+  "gy": 894,
+  "level": 0,
+  "what": "height",
+  "from": 75.0,
+  "to": 65.9,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 592,
+  "gy": 894,
+  "level": 0,
+  "what": "height",
+  "from": 75.0,
+  "to": 66.3,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 594,
+  "gy": 893,
+  "level": 0,
+  "what": "height",
+  "from": 72.0,
+  "to": 63.4,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 594,
+  "gy": 896,
+  "level": 0,
+  "what": "height",
+  "from": 93.0,
+  "to": 71.9,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 594,
+  "gy": 897,
+  "level": 0,
+  "what": "height",
+  "from": 96.0,
+  "to": 86.0,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 596,
+  "gy": 894,
+  "level": 0,
+  "what": "height",
+  "from": 63.0,
+  "to": 68.9,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 597,
+  "gy": 903,
+  "level": 0,
+  "what": "height",
+  "from": 114.0,
+  "to": 105.4,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 598,
+  "gy": 895,
+  "level": 0,
+  "what": "height",
+  "from": 75.0,
+  "to": 67.8,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 599,
+  "gy": 893,
+  "level": 0,
+  "what": "height",
+  "from": 63.0,
+  "to": 55.9,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 600,
+  "gy": 899,
+  "level": 0,
+  "what": "height",
+  "from": 87.0,
+  "to": 82.4,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 601,
+  "gy": 899,
+  "level": 0,
+  "what": "height",
+  "from": 87.0,
+  "to": 82.5,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 602,
+  "gy": 899,
+  "level": 0,
+  "what": "height",
+  "from": 87.0,
+  "to": 82.5,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1176,
+  "gy": 784,
+  "level": 0,
+  "what": "height",
+  "from": 261.0,
+  "to": 253.3,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1176,
+  "gy": 786,
+  "level": 0,
+  "what": "height",
+  "from": 258.0,
+  "to": 252.9,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1181,
+  "gy": 796,
+  "level": 0,
+  "what": "height",
+  "from": 279.0,
+  "to": 273.6,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1182,
+  "gy": 784,
+  "level": 0,
+  "what": "height",
+  "from": 288.0,
+  "to": 280.8,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1183,
+  "gy": 795,
+  "level": 0,
+  "what": "height",
+  "from": 285.0,
+  "to": 276.0,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1184,
+  "gy": 796,
+  "level": 0,
+  "what": "height",
+  "from": 288.0,
+  "to": 281.3,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 2294,
+  "gy": 625,
+  "level": 0,
+  "what": "height",
+  "from": 84.0,
+  "to": 88.7,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 2295,
+  "gy": 624,
+  "level": 0,
+  "what": "height",
+  "from": 81.0,
+  "to": 85.7,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 2297,
+  "gy": 630,
+  "level": 0,
+  "what": "height",
+  "from": 81.0,
+  "to": 86.3,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 2298,
+  "gy": 633,
+  "level": 0,
+  "what": "height",
+  "from": 69.0,
+  "to": 74.5,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 2300,
+  "gy": 630,
+  "level": 0,
+  "what": "height",
+  "from": 75.0,
+  "to": 69.2,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 2302,
+  "gy": 640,
+  "level": 0,
+  "what": "height",
+  "from": 87.0,
+  "to": 81.8,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 2304,
+  "gy": 642,
+  "level": 0,
+  "what": "height",
+  "from": 93.0,
+  "to": 87.5,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 221,
+  "gy": 1030,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 16,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 221,
+  "gy": 1031,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 1,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 221,
+  "gy": 1032,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 32,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 222,
+  "gy": 1027,
+  "level": 0,
+  "what": "walls",
+  "from": 168,
+  "to": 32,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 222,
+  "gy": 1030,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 20,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 222,
+  "gy": 1031,
+  "level": 0,
+  "what": "walls",
+  "from": 49,
+  "to": 254,
+  "why": "too steep or walled+open"
+ },
+ {
+  "c": 0,
+  "gx": 222,
+  "gy": 1032,
+  "level": 0,
+  "what": "walls",
+  "from": 32,
+  "to": 40,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 223,
+  "gy": 1026,
+  "level": 0,
+  "what": "walls",
+  "from": 154,
+  "to": 138,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 223,
+  "gy": 1027,
+  "level": 0,
+  "what": "walls",
+  "from": 136,
+  "to": 128,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 223,
+  "gy": 1030,
+  "level": 0,
+  "what": "walls",
+  "from": 194,
+  "to": 198,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 223,
+  "gy": 1031,
+  "level": 0,
+  "what": "walls",
+  "from": 66,
+  "to": 253,
+  "why": "too steep or walled+open"
+ },
+ {
+  "c": 0,
+  "gx": 223,
+  "gy": 1032,
+  "level": 0,
+  "what": "walls",
+  "from": 128,
+  "to": 136,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 224,
+  "gy": 1025,
+  "level": 0,
+  "what": "walls",
+  "from": 194,
+  "to": 130,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 224,
+  "gy": 1026,
+  "level": 0,
+  "what": "walls",
+  "from": 130,
+  "to": 128,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 224,
+  "gy": 1027,
+  "level": 0,
+  "what": "walls",
+  "from": 128,
+  "to": 4,
+  "why": "too steep or walled+open"
+ },
+ {
+  "c": 0,
+  "gx": 224,
+  "gy": 1028,
+  "level": 0,
+  "what": "walls",
+  "from": 117,
+  "to": 53,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 224,
+  "gy": 1029,
+  "level": 0,
+  "what": "walls",
+  "from": 202,
+  "to": 138,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 224,
+  "gy": 1030,
+  "level": 0,
+  "what": "walls",
+  "from": 214,
+  "to": 64,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 224,
+  "gy": 1031,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 2,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 224,
+  "gy": 1032,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 128,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 225,
+  "gy": 1026,
+  "level": 0,
+  "what": "walls",
+  "from": 234,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 225,
+  "gy": 1030,
+  "level": 0,
+  "what": "walls",
+  "from": 68,
+  "to": 198,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 227,
+  "gy": 1005,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 85,
+  "why": "nothing to stand on"
+ },
+ {
+  "c": 0,
+  "gx": 227,
+  "gy": 1023,
+  "level": 0,
+  "what": "walls",
+  "from": 187,
+  "to": 16,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 227,
+  "gy": 1026,
+  "level": 0,
+  "what": "walls",
+  "from": 128,
+  "to": 144,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 228,
+  "gy": 1024,
+  "level": 0,
+  "what": "walls",
+  "from": 246,
+  "to": 255,
+  "why": "nothing to stand on"
+ },
+ {
+  "c": 0,
+  "gx": 228,
+  "gy": 1026,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 4,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 228,
+  "gy": 1027,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 189,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 228,
+  "gy": 1028,
+  "level": 0,
+  "what": "walls",
+  "from": 16,
+  "to": 8,
+  "why": "too steep or walled+open"
+ },
+ {
+  "c": 0,
+  "gx": 229,
+  "gy": 1000,
+  "level": 0,
+  "what": "walls",
+  "from": 49,
+  "to": 48,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 229,
+  "gy": 1025,
+  "level": 0,
+  "what": "walls",
+  "from": 185,
+  "to": 169,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 229,
+  "gy": 1026,
+  "level": 0,
+  "what": "walls",
+  "from": 32,
+  "to": 96,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 229,
+  "gy": 1027,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 2,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 229,
+  "gy": 1028,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 128,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 230,
+  "gy": 1000,
+  "level": 0,
+  "what": "walls",
+  "from": 33,
+  "to": 32,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 230,
+  "gy": 1023,
+  "level": 0,
+  "what": "walls",
+  "from": 130,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 230,
+  "gy": 1024,
+  "level": 0,
+  "what": "walls",
+  "from": 192,
+  "to": 64,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 231,
+  "gy": 1000,
+  "level": 0,
+  "what": "walls",
+  "from": 246,
+  "to": 241,
+  "why": "too steep or walled+open"
+ },
+ {
+  "c": 0,
+  "gx": 231,
+  "gy": 1001,
+  "level": 0,
+  "what": "walls",
+  "from": 61,
+  "to": 53,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 231,
+  "gy": 1026,
+  "level": 0,
+  "what": "walls",
+  "from": 185,
+  "to": 169,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 232,
+  "gy": 1025,
+  "level": 0,
+  "what": "walls",
+  "from": 113,
+  "to": 64,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 232,
+  "gy": 1026,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 169,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 232,
+  "gy": 1029,
+  "level": 0,
+  "what": "walls",
+  "from": 53,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 233,
+  "gy": 1023,
+  "level": 0,
+  "what": "walls",
+  "from": 53,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 235,
+  "gy": 1002,
+  "level": 0,
+  "what": "walls",
+  "from": 64,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 235,
+  "gy": 1003,
+  "level": 0,
+  "what": "walls",
+  "from": 86,
+  "to": 70,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 236,
+  "gy": 1003,
+  "level": 0,
+  "what": "walls",
+  "from": 85,
+  "to": 17,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 250,
+  "gy": 1000,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 16,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 250,
+  "gy": 1001,
+  "level": 0,
+  "what": "walls",
+  "from": 64,
+  "to": 81,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 250,
+  "gy": 1002,
+  "level": 0,
+  "what": "walls",
+  "from": 66,
+  "to": 99,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 250,
+  "gy": 1003,
+  "level": 0,
+  "what": "walls",
+  "from": 198,
+  "to": 246,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 251,
+  "gy": 1000,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 20,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 251,
+  "gy": 1001,
+  "level": 0,
+  "what": "walls",
+  "from": 20,
+  "to": 234,
+  "why": "too steep or walled+open"
+ },
+ {
+  "c": 0,
+  "gx": 251,
+  "gy": 1002,
+  "level": 0,
+  "what": "walls",
+  "from": 40,
+  "to": 214,
+  "why": "too steep or walled+open"
+ },
+ {
+  "c": 0,
+  "gx": 251,
+  "gy": 1003,
+  "level": 0,
+  "what": "walls",
+  "from": 68,
+  "to": 108,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 251,
+  "gy": 1004,
+  "level": 0,
+  "what": "walls",
+  "from": 86,
+  "to": 16,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 252,
+  "gy": 1000,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 68,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 252,
+  "gy": 1001,
+  "level": 0,
+  "what": "walls",
+  "from": 64,
+  "to": 185,
+  "why": "too steep or walled+open"
+ },
+ {
+  "c": 0,
+  "gx": 252,
+  "gy": 1002,
+  "level": 0,
+  "what": "walls",
+  "from": 128,
+  "to": 117,
+  "why": "too steep or walled+open"
+ },
+ {
+  "c": 0,
+  "gx": 252,
+  "gy": 1003,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 200,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 252,
+  "gy": 1005,
+  "level": 0,
+  "what": "walls",
+  "from": 196,
+  "to": 212,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 252,
+  "gy": 1006,
+  "level": 0,
+  "what": "walls",
+  "from": 169,
+  "to": 168,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 252,
+  "gy": 1007,
+  "level": 0,
+  "what": "walls",
+  "from": 32,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 253,
+  "gy": 1000,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 64,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 253,
+  "gy": 1001,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 66,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 253,
+  "gy": 1002,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 130,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 253,
+  "gy": 1003,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 128,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 253,
+  "gy": 1005,
+  "level": 0,
+  "what": "walls",
+  "from": 64,
+  "to": 68,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 253,
+  "gy": 1006,
+  "level": 0,
+  "what": "walls",
+  "from": 82,
+  "to": 16,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 254,
+  "gy": 1005,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 64,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 254,
+  "gy": 1006,
+  "level": 0,
+  "what": "walls",
+  "from": 20,
+  "to": 22,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 407,
+  "gy": 809,
+  "level": 0,
+  "what": "walls",
+  "from": 235,
+  "to": 194,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 407,
+  "gy": 810,
+  "level": 0,
+  "what": "walls",
+  "from": 32,
+  "to": 40,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 408,
+  "gy": 810,
+  "level": 0,
+  "what": "walls",
+  "from": 57,
+  "to": 185,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 408,
+  "gy": 811,
+  "level": 0,
+  "what": "walls",
+  "from": 41,
+  "to": 33,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 408,
+  "gy": 813,
+  "level": 0,
+  "what": "walls",
+  "from": 85,
+  "to": 255,
+  "why": "nothing to stand on"
+ },
+ {
+  "c": 0,
+  "gx": 408,
+  "gy": 817,
+  "level": 0,
+  "what": "walls",
+  "from": 198,
+  "to": 68,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 408,
+  "gy": 819,
+  "level": 0,
+  "what": "walls",
+  "from": 96,
+  "to": 32,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 409,
+  "gy": 808,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 16,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 409,
+  "gy": 810,
+  "level": 0,
+  "what": "walls",
+  "from": 1,
+  "to": 33,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 409,
+  "gy": 811,
+  "level": 0,
+  "what": "walls",
+  "from": 64,
+  "to": 96,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 409,
+  "gy": 813,
+  "level": 0,
+  "what": "walls",
+  "from": 117,
+  "to": 253,
+  "why": "nothing to stand on"
+ },
+ {
+  "c": 0,
+  "gx": 409,
+  "gy": 819,
+  "level": 0,
+  "what": "walls",
+  "from": 66,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 410,
+  "gy": 809,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 192,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 410,
+  "gy": 810,
+  "level": 0,
+  "what": "walls",
+  "from": 32,
+  "to": 102,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 410,
+  "gy": 811,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 8,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 410,
+  "gy": 813,
+  "level": 0,
+  "what": "walls",
+  "from": 64,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 411,
+  "gy": 817,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 255,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 413,
+  "gy": 817,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 16,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 414,
+  "gy": 812,
+  "level": 0,
+  "what": "walls",
+  "from": 53,
+  "to": 32,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 414,
+  "gy": 817,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 20,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 414,
+  "gy": 818,
+  "level": 0,
+  "what": "walls",
+  "from": 85,
+  "to": 64,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 415,
+  "gy": 817,
+  "level": 0,
+  "what": "walls",
+  "from": 4,
+  "to": 84,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 416,
+  "gy": 814,
+  "level": 0,
+  "what": "walls",
+  "from": 20,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 416,
+  "gy": 817,
+  "level": 0,
+  "what": "walls",
+  "from": 80,
+  "to": 84,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 416,
+  "gy": 818,
+  "level": 0,
+  "what": "walls",
+  "from": 87,
+  "to": 17,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 417,
+  "gy": 817,
+  "level": 0,
+  "what": "walls",
+  "from": 4,
+  "to": 84,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 417,
+  "gy": 818,
+  "level": 0,
+  "what": "walls",
+  "from": 84,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 418,
+  "gy": 815,
+  "level": 0,
+  "what": "walls",
+  "from": 16,
+  "to": 48,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 418,
+  "gy": 817,
+  "level": 0,
+  "what": "walls",
+  "from": 64,
+  "to": 100,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 418,
+  "gy": 818,
+  "level": 0,
+  "what": "walls",
+  "from": 86,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 419,
+  "gy": 813,
+  "level": 0,
+  "what": "walls",
+  "from": 21,
+  "to": 255,
+  "why": "nothing to stand on"
+ },
+ {
+  "c": 0,
+  "gx": 419,
+  "gy": 816,
+  "level": 0,
+  "what": "walls",
+  "from": 128,
+  "to": 213,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 419,
+  "gy": 817,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 72,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 419,
+  "gy": 818,
+  "level": 0,
+  "what": "walls",
+  "from": 84,
+  "to": 86,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 419,
+  "gy": 824,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 16,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 419,
+  "gy": 825,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 17,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 419,
+  "gy": 826,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 33,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 419,
+  "gy": 827,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 32,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 420,
+  "gy": 816,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 2,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 420,
+  "gy": 817,
+  "level": 0,
+  "what": "walls",
+  "from": 16,
+  "to": 144,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 420,
+  "gy": 824,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 20,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 420,
+  "gy": 825,
+  "level": 0,
+  "what": "walls",
+  "from": 16,
+  "to": 202,
+  "why": "too steep or walled+open"
+ },
+ {
+  "c": 0,
+  "gx": 420,
+  "gy": 826,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 214,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 420,
+  "gy": 827,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 40,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 421,
+  "gy": 825,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 176,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 421,
+  "gy": 826,
+  "level": 0,
+  "what": "walls",
+  "from": 128,
+  "to": 85,
+  "why": "too steep or walled+open"
+ },
+ {
+  "c": 0,
+  "gx": 421,
+  "gy": 827,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 136,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 422,
+  "gy": 816,
+  "level": 0,
+  "what": "walls",
+  "from": 70,
+  "to": 4,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 422,
+  "gy": 817,
+  "level": 0,
+  "what": "walls",
+  "from": 116,
+  "to": 254,
+  "why": "nothing to stand on"
+ },
+ {
+  "c": 0,
+  "gx": 422,
+  "gy": 824,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 68,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 422,
+  "gy": 825,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 61,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 422,
+  "gy": 826,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 138,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 422,
+  "gy": 827,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 128,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 423,
+  "gy": 808,
+  "level": 0,
+  "what": "walls",
+  "from": 16,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 423,
+  "gy": 811,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 32,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 423,
+  "gy": 824,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 64,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 423,
+  "gy": 825,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 2,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 423,
+  "gy": 826,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 128,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 424,
+  "gy": 809,
+  "level": 0,
+  "what": "walls",
+  "from": 128,
+  "to": 49,
+  "why": "too steep or walled+open"
+ },
+ {
+  "c": 0,
+  "gx": 424,
+  "gy": 810,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 117,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 424,
+  "gy": 811,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 8,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 425,
+  "gy": 808,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 64,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 425,
+  "gy": 809,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 66,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 425,
+  "gy": 810,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 130,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 425,
+  "gy": 811,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 128,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 425,
+  "gy": 818,
+  "level": 0,
+  "what": "walls",
+  "from": 215,
+  "to": 223,
+  "why": "nothing to stand on"
+ },
+ {
+  "c": 0,
+  "gx": 535,
+  "gy": 994,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 16,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 536,
+  "gy": 975,
+  "level": 0,
+  "what": "walls",
+  "from": 1,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 536,
+  "gy": 976,
+  "level": 0,
+  "what": "walls",
+  "from": 32,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 536,
+  "gy": 977,
+  "level": 0,
+  "what": "walls",
+  "from": 16,
+  "to": 255,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 536,
+  "gy": 994,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 4,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 536,
+  "gy": 995,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 169,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 537,
+  "gy": 975,
+  "level": 0,
+  "what": "walls",
+  "from": 214,
+  "to": 128,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 537,
+  "gy": 976,
+  "level": 0,
+  "what": "walls",
+  "from": 40,
+  "to": 32,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 537,
+  "gy": 994,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 64,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 537,
+  "gy": 995,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 2,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 538,
+  "gy": 976,
+  "level": 0,
+  "what": "walls",
+  "from": 169,
+  "to": 41,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 540,
+  "gy": 977,
+  "level": 0,
+  "what": "walls",
+  "from": 198,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 540,
+  "gy": 979,
+  "level": 0,
+  "what": "walls",
+  "from": 32,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 540,
+  "gy": 981,
+  "level": 0,
+  "what": "walls",
+  "from": 86,
+  "to": 255,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 540,
+  "gy": 984,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 16,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 540,
+  "gy": 987,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 32,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 541,
+  "gy": 975,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 1,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 541,
+  "gy": 976,
+  "level": 0,
+  "what": "walls",
+  "from": 64,
+  "to": 96,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 541,
+  "gy": 977,
+  "level": 0,
+  "what": "walls",
+  "from": 66,
+  "to": 70,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 541,
+  "gy": 978,
+  "level": 0,
+  "what": "walls",
+  "from": 198,
+  "to": 130,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 541,
+  "gy": 982,
+  "level": 0,
+  "what": "walls",
+  "from": 185,
+  "to": 169,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 541,
+  "gy": 983,
+  "level": 0,
+  "what": "walls",
+  "from": 33,
+  "to": 32,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 541,
+  "gy": 984,
+  "level": 0,
+  "what": "walls",
+  "from": 48,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 541,
+  "gy": 985,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 160,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 541,
+  "gy": 986,
+  "level": 0,
+  "what": "walls",
+  "from": 32,
+  "to": 84,
+  "why": "too steep or walled+open"
+ },
+ {
+  "c": 0,
+  "gx": 541,
+  "gy": 987,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 40,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 542,
+  "gy": 975,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 66,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 542,
+  "gy": 977,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 32,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 542,
+  "gy": 983,
+  "level": 0,
+  "what": "walls",
+  "from": 198,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 542,
+  "gy": 984,
+  "level": 0,
+  "what": "walls",
+  "from": 61,
+  "to": 101,
+  "why": "too steep or walled+open"
+ },
+ {
+  "c": 0,
+  "gx": 542,
+  "gy": 985,
+  "level": 0,
+  "what": "walls",
+  "from": 200,
+  "to": 57,
+  "why": "too steep or walled+open"
+ },
+ {
+  "c": 0,
+  "gx": 542,
+  "gy": 986,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 117,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 542,
+  "gy": 987,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 136,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 542,
+  "gy": 992,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 16,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 542,
+  "gy": 993,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 1,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 542,
+  "gy": 994,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 32,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 543,
+  "gy": 976,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 84,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 543,
+  "gy": 977,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 40,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 543,
+  "gy": 980,
+  "level": 0,
+  "what": "walls",
+  "from": 70,
+  "to": 66,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 543,
+  "gy": 981,
+  "level": 0,
+  "what": "walls",
+  "from": 41,
+  "to": 32,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 543,
+  "gy": 984,
+  "level": 0,
+  "what": "walls",
+  "from": 2,
+  "to": 66,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 543,
+  "gy": 985,
+  "level": 0,
+  "what": "walls",
+  "from": 128,
+  "to": 66,
+  "why": "too steep or walled+open"
+ },
+ {
+  "c": 0,
+  "gx": 543,
+  "gy": 986,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 130,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 543,
+  "gy": 987,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 128,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 543,
+  "gy": 992,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 4,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 543,
+  "gy": 993,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 254,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 543,
+  "gy": 994,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 8,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 544,
+  "gy": 975,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 17,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 544,
+  "gy": 976,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 117,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 544,
+  "gy": 977,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 136,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 544,
+  "gy": 981,
+  "level": 0,
+  "what": "walls",
+  "from": 70,
+  "to": 68,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 544,
+  "gy": 992,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 64,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 544,
+  "gy": 994,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 128,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 545,
+  "gy": 975,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 66,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 545,
+  "gy": 976,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 130,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 545,
+  "gy": 977,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 128,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 545,
+  "gy": 982,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 2,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 549,
+  "gy": 990,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 255,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 582,
+  "gy": 895,
+  "level": 0,
+  "what": "walls",
+  "from": 17,
+  "to": 21,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 582,
+  "gy": 896,
+  "level": 0,
+  "what": "walls",
+  "from": 53,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 582,
+  "gy": 904,
+  "level": 0,
+  "what": "walls",
+  "from": 57,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 582,
+  "gy": 905,
+  "level": 0,
+  "what": "walls",
+  "from": 49,
+  "to": 57,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 582,
+  "gy": 906,
+  "level": 0,
+  "what": "walls",
+  "from": 49,
+  "to": 53,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 582,
+  "gy": 907,
+  "level": 0,
+  "what": "walls",
+  "from": 53,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 584,
+  "gy": 907,
+  "level": 0,
+  "what": "walls",
+  "from": 238,
+  "to": 36,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 585,
+  "gy": 899,
+  "level": 0,
+  "what": "walls",
+  "from": 128,
+  "to": 144,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 585,
+  "gy": 900,
+  "level": 0,
+  "what": "walls",
+  "from": 94,
+  "to": 56,
+  "why": "too steep or walled+open"
+ },
+ {
+  "c": 0,
+  "gx": 585,
+  "gy": 901,
+  "level": 0,
+  "what": "walls",
+  "from": 97,
+  "to": 49,
+  "why": "too steep or walled+open"
+ },
+ {
+  "c": 0,
+  "gx": 586,
+  "gy": 889,
+  "level": 0,
+  "what": "walls",
+  "from": 85,
+  "to": 117,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 586,
+  "gy": 904,
+  "level": 0,
+  "what": "walls",
+  "from": 198,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 587,
+  "gy": 888,
+  "level": 0,
+  "what": "walls",
+  "from": 53,
+  "to": 32,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 587,
+  "gy": 890,
+  "level": 0,
+  "what": "walls",
+  "from": 233,
+  "to": 232,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 587,
+  "gy": 891,
+  "level": 0,
+  "what": "walls",
+  "from": 102,
+  "to": 70,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 587,
+  "gy": 893,
+  "level": 0,
+  "what": "walls",
+  "from": 170,
+  "to": 138,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 587,
+  "gy": 899,
+  "level": 0,
+  "what": "walls",
+  "from": 170,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 587,
+  "gy": 904,
+  "level": 0,
+  "what": "walls",
+  "from": 194,
+  "to": 66,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 587,
+  "gy": 907,
+  "level": 0,
+  "what": "walls",
+  "from": 222,
+  "to": 24,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 588,
+  "gy": 890,
+  "level": 0,
+  "what": "walls",
+  "from": 119,
+  "to": 168,
+  "why": "too steep or walled+open"
+ },
+ {
+  "c": 0,
+  "gx": 588,
+  "gy": 891,
+  "level": 0,
+  "what": "walls",
+  "from": 72,
+  "to": 64,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 589,
+  "gy": 890,
+  "level": 0,
+  "what": "walls",
+  "from": 130,
+  "to": 128,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 589,
+  "gy": 891,
+  "level": 0,
+  "what": "walls",
+  "from": 128,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 589,
+  "gy": 893,
+  "level": 0,
+  "what": "walls",
+  "from": 128,
+  "to": 255,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 590,
+  "gy": 894,
+  "level": 0,
+  "what": "walls",
+  "from": 40,
+  "to": 41,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 590,
+  "gy": 895,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 32,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 590,
+  "gy": 898,
+  "level": 0,
+  "what": "walls",
+  "from": 66,
+  "to": 64,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 590,
+  "gy": 899,
+  "level": 0,
+  "what": "walls",
+  "from": 130,
+  "to": 18,
+  "why": "too steep or walled+open"
+ },
+ {
+  "c": 0,
+  "gx": 590,
+  "gy": 906,
+  "level": 0,
+  "what": "walls",
+  "from": 87,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 590,
+  "gy": 907,
+  "level": 0,
+  "what": "walls",
+  "from": 214,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 591,
+  "gy": 894,
+  "level": 0,
+  "what": "walls",
+  "from": 168,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 591,
+  "gy": 895,
+  "level": 0,
+  "what": "walls",
+  "from": 168,
+  "to": 40,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 592,
+  "gy": 894,
+  "level": 0,
+  "what": "walls",
+  "from": 185,
+  "to": 16,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 593,
+  "gy": 895,
+  "level": 0,
+  "what": "walls",
+  "from": 235,
+  "to": 185,
+  "why": "too steep or walled+open"
+ },
+ {
+  "c": 0,
+  "gx": 593,
+  "gy": 896,
+  "level": 0,
+  "what": "walls",
+  "from": 170,
+  "to": 251,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 593,
+  "gy": 897,
+  "level": 0,
+  "what": "walls",
+  "from": 128,
+  "to": 227,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 593,
+  "gy": 898,
+  "level": 0,
+  "what": "walls",
+  "from": 128,
+  "to": 162,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 593,
+  "gy": 907,
+  "level": 0,
+  "what": "walls",
+  "from": 186,
+  "to": 255,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 594,
+  "gy": 893,
+  "level": 0,
+  "what": "walls",
+  "from": 171,
+  "to": 1,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 594,
+  "gy": 896,
+  "level": 0,
+  "what": "walls",
+  "from": 185,
+  "to": 144,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 594,
+  "gy": 897,
+  "level": 0,
+  "what": "walls",
+  "from": 49,
+  "to": 40,
+  "why": "too steep or walled+open"
+ },
+ {
+  "c": 0,
+  "gx": 594,
+  "gy": 898,
+  "level": 0,
+  "what": "walls",
+  "from": 185,
+  "to": 57,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 594,
+  "gy": 905,
+  "level": 0,
+  "what": "walls",
+  "from": 202,
+  "to": 66,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 595,
+  "gy": 894,
+  "level": 0,
+  "what": "walls",
+  "from": 41,
+  "to": 40,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 595,
+  "gy": 895,
+  "level": 0,
+  "what": "walls",
+  "from": 112,
+  "to": 16,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 595,
+  "gy": 896,
+  "level": 0,
+  "what": "walls",
+  "from": 87,
+  "to": 85,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 596,
+  "gy": 894,
+  "level": 0,
+  "what": "walls",
+  "from": 87,
+  "to": 184,
+  "why": "too steep or walled+open"
+ },
+ {
+  "c": 0,
+  "gx": 596,
+  "gy": 895,
+  "level": 0,
+  "what": "walls",
+  "from": 12,
+  "to": 4,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 597,
+  "gy": 894,
+  "level": 0,
+  "what": "walls",
+  "from": 170,
+  "to": 168,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 597,
+  "gy": 895,
+  "level": 0,
+  "what": "walls",
+  "from": 192,
+  "to": 251,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 597,
+  "gy": 896,
+  "level": 0,
+  "what": "walls",
+  "from": 119,
+  "to": 247,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 597,
+  "gy": 897,
+  "level": 0,
+  "what": "walls",
+  "from": 40,
+  "to": 8,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 597,
+  "gy": 903,
+  "level": 0,
+  "what": "walls",
+  "from": 136,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 598,
+  "gy": 895,
+  "level": 0,
+  "what": "walls",
+  "from": 250,
+  "to": 82,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 598,
+  "gy": 896,
+  "level": 0,
+  "what": "walls",
+  "from": 215,
+  "to": 170,
+  "why": "too steep or walled+open"
+ },
+ {
+  "c": 0,
+  "gx": 598,
+  "gy": 897,
+  "level": 0,
+  "what": "walls",
+  "from": 136,
+  "to": 128,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 599,
+  "gy": 893,
+  "level": 0,
+  "what": "walls",
+  "from": 171,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 599,
+  "gy": 894,
+  "level": 0,
+  "what": "walls",
+  "from": 168,
+  "to": 136,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 599,
+  "gy": 895,
+  "level": 0,
+  "what": "walls",
+  "from": 156,
+  "to": 158,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 599,
+  "gy": 896,
+  "level": 0,
+  "what": "walls",
+  "from": 170,
+  "to": 168,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 599,
+  "gy": 897,
+  "level": 0,
+  "what": "walls",
+  "from": 128,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 600,
+  "gy": 894,
+  "level": 0,
+  "what": "walls",
+  "from": 168,
+  "to": 160,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 601,
+  "gy": 894,
+  "level": 0,
+  "what": "walls",
+  "from": 184,
+  "to": 56,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 601,
+  "gy": 895,
+  "level": 0,
+  "what": "walls",
+  "from": 117,
+  "to": 85,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 602,
+  "gy": 894,
+  "level": 0,
+  "what": "walls",
+  "from": 232,
+  "to": 168,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 602,
+  "gy": 906,
+  "level": 0,
+  "what": "walls",
+  "from": 61,
+  "to": 49,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 602,
+  "gy": 908,
+  "level": 0,
+  "what": "walls",
+  "from": 57,
+  "to": 49,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1175,
+  "gy": 784,
+  "level": 0,
+  "what": "walls",
+  "from": 1,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1175,
+  "gy": 785,
+  "level": 0,
+  "what": "walls",
+  "from": 32,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1176,
+  "gy": 784,
+  "level": 0,
+  "what": "walls",
+  "from": 86,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1176,
+  "gy": 785,
+  "level": 0,
+  "what": "walls",
+  "from": 8,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1176,
+  "gy": 786,
+  "level": 0,
+  "what": "walls",
+  "from": 234,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1177,
+  "gy": 784,
+  "level": 0,
+  "what": "walls",
+  "from": 84,
+  "to": 86,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1177,
+  "gy": 785,
+  "level": 0,
+  "what": "walls",
+  "from": 176,
+  "to": 48,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1177,
+  "gy": 786,
+  "level": 0,
+  "what": "walls",
+  "from": 169,
+  "to": 171,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1178,
+  "gy": 785,
+  "level": 0,
+  "what": "walls",
+  "from": 188,
+  "to": 156,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1178,
+  "gy": 789,
+  "level": 0,
+  "what": "walls",
+  "from": 20,
+  "to": 4,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1178,
+  "gy": 791,
+  "level": 0,
+  "what": "walls",
+  "from": 194,
+  "to": 130,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1179,
+  "gy": 784,
+  "level": 0,
+  "what": "walls",
+  "from": 64,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1179,
+  "gy": 790,
+  "level": 0,
+  "what": "walls",
+  "from": 128,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1181,
+  "gy": 796,
+  "level": 0,
+  "what": "walls",
+  "from": 234,
+  "to": 64,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1182,
+  "gy": 784,
+  "level": 0,
+  "what": "walls",
+  "from": 70,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1183,
+  "gy": 795,
+  "level": 0,
+  "what": "walls",
+  "from": 198,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1184,
+  "gy": 795,
+  "level": 0,
+  "what": "walls",
+  "from": 64,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1184,
+  "gy": 796,
+  "level": 0,
+  "what": "walls",
+  "from": 86,
+  "to": 84,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1186,
+  "gy": 793,
+  "level": 0,
+  "what": "walls",
+  "from": 66,
+  "to": 106,
+  "why": "nothing to stand on"
+ },
+ {
+  "c": 0,
+  "gx": 1187,
+  "gy": 796,
+  "level": 0,
+  "what": "walls",
+  "from": 64,
+  "to": 65,
+  "why": "nothing to stand on"
+ },
+ {
+  "c": 0,
+  "gx": 1189,
+  "gy": 796,
+  "level": 0,
+  "what": "walls",
+  "from": 61,
+  "to": 20,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1193,
+  "gy": 778,
+  "level": 0,
+  "what": "walls",
+  "from": 198,
+  "to": 194,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1193,
+  "gy": 779,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 130,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 2294,
+  "gy": 622,
+  "level": 0,
+  "what": "walls",
+  "from": 168,
+  "to": 188,
+  "why": "nothing to stand on"
+ },
+ {
+  "c": 0,
+  "gx": 2294,
+  "gy": 633,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 61,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 2295,
+  "gy": 632,
+  "level": 0,
+  "what": "walls",
+  "from": 86,
+  "to": 84,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 2296,
+  "gy": 625,
+  "level": 0,
+  "what": "walls",
+  "from": 48,
+  "to": 32,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 2296,
+  "gy": 633,
+  "level": 0,
+  "what": "walls",
+  "from": 40,
+  "to": 8,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 2297,
+  "gy": 624,
+  "level": 0,
+  "what": "walls",
+  "from": 233,
+  "to": 64,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 2297,
+  "gy": 626,
+  "level": 0,
+  "what": "walls",
+  "from": 177,
+  "to": 49,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 2297,
+  "gy": 632,
+  "level": 0,
+  "what": "walls",
+  "from": 64,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 2298,
+  "gy": 625,
+  "level": 0,
+  "what": "walls",
+  "from": 249,
+  "to": 64,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 2298,
+  "gy": 626,
+  "level": 0,
+  "what": "walls",
+  "from": 59,
+  "to": 66,
+  "why": "too steep or walled+open"
+ },
+ {
+  "c": 0,
+  "gx": 2298,
+  "gy": 627,
+  "level": 0,
+  "what": "walls",
+  "from": 185,
+  "to": 255,
+  "why": "nothing to stand on"
+ },
+ {
+  "c": 0,
+  "gx": 2299,
+  "gy": 627,
+  "level": 0,
+  "what": "walls",
+  "from": 57,
+  "to": 64,
+  "why": "too steep or walled+open"
+ },
+ {
+  "c": 0,
+  "gx": 2299,
+  "gy": 628,
+  "level": 0,
+  "what": "walls",
+  "from": 57,
+  "to": 127,
+  "why": "nothing to stand on"
+ },
+ {
+  "c": 0,
+  "gx": 2300,
+  "gy": 628,
+  "level": 0,
+  "what": "walls",
+  "from": 105,
+  "to": 64,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 2300,
+  "gy": 630,
+  "level": 0,
+  "what": "walls",
+  "from": 41,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 2301,
+  "gy": 629,
+  "level": 0,
+  "what": "walls",
+  "from": 185,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 2301,
+  "gy": 631,
+  "level": 0,
+  "what": "walls",
+  "from": 49,
+  "to": 32,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 2301,
+  "gy": 636,
+  "level": 0,
+  "what": "walls",
+  "from": 32,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 2301,
+  "gy": 639,
+  "level": 0,
+  "what": "walls",
+  "from": 185,
+  "to": 16,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 2301,
+  "gy": 640,
+  "level": 0,
+  "what": "walls",
+  "from": 40,
+  "to": 41,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 2302,
+  "gy": 631,
+  "level": 0,
+  "what": "walls",
+  "from": 169,
+  "to": 128,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 2302,
+  "gy": 632,
+  "level": 0,
+  "what": "walls",
+  "from": 128,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 2302,
+  "gy": 635,
+  "level": 0,
+  "what": "walls",
+  "from": 64,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 2302,
+  "gy": 638,
+  "level": 0,
+  "what": "walls",
+  "from": 64,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 2303,
+  "gy": 624,
+  "level": 0,
+  "what": "walls",
+  "from": 198,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 2303,
+  "gy": 632,
+  "level": 0,
+  "what": "walls",
+  "from": 57,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 2303,
+  "gy": 633,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 41,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 2303,
+  "gy": 636,
+  "level": 0,
+  "what": "walls",
+  "from": 168,
+  "to": 32,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 2304,
+  "gy": 625,
+  "level": 0,
+  "what": "walls",
+  "from": 215,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 2305,
+  "gy": 624,
+  "level": 0,
+  "what": "walls",
+  "from": 84,
+  "to": 68,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 2305,
+  "gy": 625,
+  "level": 0,
+  "what": "walls",
+  "from": 85,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 2308,
+  "gy": 625,
+  "level": 0,
+  "what": "walls",
+  "from": 64,
+  "to": 68,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 2308,
+  "gy": 626,
+  "level": 0,
+  "what": "walls",
+  "from": 214,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 2313,
+  "gy": 623,
+  "level": 0,
+  "what": "walls",
+  "from": 32,
+  "to": 48,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 2313,
+  "gy": 624,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 1,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 2313,
+  "gy": 625,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 32,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 2313,
+  "gy": 632,
+  "level": 0,
+  "what": "walls",
+  "from": 64,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 2314,
+  "gy": 625,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 8,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1186,
+  "gy": 812,
+  "level": 0,
+  "what": "kind",
+  "from": 0,
+  "to": 1,
+  "why": "open ground we did not know"
+ },
+ {
+  "c": 0,
+  "gx": 1196,
+  "gy": 809,
+  "level": 0,
+  "what": "kind",
+  "from": 0,
+  "to": 1,
+  "why": "open ground we did not know"
+ },
+ {
+  "c": 0,
+  "gx": 1115,
+  "gy": 772,
+  "level": 0,
+  "what": "height",
+  "from": 255.0,
+  "to": 246.8,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1115,
+  "gy": 784,
+  "level": 0,
+  "what": "height",
+  "from": 297.0,
+  "to": 292.2,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1119,
+  "gy": 772,
+  "level": 0,
+  "what": "height",
+  "from": 261.0,
+  "to": 255.1,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1120,
+  "gy": 792,
+  "level": 0,
+  "what": "height",
+  "from": 273.0,
+  "to": 261.8,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1120,
+  "gy": 793,
+  "level": 0,
+  "what": "height",
+  "from": 267.0,
+  "to": 260.6,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1121,
+  "gy": 768,
+  "level": 0,
+  "what": "height",
+  "from": 255.0,
+  "to": 246.9,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1121,
+  "gy": 812,
+  "level": 0,
+  "what": "height",
+  "from": 246.0,
+  "to": 239.5,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1122,
+  "gy": 781,
+  "level": 0,
+  "what": "height",
+  "from": 255.0,
+  "to": 249.4,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1122,
+  "gy": 784,
+  "level": 0,
+  "what": "height",
+  "from": 276.0,
+  "to": 269.1,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1122,
+  "gy": 787,
+  "level": 0,
+  "what": "height",
+  "from": 285.0,
+  "to": 277.3,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1123,
+  "gy": 781,
+  "level": 0,
+  "what": "height",
+  "from": 255.0,
+  "to": 248.4,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1123,
+  "gy": 790,
+  "level": 0,
+  "what": "height",
+  "from": 270.0,
+  "to": 258.2,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1124,
+  "gy": 743,
+  "level": 0,
+  "what": "height",
+  "from": 252.0,
+  "to": 245.2,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1124,
+  "gy": 783,
+  "level": 0,
+  "what": "height",
+  "from": 264.0,
+  "to": 256.8,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1128,
+  "gy": 825,
+  "level": 0,
+  "what": "height",
+  "from": 297.0,
+  "to": 305.6,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1129,
+  "gy": 822,
+  "level": 0,
+  "what": "height",
+  "from": 294.0,
+  "to": 296.0,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1132,
+  "gy": 815,
+  "level": 0,
+  "what": "height",
+  "from": 258.0,
+  "to": 251.5,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1136,
+  "gy": 785,
+  "level": 0,
+  "what": "height",
+  "from": 150.0,
+  "to": 144.5,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1138,
+  "gy": 797,
+  "level": 0,
+  "what": "height",
+  "from": 165.0,
+  "to": 156.9,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1139,
+  "gy": 828,
+  "level": 0,
+  "what": "height",
+  "from": 270.0,
+  "to": 257.9,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1142,
+  "gy": 750,
+  "level": 0,
+  "what": "height",
+  "from": 195.0,
+  "to": 191.1,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1145,
+  "gy": 814,
+  "level": 0,
+  "what": "height",
+  "from": 249.0,
+  "to": 256.2,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1146,
+  "gy": 754,
+  "level": 0,
+  "what": "height",
+  "from": 183.0,
+  "to": 176.2,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1146,
+  "gy": 814,
+  "level": 0,
+  "what": "height",
+  "from": 249.0,
+  "to": 256.9,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1147,
+  "gy": 808,
+  "level": 0,
+  "what": "height",
+  "from": 246.0,
+  "to": 242.6,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1147,
+  "gy": 820,
+  "level": 0,
+  "what": "height",
+  "from": 246.0,
+  "to": 243.7,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1148,
+  "gy": 753,
+  "level": 0,
+  "what": "height",
+  "from": 195.0,
+  "to": 189.1,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1148,
+  "gy": 758,
+  "level": 0,
+  "what": "height",
+  "from": 165.0,
+  "to": 160.6,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1148,
+  "gy": 819,
+  "level": 0,
+  "what": "height",
+  "from": 249.0,
+  "to": 243.2,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1148,
+  "gy": 822,
+  "level": 0,
+  "what": "height",
+  "from": 246.0,
+  "to": 240.1,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1149,
+  "gy": 805,
+  "level": 0,
+  "what": "height",
+  "from": 246.0,
+  "to": 240.2,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1149,
+  "gy": 810,
+  "level": 0,
+  "what": "height",
+  "from": 246.0,
+  "to": 241.0,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1149,
+  "gy": 814,
+  "level": 0,
+  "what": "height",
+  "from": 252.0,
+  "to": 242.0,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1151,
+  "gy": 826,
+  "level": 0,
+  "what": "height",
+  "from": 249.0,
+  "to": 244.6,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1152,
+  "gy": 749,
+  "level": 0,
+  "what": "height",
+  "from": 207.0,
+  "to": 199.2,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1152,
+  "gy": 754,
+  "level": 0,
+  "what": "height",
+  "from": 183.0,
+  "to": 172.1,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1152,
+  "gy": 825,
+  "level": 0,
+  "what": "height",
+  "from": 249.0,
+  "to": 255.1,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1153,
+  "gy": 825,
+  "level": 0,
+  "what": "height",
+  "from": 249.0,
+  "to": 254.4,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1155,
+  "gy": 751,
+  "level": 0,
+  "what": "height",
+  "from": 186.0,
+  "to": 178.7,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1155,
+  "gy": 813,
+  "level": 0,
+  "what": "height",
+  "from": 255.0,
+  "to": 247.5,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1156,
+  "gy": 826,
+  "level": 0,
+  "what": "height",
+  "from": 264.0,
+  "to": 248.6,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1158,
+  "gy": 786,
+  "level": 0,
+  "what": "height",
+  "from": 252.0,
+  "to": 246.6,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1160,
+  "gy": 779,
+  "level": 0,
+  "what": "height",
+  "from": 252.0,
+  "to": 244.9,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1160,
+  "gy": 827,
+  "level": 0,
+  "what": "height",
+  "from": 261.0,
+  "to": 252.9,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1162,
+  "gy": 809,
+  "level": 0,
+  "what": "height",
+  "from": 243.0,
+  "to": 238.0,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1165,
+  "gy": 822,
+  "level": 0,
+  "what": "height",
+  "from": 264.0,
+  "to": 257.9,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1166,
+  "gy": 823,
+  "level": 0,
+  "what": "height",
+  "from": 267.0,
+  "to": 258.5,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1168,
+  "gy": 815,
+  "level": 0,
+  "what": "height",
+  "from": 255.0,
+  "to": 249.9,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1170,
+  "gy": 818,
+  "level": 0,
+  "what": "height",
+  "from": 267.0,
+  "to": 272.1,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1172,
+  "gy": 779,
+  "level": 0,
+  "what": "height",
+  "from": 246.0,
+  "to": 239.5,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1174,
+  "gy": 809,
+  "level": 0,
+  "what": "height",
+  "from": 273.0,
+  "to": 267.4,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1174,
+  "gy": 812,
+  "level": 0,
+  "what": "height",
+  "from": 267.0,
+  "to": 259.9,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1175,
+  "gy": 812,
+  "level": 0,
+  "what": "height",
+  "from": 267.0,
+  "to": 259.8,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1176,
+  "gy": 770,
+  "level": 0,
+  "what": "height",
+  "from": 264.0,
+  "to": 257.4,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1177,
+  "gy": 797,
+  "level": 0,
+  "what": "height",
+  "from": 252.0,
+  "to": 244.9,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1177,
+  "gy": 800,
+  "level": 0,
+  "what": "height",
+  "from": 249.0,
+  "to": 244.4,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1177,
+  "gy": 801,
+  "level": 0,
+  "what": "height",
+  "from": 252.0,
+  "to": 244.7,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1177,
+  "gy": 808,
+  "level": 0,
+  "what": "height",
+  "from": 255.0,
+  "to": 245.5,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1178,
+  "gy": 798,
+  "level": 0,
+  "what": "height",
+  "from": 255.0,
+  "to": 246.8,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1179,
+  "gy": 812,
+  "level": 0,
+  "what": "height",
+  "from": 252.0,
+  "to": 244.7,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1180,
+  "gy": 804,
+  "level": 0,
+  "what": "height",
+  "from": 264.0,
+  "to": 251.9,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1180,
+  "gy": 805,
+  "level": 0,
+  "what": "height",
+  "from": 261.0,
+  "to": 251.1,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1180,
+  "gy": 809,
+  "level": 0,
+  "what": "height",
+  "from": 249.0,
+  "to": 245.1,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1180,
+  "gy": 821,
+  "level": 0,
+  "what": "height",
+  "from": 249.0,
+  "to": 244.3,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1180,
+  "gy": 822,
+  "level": 0,
+  "what": "height",
+  "from": 252.0,
+  "to": 245.7,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1180,
+  "gy": 823,
+  "level": 0,
+  "what": "height",
+  "from": 252.0,
+  "to": 244.7,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1180,
+  "gy": 828,
+  "level": 0,
+  "what": "height",
+  "from": 252.0,
+  "to": 246.5,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1181,
+  "gy": 754,
+  "level": 0,
+  "what": "height",
+  "from": 276.0,
+  "to": 269.1,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1181,
+  "gy": 755,
+  "level": 0,
+  "what": "height",
+  "from": 276.0,
+  "to": 269.9,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1181,
+  "gy": 757,
+  "level": 0,
+  "what": "height",
+  "from": 279.0,
+  "to": 269.6,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1182,
+  "gy": 816,
+  "level": 0,
+  "what": "height",
+  "from": 258.0,
+  "to": 248.9,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1182,
+  "gy": 823,
+  "level": 0,
+  "what": "height",
+  "from": 264.0,
+  "to": 256.3,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1182,
+  "gy": 824,
+  "level": 0,
+  "what": "height",
+  "from": 264.0,
+  "to": 254.5,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1184,
+  "gy": 822,
+  "level": 0,
+  "what": "height",
+  "from": 288.0,
+  "to": 276.1,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1185,
+  "gy": 825,
+  "level": 0,
+  "what": "height",
+  "from": 279.0,
+  "to": 288.6,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1186,
+  "gy": 812,
+  "level": 0,
+  "what": "height",
+  "from": null,
+  "to": 305.0,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1186,
+  "gy": 824,
+  "level": 0,
+  "what": "height",
+  "from": 297.0,
+  "to": 290.6,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1186,
+  "gy": 829,
+  "level": 0,
+  "what": "height",
+  "from": 276.0,
+  "to": 284.5,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1187,
+  "gy": 797,
+  "level": 0,
+  "what": "height",
+  "from": 321.0,
+  "to": 310.1,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1188,
+  "gy": 814,
+  "level": 0,
+  "what": "height",
+  "from": 339.0,
+  "to": 332.8,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1189,
+  "gy": 805,
+  "level": 0,
+  "what": "height",
+  "from": 294.0,
+  "to": 287.5,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1190,
+  "gy": 809,
+  "level": 0,
+  "what": "height",
+  "from": 333.0,
+  "to": 326.6,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1190,
+  "gy": 822,
+  "level": 0,
+  "what": "height",
+  "from": 339.0,
+  "to": 332.7,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1193,
+  "gy": 816,
+  "level": 0,
+  "what": "height",
+  "from": 342.0,
+  "to": 335.7,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1194,
+  "gy": 807,
+  "level": 0,
+  "what": "height",
+  "from": 351.0,
+  "to": 346.7,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1194,
+  "gy": 821,
+  "level": 0,
+  "what": "height",
+  "from": 342.0,
+  "to": 335.0,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1196,
+  "gy": 809,
+  "level": 0,
+  "what": "height",
+  "from": null,
+  "to": 358.5,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1196,
+  "gy": 813,
+  "level": 0,
+  "what": "height",
+  "from": 348.0,
+  "to": 339.6,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1197,
+  "gy": 817,
+  "level": 0,
+  "what": "height",
+  "from": 342.0,
+  "to": 336.2,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1199,
+  "gy": 796,
+  "level": 0,
+  "what": "height",
+  "from": 315.0,
+  "to": 310.1,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1202,
+  "gy": 816,
+  "level": 0,
+  "what": "height",
+  "from": 351.0,
+  "to": 346.2,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1203,
+  "gy": 824,
+  "level": 0,
+  "what": "height",
+  "from": 357.0,
+  "to": 350.9,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1210,
+  "gy": 827,
+  "level": 0,
+  "what": "height",
+  "from": 387.0,
+  "to": 380.1,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1459,
+  "gy": 632,
+  "level": 0,
+  "what": "height",
+  "from": 222.0,
+  "to": 217.2,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1460,
+  "gy": 633,
+  "level": 0,
+  "what": "height",
+  "from": 231.0,
+  "to": 223.2,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1462,
+  "gy": 624,
+  "level": 0,
+  "what": "height",
+  "from": 237.0,
+  "to": 226.9,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1468,
+  "gy": 637,
+  "level": 0,
+  "what": "height",
+  "from": 213.0,
+  "to": 208.8,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1469,
+  "gy": 606,
+  "level": 0,
+  "what": "height",
+  "from": 81.0,
+  "to": 75.6,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1469,
+  "gy": 638,
+  "level": 0,
+  "what": "height",
+  "from": 213.0,
+  "to": 208.7,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1470,
+  "gy": 637,
+  "level": 0,
+  "what": "height",
+  "from": 219.0,
+  "to": 212.5,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1472,
+  "gy": 632,
+  "level": 0,
+  "what": "height",
+  "from": 249.0,
+  "to": 254.7,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1473,
+  "gy": 641,
+  "level": 0,
+  "what": "height",
+  "from": 219.0,
+  "to": 212.2,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1473,
+  "gy": 645,
+  "level": 0,
+  "what": "height",
+  "from": 234.0,
+  "to": 224.7,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1474,
+  "gy": 639,
+  "level": 0,
+  "what": "height",
+  "from": 213.0,
+  "to": 207.4,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1475,
+  "gy": 643,
+  "level": 0,
+  "what": "height",
+  "from": 216.0,
+  "to": 208.7,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1476,
+  "gy": 600,
+  "level": 0,
+  "what": "height",
+  "from": 51.0,
+  "to": 44.5,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1476,
+  "gy": 601,
+  "level": 0,
+  "what": "height",
+  "from": 51.0,
+  "to": 53.1,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1485,
+  "gy": 633,
+  "level": 0,
+  "what": "height",
+  "from": 216.0,
+  "to": 206.6,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1489,
+  "gy": 636,
+  "level": 0,
+  "what": "height",
+  "from": 183.0,
+  "to": 175.4,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1491,
+  "gy": 609,
+  "level": 0,
+  "what": "height",
+  "from": 60.0,
+  "to": 51.1,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1492,
+  "gy": 601,
+  "level": 0,
+  "what": "height",
+  "from": 33.0,
+  "to": 26.6,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1493,
+  "gy": 620,
+  "level": 0,
+  "what": "height",
+  "from": 135.0,
+  "to": 128.9,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1493,
+  "gy": 622,
+  "level": 0,
+  "what": "height",
+  "from": 144.0,
+  "to": 137.5,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1494,
+  "gy": 619,
+  "level": 0,
+  "what": "height",
+  "from": 132.0,
+  "to": 124.1,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1495,
+  "gy": 618,
+  "level": 0,
+  "what": "height",
+  "from": 126.0,
+  "to": 119.1,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1497,
+  "gy": 622,
+  "level": 0,
+  "what": "height",
+  "from": 141.0,
+  "to": 136.0,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1498,
+  "gy": 601,
+  "level": 0,
+  "what": "height",
+  "from": 33.0,
+  "to": 26.6,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1498,
+  "gy": 619,
+  "level": 0,
+  "what": "height",
+  "from": 141.0,
+  "to": 133.4,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1500,
+  "gy": 621,
+  "level": 0,
+  "what": "height",
+  "from": 156.0,
+  "to": 148.2,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1501,
+  "gy": 634,
+  "level": 0,
+  "what": "height",
+  "from": 135.0,
+  "to": 122.0,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1502,
+  "gy": 630,
+  "level": 0,
+  "what": "height",
+  "from": 153.0,
+  "to": 146.1,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1503,
+  "gy": 636,
+  "level": 0,
+  "what": "height",
+  "from": 126.0,
+  "to": 119.9,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1504,
+  "gy": 638,
+  "level": 0,
+  "what": "height",
+  "from": 123.0,
+  "to": 116.7,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1505,
+  "gy": 607,
+  "level": 0,
+  "what": "height",
+  "from": 45.0,
+  "to": 40.7,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1506,
+  "gy": 638,
+  "level": 0,
+  "what": "height",
+  "from": 123.0,
+  "to": 118.7,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1507,
+  "gy": 612,
+  "level": 0,
+  "what": "height",
+  "from": 75.0,
+  "to": 65.5,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1507,
+  "gy": 638,
+  "level": 0,
+  "what": "height",
+  "from": 123.0,
+  "to": 118.6,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1508,
+  "gy": 612,
+  "level": 0,
+  "what": "height",
+  "from": 69.0,
+  "to": 60.5,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1509,
+  "gy": 629,
+  "level": 0,
+  "what": "height",
+  "from": 177.0,
+  "to": 166.7,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1509,
+  "gy": 633,
+  "level": 0,
+  "what": "height",
+  "from": 168.0,
+  "to": 160.2,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1510,
+  "gy": 609,
+  "level": 0,
+  "what": "height",
+  "from": 54.0,
+  "to": 44.6,
+  "why": "height"
+ },
+ {
+  "c": 0,
+  "gx": 1115,
+  "gy": 772,
+  "level": 0,
+  "what": "walls",
+  "from": 170,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1117,
+  "gy": 772,
+  "level": 0,
+  "what": "walls",
+  "from": 171,
+  "to": 130,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1118,
+  "gy": 788,
+  "level": 0,
+  "what": "walls",
+  "from": 128,
+  "to": 198,
+  "why": "nothing to stand on"
+ },
+ {
+  "c": 0,
+  "gx": 1119,
+  "gy": 783,
+  "level": 0,
+  "what": "walls",
+  "from": 40,
+  "to": 187,
+  "why": "nothing to stand on"
+ },
+ {
+  "c": 0,
+  "gx": 1119,
+  "gy": 790,
+  "level": 0,
+  "what": "walls",
+  "from": 181,
+  "to": 196,
+  "why": "too steep or walled+open"
+ },
+ {
+  "c": 0,
+  "gx": 1119,
+  "gy": 791,
+  "level": 0,
+  "what": "walls",
+  "from": 49,
+  "to": 57,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1120,
+  "gy": 768,
+  "level": 0,
+  "what": "walls",
+  "from": 40,
+  "to": 41,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1120,
+  "gy": 781,
+  "level": 0,
+  "what": "walls",
+  "from": 32,
+  "to": 40,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1120,
+  "gy": 791,
+  "level": 0,
+  "what": "walls",
+  "from": 80,
+  "to": 84,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1120,
+  "gy": 792,
+  "level": 0,
+  "what": "walls",
+  "from": 119,
+  "to": 98,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1120,
+  "gy": 793,
+  "level": 0,
+  "what": "walls",
+  "from": 177,
+  "to": 128,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1120,
+  "gy": 822,
+  "level": 0,
+  "what": "walls",
+  "from": 32,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1121,
+  "gy": 768,
+  "level": 0,
+  "what": "walls",
+  "from": 169,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1121,
+  "gy": 769,
+  "level": 0,
+  "what": "walls",
+  "from": 32,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1121,
+  "gy": 770,
+  "level": 0,
+  "what": "walls",
+  "from": 48,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1121,
+  "gy": 771,
+  "level": 0,
+  "what": "walls",
+  "from": 17,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1121,
+  "gy": 784,
+  "level": 0,
+  "what": "walls",
+  "from": 40,
+  "to": 41,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1121,
+  "gy": 791,
+  "level": 0,
+  "what": "walls",
+  "from": 20,
+  "to": 84,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1121,
+  "gy": 812,
+  "level": 0,
+  "what": "walls",
+  "from": 40,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1121,
+  "gy": 823,
+  "level": 0,
+  "what": "walls",
+  "from": 128,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1121,
+  "gy": 824,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 168,
+  "why": "nothing to stand on"
+ },
+ {
+  "c": 0,
+  "gx": 1122,
+  "gy": 774,
+  "level": 0,
+  "what": "walls",
+  "from": 61,
+  "to": 17,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1122,
+  "gy": 775,
+  "level": 0,
+  "what": "walls",
+  "from": 53,
+  "to": 49,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1122,
+  "gy": 781,
+  "level": 0,
+  "what": "walls",
+  "from": 168,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1122,
+  "gy": 784,
+  "level": 0,
+  "what": "walls",
+  "from": 169,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1122,
+  "gy": 785,
+  "level": 0,
+  "what": "walls",
+  "from": 32,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1122,
+  "gy": 787,
+  "level": 0,
+  "what": "walls",
+  "from": 57,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1122,
+  "gy": 789,
+  "level": 0,
+  "what": "walls",
+  "from": 128,
+  "to": 144,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1122,
+  "gy": 790,
+  "level": 0,
+  "what": "walls",
+  "from": 16,
+  "to": 17,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1122,
+  "gy": 791,
+  "level": 0,
+  "what": "walls",
+  "from": 85,
+  "to": 117,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1122,
+  "gy": 821,
+  "level": 0,
+  "what": "walls",
+  "from": 236,
+  "to": 68,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1123,
+  "gy": 781,
+  "level": 0,
+  "what": "walls",
+  "from": 136,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1123,
+  "gy": 786,
+  "level": 0,
+  "what": "walls",
+  "from": 49,
+  "to": 1,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1123,
+  "gy": 789,
+  "level": 0,
+  "what": "walls",
+  "from": 17,
+  "to": 21,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1123,
+  "gy": 790,
+  "level": 0,
+  "what": "walls",
+  "from": 53,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1123,
+  "gy": 821,
+  "level": 0,
+  "what": "walls",
+  "from": 248,
+  "to": 80,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1123,
+  "gy": 823,
+  "level": 0,
+  "what": "walls",
+  "from": 40,
+  "to": 8,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1124,
+  "gy": 743,
+  "level": 0,
+  "what": "walls",
+  "from": 61,
+  "to": 8,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1124,
+  "gy": 783,
+  "level": 0,
+  "what": "walls",
+  "from": 57,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1124,
+  "gy": 812,
+  "level": 0,
+  "what": "walls",
+  "from": 84,
+  "to": 68,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1124,
+  "gy": 813,
+  "level": 0,
+  "what": "walls",
+  "from": 57,
+  "to": 41,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1124,
+  "gy": 822,
+  "level": 0,
+  "what": "walls",
+  "from": 128,
+  "to": 130,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1124,
+  "gy": 823,
+  "level": 0,
+  "what": "walls",
+  "from": 136,
+  "to": 128,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1125,
+  "gy": 813,
+  "level": 0,
+  "what": "walls",
+  "from": 132,
+  "to": 4,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1125,
+  "gy": 814,
+  "level": 0,
+  "what": "walls",
+  "from": 168,
+  "to": 40,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1125,
+  "gy": 822,
+  "level": 0,
+  "what": "walls",
+  "from": 34,
+  "to": 32,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1125,
+  "gy": 823,
+  "level": 0,
+  "what": "walls",
+  "from": 128,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1126,
+  "gy": 783,
+  "level": 0,
+  "what": "walls",
+  "from": 49,
+  "to": 17,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1126,
+  "gy": 788,
+  "level": 0,
+  "what": "walls",
+  "from": 49,
+  "to": 255,
+  "why": "nothing to stand on"
+ },
+ {
+  "c": 0,
+  "gx": 1126,
+  "gy": 816,
+  "level": 0,
+  "what": "walls",
+  "from": 32,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1126,
+  "gy": 822,
+  "level": 0,
+  "what": "walls",
+  "from": 41,
+  "to": 57,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1126,
+  "gy": 823,
+  "level": 0,
+  "what": "walls",
+  "from": 32,
+  "to": 49,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1127,
+  "gy": 788,
+  "level": 0,
+  "what": "walls",
+  "from": 214,
+  "to": 255,
+  "why": "nothing to stand on"
+ },
+ {
+  "c": 0,
+  "gx": 1127,
+  "gy": 820,
+  "level": 0,
+  "what": "walls",
+  "from": 186,
+  "to": 16,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1127,
+  "gy": 824,
+  "level": 0,
+  "what": "walls",
+  "from": 16,
+  "to": 144,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1128,
+  "gy": 822,
+  "level": 0,
+  "what": "walls",
+  "from": 130,
+  "to": 198,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1128,
+  "gy": 825,
+  "level": 0,
+  "what": "walls",
+  "from": 128,
+  "to": 130,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1129,
+  "gy": 781,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 1,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1129,
+  "gy": 782,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 32,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1130,
+  "gy": 781,
+  "level": 0,
+  "what": "walls",
+  "from": 32,
+  "to": 118,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1130,
+  "gy": 782,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 8,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1130,
+  "gy": 816,
+  "level": 0,
+  "what": "walls",
+  "from": 168,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1130,
+  "gy": 817,
+  "level": 0,
+  "what": "walls",
+  "from": 128,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1130,
+  "gy": 826,
+  "level": 0,
+  "what": "walls",
+  "from": 161,
+  "to": 169,
+  "why": "nothing to stand on"
+ },
+ {
+  "c": 0,
+  "gx": 1131,
+  "gy": 782,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 128,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1131,
+  "gy": 785,
+  "level": 0,
+  "what": "walls",
+  "from": 84,
+  "to": 222,
+  "why": "nothing to stand on"
+ },
+ {
+  "c": 0,
+  "gx": 1131,
+  "gy": 786,
+  "level": 0,
+  "what": "walls",
+  "from": 153,
+  "to": 223,
+  "why": "nothing to stand on"
+ },
+ {
+  "c": 0,
+  "gx": 1131,
+  "gy": 816,
+  "level": 0,
+  "what": "walls",
+  "from": 168,
+  "to": 170,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1131,
+  "gy": 826,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 169,
+  "why": "nothing to stand on"
+ },
+ {
+  "c": 0,
+  "gx": 1132,
+  "gy": 771,
+  "level": 0,
+  "what": "walls",
+  "from": 16,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1132,
+  "gy": 779,
+  "level": 0,
+  "what": "walls",
+  "from": 57,
+  "to": 49,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1132,
+  "gy": 783,
+  "level": 0,
+  "what": "walls",
+  "from": 48,
+  "to": 16,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1132,
+  "gy": 787,
+  "level": 0,
+  "what": "walls",
+  "from": 185,
+  "to": 169,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1132,
+  "gy": 815,
+  "level": 0,
+  "what": "walls",
+  "from": 234,
+  "to": 64,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1132,
+  "gy": 817,
+  "level": 0,
+  "what": "walls",
+  "from": 128,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1133,
+  "gy": 788,
+  "level": 0,
+  "what": "walls",
+  "from": 184,
+  "to": 40,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1134,
+  "gy": 777,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 119,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1134,
+  "gy": 789,
+  "level": 0,
+  "what": "walls",
+  "from": 128,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1134,
+  "gy": 816,
+  "level": 0,
+  "what": "walls",
+  "from": 17,
+  "to": 16,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1134,
+  "gy": 818,
+  "level": 0,
+  "what": "walls",
+  "from": 32,
+  "to": 168,
+  "why": "nothing to stand on"
+ },
+ {
+  "c": 0,
+  "gx": 1135,
+  "gy": 775,
+  "level": 0,
+  "what": "walls",
+  "from": 49,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1136,
+  "gy": 773,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 20,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1136,
+  "gy": 774,
+  "level": 0,
+  "what": "walls",
+  "from": 64,
+  "to": 8,
+  "why": "too steep or walled+open"
+ },
+ {
+  "c": 0,
+  "gx": 1136,
+  "gy": 785,
+  "level": 0,
+  "what": "walls",
+  "from": 234,
+  "to": 32,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1136,
+  "gy": 786,
+  "level": 0,
+  "what": "walls",
+  "from": 198,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1136,
+  "gy": 800,
+  "level": 0,
+  "what": "walls",
+  "from": 162,
+  "to": 130,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1137,
+  "gy": 799,
+  "level": 0,
+  "what": "walls",
+  "from": 64,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1137,
+  "gy": 804,
+  "level": 0,
+  "what": "walls",
+  "from": 16,
+  "to": 86,
+  "why": "nothing to stand on"
+ },
+ {
+  "c": 0,
+  "gx": 1138,
+  "gy": 797,
+  "level": 0,
+  "what": "walls",
+  "from": 40,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1138,
+  "gy": 805,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 70,
+  "why": "nothing to stand on"
+ },
+ {
+  "c": 0,
+  "gx": 1138,
+  "gy": 827,
+  "level": 0,
+  "what": "walls",
+  "from": 33,
+  "to": 49,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1138,
+  "gy": 828,
+  "level": 0,
+  "what": "walls",
+  "from": 32,
+  "to": 33,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1138,
+  "gy": 829,
+  "level": 0,
+  "what": "walls",
+  "from": 4,
+  "to": 41,
+  "why": "too steep or walled+open"
+ },
+ {
+  "c": 0,
+  "gx": 1139,
+  "gy": 797,
+  "level": 0,
+  "what": "walls",
+  "from": 168,
+  "to": 32,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1139,
+  "gy": 828,
+  "level": 0,
+  "what": "walls",
+  "from": 41,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1139,
+  "gy": 829,
+  "level": 0,
+  "what": "walls",
+  "from": 96,
+  "to": 105,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1140,
+  "gy": 828,
+  "level": 0,
+  "what": "walls",
+  "from": 32,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1140,
+  "gy": 829,
+  "level": 0,
+  "what": "walls",
+  "from": 125,
+  "to": 84,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1141,
+  "gy": 827,
+  "level": 0,
+  "what": "walls",
+  "from": 64,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1142,
+  "gy": 745,
+  "level": 0,
+  "what": "walls",
+  "from": 68,
+  "to": 238,
+  "why": "nothing to stand on"
+ },
+ {
+  "c": 0,
+  "gx": 1144,
+  "gy": 829,
+  "level": 0,
+  "what": "walls",
+  "from": 234,
+  "to": 170,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1145,
+  "gy": 814,
+  "level": 0,
+  "what": "walls",
+  "from": 41,
+  "to": 40,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1145,
+  "gy": 815,
+  "level": 0,
+  "what": "walls",
+  "from": 32,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1146,
+  "gy": 747,
+  "level": 0,
+  "what": "walls",
+  "from": 238,
+  "to": 170,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1146,
+  "gy": 752,
+  "level": 0,
+  "what": "walls",
+  "from": 198,
+  "to": 214,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1146,
+  "gy": 754,
+  "level": 0,
+  "what": "walls",
+  "from": 198,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1146,
+  "gy": 760,
+  "level": 0,
+  "what": "walls",
+  "from": 32,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1146,
+  "gy": 814,
+  "level": 0,
+  "what": "walls",
+  "from": 70,
+  "to": 185,
+  "why": "too steep or walled+open"
+ },
+ {
+  "c": 0,
+  "gx": 1146,
+  "gy": 815,
+  "level": 0,
+  "what": "walls",
+  "from": 41,
+  "to": 33,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1147,
+  "gy": 743,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 1,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1147,
+  "gy": 744,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 32,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1147,
+  "gy": 751,
+  "level": 0,
+  "what": "walls",
+  "from": 64,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1147,
+  "gy": 752,
+  "level": 0,
+  "what": "walls",
+  "from": 64,
+  "to": 68,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1147,
+  "gy": 753,
+  "level": 0,
+  "what": "walls",
+  "from": 70,
+  "to": 64,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1147,
+  "gy": 754,
+  "level": 0,
+  "what": "walls",
+  "from": 64,
+  "to": 66,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1147,
+  "gy": 755,
+  "level": 0,
+  "what": "walls",
+  "from": 70,
+  "to": 214,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1147,
+  "gy": 815,
+  "level": 0,
+  "what": "walls",
+  "from": 138,
+  "to": 130,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1147,
+  "gy": 817,
+  "level": 0,
+  "what": "walls",
+  "from": 32,
+  "to": 33,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1147,
+  "gy": 818,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 32,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1148,
+  "gy": 743,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 254,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1148,
+  "gy": 744,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 8,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1148,
+  "gy": 755,
+  "level": 0,
+  "what": "walls",
+  "from": 64,
+  "to": 84,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1148,
+  "gy": 759,
+  "level": 0,
+  "what": "walls",
+  "from": 206,
+  "to": 202,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1148,
+  "gy": 815,
+  "level": 0,
+  "what": "walls",
+  "from": 144,
+  "to": 186,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1148,
+  "gy": 816,
+  "level": 0,
+  "what": "walls",
+  "from": 85,
+  "to": 213,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1148,
+  "gy": 817,
+  "level": 0,
+  "what": "walls",
+  "from": 57,
+  "to": 8,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1148,
+  "gy": 818,
+  "level": 0,
+  "what": "walls",
+  "from": 49,
+  "to": 57,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1148,
+  "gy": 822,
+  "level": 0,
+  "what": "walls",
+  "from": 17,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1149,
+  "gy": 744,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 128,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1149,
+  "gy": 752,
+  "level": 0,
+  "what": "walls",
+  "from": 16,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1149,
+  "gy": 755,
+  "level": 0,
+  "what": "walls",
+  "from": 117,
+  "to": 85,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1149,
+  "gy": 758,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 2,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1149,
+  "gy": 805,
+  "level": 0,
+  "what": "walls",
+  "from": 61,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1149,
+  "gy": 810,
+  "level": 0,
+  "what": "walls",
+  "from": 84,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1149,
+  "gy": 814,
+  "level": 0,
+  "what": "walls",
+  "from": 185,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1149,
+  "gy": 815,
+  "level": 0,
+  "what": "walls",
+  "from": 53,
+  "to": 189,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1150,
+  "gy": 752,
+  "level": 0,
+  "what": "walls",
+  "from": 84,
+  "to": 20,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1150,
+  "gy": 754,
+  "level": 0,
+  "what": "walls",
+  "from": 96,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1151,
+  "gy": 753,
+  "level": 0,
+  "what": "walls",
+  "from": 232,
+  "to": 168,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1151,
+  "gy": 790,
+  "level": 0,
+  "what": "walls",
+  "from": 16,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1151,
+  "gy": 813,
+  "level": 0,
+  "what": "walls",
+  "from": 32,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1152,
+  "gy": 748,
+  "level": 0,
+  "what": "walls",
+  "from": 16,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1152,
+  "gy": 749,
+  "level": 0,
+  "what": "walls",
+  "from": 21,
+  "to": 4,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1152,
+  "gy": 750,
+  "level": 0,
+  "what": "walls",
+  "from": 215,
+  "to": 255,
+  "why": "nothing to stand on"
+ },
+ {
+  "c": 0,
+  "gx": 1152,
+  "gy": 751,
+  "level": 0,
+  "what": "walls",
+  "from": 215,
+  "to": 214,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1152,
+  "gy": 754,
+  "level": 0,
+  "what": "walls",
+  "from": 53,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1152,
+  "gy": 782,
+  "level": 0,
+  "what": "walls",
+  "from": 254,
+  "to": 255,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1152,
+  "gy": 783,
+  "level": 0,
+  "what": "walls",
+  "from": 40,
+  "to": 8,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1152,
+  "gy": 791,
+  "level": 0,
+  "what": "walls",
+  "from": 128,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1152,
+  "gy": 812,
+  "level": 0,
+  "what": "walls",
+  "from": 198,
+  "to": 130,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1152,
+  "gy": 813,
+  "level": 0,
+  "what": "walls",
+  "from": 168,
+  "to": 32,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1152,
+  "gy": 824,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 234,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1152,
+  "gy": 825,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 130,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1152,
+  "gy": 829,
+  "level": 0,
+  "what": "walls",
+  "from": 97,
+  "to": 33,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1153,
+  "gy": 782,
+  "level": 0,
+  "what": "walls",
+  "from": 212,
+  "to": 148,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1153,
+  "gy": 783,
+  "level": 0,
+  "what": "walls",
+  "from": 168,
+  "to": 255,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1153,
+  "gy": 810,
+  "level": 0,
+  "what": "walls",
+  "from": 128,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1153,
+  "gy": 824,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 169,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1154,
+  "gy": 750,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 16,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1154,
+  "gy": 751,
+  "level": 0,
+  "what": "walls",
+  "from": 84,
+  "to": 85,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1154,
+  "gy": 786,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 255,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1154,
+  "gy": 810,
+  "level": 0,
+  "what": "walls",
+  "from": 17,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1154,
+  "gy": 811,
+  "level": 0,
+  "what": "walls",
+  "from": 49,
+  "to": 17,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1155,
+  "gy": 749,
+  "level": 0,
+  "what": "walls",
+  "from": 41,
+  "to": 57,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1155,
+  "gy": 750,
+  "level": 0,
+  "what": "walls",
+  "from": 32,
+  "to": 53,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1155,
+  "gy": 751,
+  "level": 0,
+  "what": "walls",
+  "from": 84,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1155,
+  "gy": 769,
+  "level": 0,
+  "what": "walls",
+  "from": 33,
+  "to": 32,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1155,
+  "gy": 784,
+  "level": 0,
+  "what": "walls",
+  "from": 4,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1155,
+  "gy": 785,
+  "level": 0,
+  "what": "walls",
+  "from": 41,
+  "to": 33,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1155,
+  "gy": 786,
+  "level": 0,
+  "what": "walls",
+  "from": 32,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1155,
+  "gy": 810,
+  "level": 0,
+  "what": "walls",
+  "from": 66,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1155,
+  "gy": 811,
+  "level": 0,
+  "what": "walls",
+  "from": 210,
+  "to": 66,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1155,
+  "gy": 813,
+  "level": 0,
+  "what": "walls",
+  "from": 185,
+  "to": 128,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1155,
+  "gy": 814,
+  "level": 0,
+  "what": "walls",
+  "from": 49,
+  "to": 57,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1155,
+  "gy": 825,
+  "level": 0,
+  "what": "walls",
+  "from": 49,
+  "to": 33,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1155,
+  "gy": 826,
+  "level": 0,
+  "what": "walls",
+  "from": 33,
+  "to": 32,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1155,
+  "gy": 827,
+  "level": 0,
+  "what": "walls",
+  "from": 32,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1156,
+  "gy": 769,
+  "level": 0,
+  "what": "walls",
+  "from": 226,
+  "to": 224,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1156,
+  "gy": 785,
+  "level": 0,
+  "what": "walls",
+  "from": 66,
+  "to": 2,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1156,
+  "gy": 812,
+  "level": 0,
+  "what": "walls",
+  "from": 128,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1156,
+  "gy": 825,
+  "level": 0,
+  "what": "walls",
+  "from": 194,
+  "to": 198,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1156,
+  "gy": 826,
+  "level": 0,
+  "what": "walls",
+  "from": 198,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1156,
+  "gy": 827,
+  "level": 0,
+  "what": "walls",
+  "from": 41,
+  "to": 33,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1157,
+  "gy": 825,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 64,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1157,
+  "gy": 826,
+  "level": 0,
+  "what": "walls",
+  "from": 64,
+  "to": 66,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1157,
+  "gy": 827,
+  "level": 0,
+  "what": "walls",
+  "from": 70,
+  "to": 198,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1158,
+  "gy": 786,
+  "level": 0,
+  "what": "walls",
+  "from": 86,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1158,
+  "gy": 790,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 255,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1158,
+  "gy": 791,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 243,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1159,
+  "gy": 777,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 16,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1159,
+  "gy": 778,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 1,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1159,
+  "gy": 779,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 32,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1159,
+  "gy": 784,
+  "level": 0,
+  "what": "walls",
+  "from": 61,
+  "to": 255,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1159,
+  "gy": 824,
+  "level": 0,
+  "what": "walls",
+  "from": 185,
+  "to": 136,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1160,
+  "gy": 777,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 4,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1160,
+  "gy": 778,
+  "level": 0,
+  "what": "walls",
+  "from": 17,
+  "to": 222,
+  "why": "too steep or walled+open"
+ },
+ {
+  "c": 0,
+  "gx": 1160,
+  "gy": 779,
+  "level": 0,
+  "what": "walls",
+  "from": 222,
+  "to": 24,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1160,
+  "gy": 823,
+  "level": 0,
+  "what": "walls",
+  "from": 234,
+  "to": 170,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1160,
+  "gy": 824,
+  "level": 0,
+  "what": "walls",
+  "from": 194,
+  "to": 192,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1160,
+  "gy": 825,
+  "level": 0,
+  "what": "walls",
+  "from": 198,
+  "to": 70,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1160,
+  "gy": 827,
+  "level": 0,
+  "what": "walls",
+  "from": 70,
+  "to": 64,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1161,
+  "gy": 777,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 64,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1161,
+  "gy": 778,
+  "level": 0,
+  "what": "walls",
+  "from": 2,
+  "to": 64,
+  "why": "too steep or walled+open"
+ },
+ {
+  "c": 0,
+  "gx": 1161,
+  "gy": 779,
+  "level": 0,
+  "what": "walls",
+  "from": 196,
+  "to": 140,
+  "why": "too steep or walled+open"
+ },
+ {
+  "c": 0,
+  "gx": 1162,
+  "gy": 809,
+  "level": 0,
+  "what": "walls",
+  "from": 64,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1163,
+  "gy": 827,
+  "level": 0,
+  "what": "walls",
+  "from": 230,
+  "to": 247,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1165,
+  "gy": 822,
+  "level": 0,
+  "what": "walls",
+  "from": 189,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1166,
+  "gy": 823,
+  "level": 0,
+  "what": "walls",
+  "from": 170,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1167,
+  "gy": 811,
+  "level": 0,
+  "what": "walls",
+  "from": 251,
+  "to": 16,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1167,
+  "gy": 812,
+  "level": 0,
+  "what": "walls",
+  "from": 251,
+  "to": 17,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1167,
+  "gy": 822,
+  "level": 0,
+  "what": "walls",
+  "from": 138,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1167,
+  "gy": 823,
+  "level": 0,
+  "what": "walls",
+  "from": 128,
+  "to": 130,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1168,
+  "gy": 811,
+  "level": 0,
+  "what": "walls",
+  "from": 189,
+  "to": 53,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1168,
+  "gy": 824,
+  "level": 0,
+  "what": "walls",
+  "from": 49,
+  "to": 33,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1169,
+  "gy": 815,
+  "level": 0,
+  "what": "walls",
+  "from": 138,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1169,
+  "gy": 824,
+  "level": 0,
+  "what": "walls",
+  "from": 238,
+  "to": 206,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1169,
+  "gy": 825,
+  "level": 0,
+  "what": "walls",
+  "from": 169,
+  "to": 41,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1172,
+  "gy": 777,
+  "level": 0,
+  "what": "walls",
+  "from": 234,
+  "to": 32,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1172,
+  "gy": 778,
+  "level": 0,
+  "what": "walls",
+  "from": 194,
+  "to": 206,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1172,
+  "gy": 779,
+  "level": 0,
+  "what": "walls",
+  "from": 130,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1172,
+  "gy": 815,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 119,
+  "why": "nothing to stand on"
+ },
+ {
+  "c": 0,
+  "gx": 1172,
+  "gy": 826,
+  "level": 0,
+  "what": "walls",
+  "from": 136,
+  "to": 189,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1172,
+  "gy": 827,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 8,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1173,
+  "gy": 775,
+  "level": 0,
+  "what": "walls",
+  "from": 65,
+  "to": 1,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1173,
+  "gy": 776,
+  "level": 0,
+  "what": "walls",
+  "from": 234,
+  "to": 202,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1173,
+  "gy": 777,
+  "level": 0,
+  "what": "walls",
+  "from": 194,
+  "to": 130,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1173,
+  "gy": 779,
+  "level": 0,
+  "what": "walls",
+  "from": 194,
+  "to": 130,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1173,
+  "gy": 780,
+  "level": 0,
+  "what": "walls",
+  "from": 198,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1173,
+  "gy": 811,
+  "level": 0,
+  "what": "walls",
+  "from": 169,
+  "to": 185,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1173,
+  "gy": 812,
+  "level": 0,
+  "what": "walls",
+  "from": 32,
+  "to": 49,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1173,
+  "gy": 825,
+  "level": 0,
+  "what": "walls",
+  "from": 130,
+  "to": 194,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1173,
+  "gy": 826,
+  "level": 0,
+  "what": "walls",
+  "from": 128,
+  "to": 130,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1173,
+  "gy": 827,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 128,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1174,
+  "gy": 775,
+  "level": 0,
+  "what": "walls",
+  "from": 194,
+  "to": 130,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1174,
+  "gy": 808,
+  "level": 0,
+  "what": "walls",
+  "from": 168,
+  "to": 136,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1174,
+  "gy": 809,
+  "level": 0,
+  "what": "walls",
+  "from": 49,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1174,
+  "gy": 811,
+  "level": 0,
+  "what": "walls",
+  "from": 66,
+  "to": 70,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1174,
+  "gy": 812,
+  "level": 0,
+  "what": "walls",
+  "from": 150,
+  "to": 130,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1174,
+  "gy": 813,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 128,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1175,
+  "gy": 807,
+  "level": 0,
+  "what": "walls",
+  "from": 194,
+  "to": 130,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1175,
+  "gy": 812,
+  "level": 0,
+  "what": "walls",
+  "from": 85,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1176,
+  "gy": 767,
+  "level": 0,
+  "what": "walls",
+  "from": 202,
+  "to": 66,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1176,
+  "gy": 768,
+  "level": 0,
+  "what": "walls",
+  "from": 194,
+  "to": 214,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1176,
+  "gy": 769,
+  "level": 0,
+  "what": "walls",
+  "from": 194,
+  "to": 198,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1176,
+  "gy": 770,
+  "level": 0,
+  "what": "walls",
+  "from": 194,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1176,
+  "gy": 801,
+  "level": 0,
+  "what": "walls",
+  "from": 16,
+  "to": 17,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1176,
+  "gy": 807,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 16,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1176,
+  "gy": 808,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 1,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1176,
+  "gy": 809,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 32,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1176,
+  "gy": 810,
+  "level": 0,
+  "what": "walls",
+  "from": 16,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1176,
+  "gy": 812,
+  "level": 0,
+  "what": "walls",
+  "from": 116,
+  "to": 4,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1177,
+  "gy": 768,
+  "level": 0,
+  "what": "walls",
+  "from": 64,
+  "to": 68,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1177,
+  "gy": 796,
+  "level": 0,
+  "what": "walls",
+  "from": 66,
+  "to": 70,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1177,
+  "gy": 797,
+  "level": 0,
+  "what": "walls",
+  "from": 198,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1177,
+  "gy": 800,
+  "level": 0,
+  "what": "walls",
+  "from": 57,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1177,
+  "gy": 801,
+  "level": 0,
+  "what": "walls",
+  "from": 117,
+  "to": 64,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1177,
+  "gy": 807,
+  "level": 0,
+  "what": "walls",
+  "from": 49,
+  "to": 53,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1177,
+  "gy": 808,
+  "level": 0,
+  "what": "walls",
+  "from": 33,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1177,
+  "gy": 809,
+  "level": 0,
+  "what": "walls",
+  "from": 32,
+  "to": 40,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1178,
+  "gy": 796,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 64,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1178,
+  "gy": 797,
+  "level": 0,
+  "what": "walls",
+  "from": 64,
+  "to": 66,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1178,
+  "gy": 798,
+  "level": 0,
+  "what": "walls",
+  "from": 2,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1178,
+  "gy": 807,
+  "level": 0,
+  "what": "walls",
+  "from": 194,
+  "to": 130,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1178,
+  "gy": 808,
+  "level": 0,
+  "what": "walls",
+  "from": 198,
+  "to": 196,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1178,
+  "gy": 809,
+  "level": 0,
+  "what": "walls",
+  "from": 41,
+  "to": 169,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1179,
+  "gy": 803,
+  "level": 0,
+  "what": "walls",
+  "from": 17,
+  "to": 1,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1179,
+  "gy": 804,
+  "level": 0,
+  "what": "walls",
+  "from": 49,
+  "to": 32,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1179,
+  "gy": 805,
+  "level": 0,
+  "what": "walls",
+  "from": 247,
+  "to": 16,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1179,
+  "gy": 812,
+  "level": 0,
+  "what": "walls",
+  "from": 33,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1180,
+  "gy": 753,
+  "level": 0,
+  "what": "walls",
+  "from": 16,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1180,
+  "gy": 754,
+  "level": 0,
+  "what": "walls",
+  "from": 1,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1180,
+  "gy": 755,
+  "level": 0,
+  "what": "walls",
+  "from": 32,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1180,
+  "gy": 798,
+  "level": 0,
+  "what": "walls",
+  "from": 226,
+  "to": 98,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1180,
+  "gy": 803,
+  "level": 0,
+  "what": "walls",
+  "from": 234,
+  "to": 238,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1180,
+  "gy": 804,
+  "level": 0,
+  "what": "walls",
+  "from": 194,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1180,
+  "gy": 805,
+  "level": 0,
+  "what": "walls",
+  "from": 194,
+  "to": 64,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1180,
+  "gy": 806,
+  "level": 0,
+  "what": "walls",
+  "from": 194,
+  "to": 202,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1180,
+  "gy": 807,
+  "level": 0,
+  "what": "walls",
+  "from": 194,
+  "to": 130,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1180,
+  "gy": 821,
+  "level": 0,
+  "what": "walls",
+  "from": 202,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1180,
+  "gy": 822,
+  "level": 0,
+  "what": "walls",
+  "from": 194,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1180,
+  "gy": 823,
+  "level": 0,
+  "what": "walls",
+  "from": 194,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1180,
+  "gy": 824,
+  "level": 0,
+  "what": "walls",
+  "from": 194,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1180,
+  "gy": 828,
+  "level": 0,
+  "what": "walls",
+  "from": 202,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1181,
+  "gy": 754,
+  "level": 0,
+  "what": "walls",
+  "from": 226,
+  "to": 32,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1181,
+  "gy": 755,
+  "level": 0,
+  "what": "walls",
+  "from": 194,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1181,
+  "gy": 756,
+  "level": 0,
+  "what": "walls",
+  "from": 194,
+  "to": 32,
+  "why": "too steep or walled+open"
+ },
+ {
+  "c": 0,
+  "gx": 1181,
+  "gy": 757,
+  "level": 0,
+  "what": "walls",
+  "from": 206,
+  "to": 84,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1181,
+  "gy": 797,
+  "level": 0,
+  "what": "walls",
+  "from": 194,
+  "to": 66,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1181,
+  "gy": 803,
+  "level": 0,
+  "what": "walls",
+  "from": 128,
+  "to": 192,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1181,
+  "gy": 804,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 66,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1181,
+  "gy": 805,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 130,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1181,
+  "gy": 806,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 128,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1181,
+  "gy": 810,
+  "level": 0,
+  "what": "walls",
+  "from": 64,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1181,
+  "gy": 817,
+  "level": 0,
+  "what": "walls",
+  "from": 202,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1181,
+  "gy": 822,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 2,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1181,
+  "gy": 823,
+  "level": 0,
+  "what": "walls",
+  "from": 64,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1182,
+  "gy": 752,
+  "level": 0,
+  "what": "walls",
+  "from": 202,
+  "to": 66,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1182,
+  "gy": 754,
+  "level": 0,
+  "what": "walls",
+  "from": 198,
+  "to": 194,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1182,
+  "gy": 756,
+  "level": 0,
+  "what": "walls",
+  "from": 194,
+  "to": 250,
+  "why": "nothing to stand on"
+ },
+ {
+  "c": 0,
+  "gx": 1182,
+  "gy": 757,
+  "level": 0,
+  "what": "walls",
+  "from": 202,
+  "to": 219,
+  "why": "nothing to stand on"
+ },
+ {
+  "c": 0,
+  "gx": 1182,
+  "gy": 766,
+  "level": 0,
+  "what": "walls",
+  "from": 70,
+  "to": 68,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1182,
+  "gy": 802,
+  "level": 0,
+  "what": "walls",
+  "from": 64,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1182,
+  "gy": 806,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 16,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1182,
+  "gy": 807,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 1,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1182,
+  "gy": 808,
+  "level": 0,
+  "what": "walls",
+  "from": 32,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1182,
+  "gy": 810,
+  "level": 0,
+  "what": "walls",
+  "from": 81,
+  "to": 17,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1182,
+  "gy": 816,
+  "level": 0,
+  "what": "walls",
+  "from": 138,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1182,
+  "gy": 817,
+  "level": 0,
+  "what": "walls",
+  "from": 128,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1182,
+  "gy": 819,
+  "level": 0,
+  "what": "walls",
+  "from": 87,
+  "to": 21,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1182,
+  "gy": 822,
+  "level": 0,
+  "what": "walls",
+  "from": 194,
+  "to": 198,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1182,
+  "gy": 823,
+  "level": 0,
+  "what": "walls",
+  "from": 194,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1182,
+  "gy": 824,
+  "level": 0,
+  "what": "walls",
+  "from": 198,
+  "to": 4,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1182,
+  "gy": 825,
+  "level": 0,
+  "what": "walls",
+  "from": 49,
+  "to": 33,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1183,
+  "gy": 754,
+  "level": 0,
+  "what": "walls",
+  "from": 17,
+  "to": 85,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1183,
+  "gy": 756,
+  "level": 0,
+  "what": "walls",
+  "from": 234,
+  "to": 254,
+  "why": "nothing to stand on"
+ },
+ {
+  "c": 0,
+  "gx": 1183,
+  "gy": 806,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 4,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1183,
+  "gy": 807,
+  "level": 0,
+  "what": "walls",
+  "from": 64,
+  "to": 170,
+  "why": "too steep or walled+open"
+ },
+ {
+  "c": 0,
+  "gx": 1183,
+  "gy": 814,
+  "level": 0,
+  "what": "walls",
+  "from": 32,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1183,
+  "gy": 822,
+  "level": 0,
+  "what": "walls",
+  "from": 32,
+  "to": 96,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1183,
+  "gy": 823,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 66,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1183,
+  "gy": 824,
+  "level": 0,
+  "what": "walls",
+  "from": 66,
+  "to": 194,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1183,
+  "gy": 825,
+  "level": 0,
+  "what": "walls",
+  "from": 194,
+  "to": 130,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1183,
+  "gy": 826,
+  "level": 0,
+  "what": "walls",
+  "from": 128,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1184,
+  "gy": 757,
+  "level": 0,
+  "what": "walls",
+  "from": 162,
+  "to": 160,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1184,
+  "gy": 763,
+  "level": 0,
+  "what": "walls",
+  "from": 218,
+  "to": 80,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1184,
+  "gy": 765,
+  "level": 0,
+  "what": "walls",
+  "from": 169,
+  "to": 41,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1184,
+  "gy": 767,
+  "level": 0,
+  "what": "walls",
+  "from": 138,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1184,
+  "gy": 806,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 64,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1184,
+  "gy": 813,
+  "level": 0,
+  "what": "walls",
+  "from": 64,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1184,
+  "gy": 821,
+  "level": 0,
+  "what": "walls",
+  "from": 194,
+  "to": 198,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1184,
+  "gy": 822,
+  "level": 0,
+  "what": "walls",
+  "from": 198,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1185,
+  "gy": 768,
+  "level": 0,
+  "what": "walls",
+  "from": 96,
+  "to": 32,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1185,
+  "gy": 770,
+  "level": 0,
+  "what": "walls",
+  "from": 214,
+  "to": 255,
+  "why": "nothing to stand on"
+ },
+ {
+  "c": 0,
+  "gx": 1185,
+  "gy": 771,
+  "level": 0,
+  "what": "walls",
+  "from": 238,
+  "to": 239,
+  "why": "nothing to stand on"
+ },
+ {
+  "c": 0,
+  "gx": 1185,
+  "gy": 821,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 64,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1185,
+  "gy": 822,
+  "level": 0,
+  "what": "walls",
+  "from": 64,
+  "to": 66,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1185,
+  "gy": 823,
+  "level": 0,
+  "what": "walls",
+  "from": 66,
+  "to": 194,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1185,
+  "gy": 824,
+  "level": 0,
+  "what": "walls",
+  "from": 198,
+  "to": 194,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1185,
+  "gy": 825,
+  "level": 0,
+  "what": "walls",
+  "from": 170,
+  "to": 130,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1185,
+  "gy": 829,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 16,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1186,
+  "gy": 761,
+  "level": 0,
+  "what": "walls",
+  "from": 130,
+  "to": 2,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1186,
+  "gy": 797,
+  "level": 0,
+  "what": "walls",
+  "from": 176,
+  "to": 160,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1186,
+  "gy": 807,
+  "level": 0,
+  "what": "walls",
+  "from": 144,
+  "to": 128,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1186,
+  "gy": 812,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 17,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1186,
+  "gy": 822,
+  "level": 0,
+  "what": "walls",
+  "from": 194,
+  "to": 202,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1186,
+  "gy": 824,
+  "level": 0,
+  "what": "walls",
+  "from": 198,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1186,
+  "gy": 827,
+  "level": 0,
+  "what": "walls",
+  "from": 247,
+  "to": 49,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1186,
+  "gy": 829,
+  "level": 0,
+  "what": "walls",
+  "from": 48,
+  "to": 186,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1187,
+  "gy": 797,
+  "level": 0,
+  "what": "walls",
+  "from": 86,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1187,
+  "gy": 798,
+  "level": 0,
+  "what": "walls",
+  "from": 128,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1187,
+  "gy": 808,
+  "level": 0,
+  "what": "walls",
+  "from": 144,
+  "to": 16,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1187,
+  "gy": 812,
+  "level": 0,
+  "what": "walls",
+  "from": 168,
+  "to": 170,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1187,
+  "gy": 813,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 128,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1187,
+  "gy": 820,
+  "level": 0,
+  "what": "walls",
+  "from": 96,
+  "to": 32,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1187,
+  "gy": 825,
+  "level": 0,
+  "what": "walls",
+  "from": 20,
+  "to": 4,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1187,
+  "gy": 827,
+  "level": 0,
+  "what": "walls",
+  "from": 194,
+  "to": 251,
+  "why": "nothing to stand on"
+ },
+ {
+  "c": 0,
+  "gx": 1187,
+  "gy": 828,
+  "level": 0,
+  "what": "walls",
+  "from": 218,
+  "to": 251,
+  "why": "nothing to stand on"
+ },
+ {
+  "c": 0,
+  "gx": 1188,
+  "gy": 757,
+  "level": 0,
+  "what": "walls",
+  "from": 98,
+  "to": 32,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1188,
+  "gy": 767,
+  "level": 0,
+  "what": "walls",
+  "from": 130,
+  "to": 2,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1188,
+  "gy": 768,
+  "level": 0,
+  "what": "walls",
+  "from": 222,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1188,
+  "gy": 771,
+  "level": 0,
+  "what": "walls",
+  "from": 86,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1188,
+  "gy": 774,
+  "level": 0,
+  "what": "walls",
+  "from": 66,
+  "to": 64,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1188,
+  "gy": 797,
+  "level": 0,
+  "what": "walls",
+  "from": 85,
+  "to": 119,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1188,
+  "gy": 814,
+  "level": 0,
+  "what": "walls",
+  "from": 142,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1188,
+  "gy": 815,
+  "level": 0,
+  "what": "walls",
+  "from": 1,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1188,
+  "gy": 816,
+  "level": 0,
+  "what": "walls",
+  "from": 32,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1188,
+  "gy": 818,
+  "level": 0,
+  "what": "walls",
+  "from": 1,
+  "to": 17,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1188,
+  "gy": 826,
+  "level": 0,
+  "what": "walls",
+  "from": 192,
+  "to": 64,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1189,
+  "gy": 773,
+  "level": 0,
+  "what": "walls",
+  "from": 168,
+  "to": 32,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1189,
+  "gy": 775,
+  "level": 0,
+  "what": "walls",
+  "from": 234,
+  "to": 98,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1189,
+  "gy": 805,
+  "level": 0,
+  "what": "walls",
+  "from": 234,
+  "to": 64,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1189,
+  "gy": 806,
+  "level": 0,
+  "what": "walls",
+  "from": 210,
+  "to": 250,
+  "why": "nothing to stand on"
+ },
+ {
+  "c": 0,
+  "gx": 1189,
+  "gy": 808,
+  "level": 0,
+  "what": "walls",
+  "from": 128,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1189,
+  "gy": 810,
+  "level": 0,
+  "what": "walls",
+  "from": 128,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1189,
+  "gy": 814,
+  "level": 0,
+  "what": "walls",
+  "from": 192,
+  "to": 64,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1189,
+  "gy": 815,
+  "level": 0,
+  "what": "walls",
+  "from": 66,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1189,
+  "gy": 819,
+  "level": 0,
+  "what": "walls",
+  "from": 104,
+  "to": 200,
+  "why": "too steep or walled+open"
+ },
+ {
+  "c": 0,
+  "gx": 1189,
+  "gy": 820,
+  "level": 0,
+  "what": "walls",
+  "from": 70,
+  "to": 66,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1189,
+  "gy": 823,
+  "level": 0,
+  "what": "walls",
+  "from": 57,
+  "to": 255,
+  "why": "nothing to stand on"
+ },
+ {
+  "c": 0,
+  "gx": 1190,
+  "gy": 767,
+  "level": 0,
+  "what": "walls",
+  "from": 128,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1190,
+  "gy": 809,
+  "level": 0,
+  "what": "walls",
+  "from": 238,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1190,
+  "gy": 818,
+  "level": 0,
+  "what": "walls",
+  "from": 64,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1190,
+  "gy": 825,
+  "level": 0,
+  "what": "walls",
+  "from": 234,
+  "to": 170,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1191,
+  "gy": 766,
+  "level": 0,
+  "what": "walls",
+  "from": 128,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1191,
+  "gy": 769,
+  "level": 0,
+  "what": "walls",
+  "from": 32,
+  "to": 8,
+  "why": "too steep or walled+open"
+ },
+ {
+  "c": 0,
+  "gx": 1191,
+  "gy": 807,
+  "level": 0,
+  "what": "walls",
+  "from": 49,
+  "to": 33,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1191,
+  "gy": 808,
+  "level": 0,
+  "what": "walls",
+  "from": 53,
+  "to": 52,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1191,
+  "gy": 810,
+  "level": 0,
+  "what": "walls",
+  "from": 198,
+  "to": 130,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1191,
+  "gy": 812,
+  "level": 0,
+  "what": "walls",
+  "from": 86,
+  "to": 70,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1191,
+  "gy": 825,
+  "level": 0,
+  "what": "walls",
+  "from": 238,
+  "to": 168,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1191,
+  "gy": 826,
+  "level": 0,
+  "what": "walls",
+  "from": 128,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1192,
+  "gy": 768,
+  "level": 0,
+  "what": "walls",
+  "from": 66,
+  "to": 2,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1192,
+  "gy": 808,
+  "level": 0,
+  "what": "walls",
+  "from": 198,
+  "to": 68,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1192,
+  "gy": 813,
+  "level": 0,
+  "what": "walls",
+  "from": 128,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1192,
+  "gy": 816,
+  "level": 0,
+  "what": "walls",
+  "from": 32,
+  "to": 33,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1192,
+  "gy": 825,
+  "level": 0,
+  "what": "walls",
+  "from": 136,
+  "to": 152,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1192,
+  "gy": 826,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 1,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1192,
+  "gy": 827,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 32,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1192,
+  "gy": 828,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 16,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1192,
+  "gy": 829,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 17,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1193,
+  "gy": 752,
+  "level": 0,
+  "what": "walls",
+  "from": 202,
+  "to": 194,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1193,
+  "gy": 800,
+  "level": 0,
+  "what": "walls",
+  "from": 85,
+  "to": 64,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1193,
+  "gy": 805,
+  "level": 0,
+  "what": "walls",
+  "from": 84,
+  "to": 68,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1193,
+  "gy": 806,
+  "level": 0,
+  "what": "walls",
+  "from": 57,
+  "to": 41,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1193,
+  "gy": 816,
+  "level": 0,
+  "what": "walls",
+  "from": 61,
+  "to": 4,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1193,
+  "gy": 817,
+  "level": 0,
+  "what": "walls",
+  "from": 185,
+  "to": 57,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1193,
+  "gy": 821,
+  "level": 0,
+  "what": "walls",
+  "from": 48,
+  "to": 49,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1193,
+  "gy": 822,
+  "level": 0,
+  "what": "walls",
+  "from": 17,
+  "to": 49,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1193,
+  "gy": 825,
+  "level": 0,
+  "what": "walls",
+  "from": 128,
+  "to": 132,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1193,
+  "gy": 826,
+  "level": 0,
+  "what": "walls",
+  "from": 1,
+  "to": 66,
+  "why": "too steep or walled+open"
+ },
+ {
+  "c": 0,
+  "gx": 1193,
+  "gy": 827,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 8,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1193,
+  "gy": 828,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 4,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1193,
+  "gy": 829,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 250,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1194,
+  "gy": 753,
+  "level": 0,
+  "what": "walls",
+  "from": 138,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1194,
+  "gy": 806,
+  "level": 0,
+  "what": "walls",
+  "from": 214,
+  "to": 86,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1194,
+  "gy": 807,
+  "level": 0,
+  "what": "walls",
+  "from": 168,
+  "to": 40,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1194,
+  "gy": 816,
+  "level": 0,
+  "what": "walls",
+  "from": 96,
+  "to": 64,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1194,
+  "gy": 821,
+  "level": 0,
+  "what": "walls",
+  "from": 61,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1194,
+  "gy": 825,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 64,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1194,
+  "gy": 826,
+  "level": 0,
+  "what": "walls",
+  "from": 2,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1194,
+  "gy": 827,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 128,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1194,
+  "gy": 828,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 64,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1195,
+  "gy": 750,
+  "level": 0,
+  "what": "walls",
+  "from": 185,
+  "to": 152,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1195,
+  "gy": 755,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 4,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1195,
+  "gy": 763,
+  "level": 0,
+  "what": "walls",
+  "from": 70,
+  "to": 68,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1195,
+  "gy": 776,
+  "level": 0,
+  "what": "walls",
+  "from": 168,
+  "to": 136,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1195,
+  "gy": 810,
+  "level": 0,
+  "what": "walls",
+  "from": 1,
+  "to": 33,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1195,
+  "gy": 815,
+  "level": 0,
+  "what": "walls",
+  "from": 64,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1195,
+  "gy": 826,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 16,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1195,
+  "gy": 827,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 17,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1195,
+  "gy": 828,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 33,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1195,
+  "gy": 829,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 32,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1196,
+  "gy": 750,
+  "level": 0,
+  "what": "walls",
+  "from": 66,
+  "to": 64,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1196,
+  "gy": 756,
+  "level": 0,
+  "what": "walls",
+  "from": 117,
+  "to": 101,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1196,
+  "gy": 809,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 64,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1196,
+  "gy": 812,
+  "level": 0,
+  "what": "walls",
+  "from": 64,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1196,
+  "gy": 813,
+  "level": 0,
+  "what": "walls",
+  "from": 86,
+  "to": 20,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1196,
+  "gy": 814,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 81,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1196,
+  "gy": 826,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 4,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1196,
+  "gy": 827,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 251,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1196,
+  "gy": 828,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 247,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1196,
+  "gy": 829,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 8,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1197,
+  "gy": 751,
+  "level": 0,
+  "what": "walls",
+  "from": 128,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1197,
+  "gy": 756,
+  "level": 0,
+  "what": "walls",
+  "from": 87,
+  "to": 66,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1197,
+  "gy": 773,
+  "level": 0,
+  "what": "walls",
+  "from": 198,
+  "to": 4,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1197,
+  "gy": 803,
+  "level": 0,
+  "what": "walls",
+  "from": 194,
+  "to": 64,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1197,
+  "gy": 816,
+  "level": 0,
+  "what": "walls",
+  "from": 202,
+  "to": 218,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1197,
+  "gy": 817,
+  "level": 0,
+  "what": "walls",
+  "from": 214,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1197,
+  "gy": 824,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 64,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1197,
+  "gy": 826,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 64,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1197,
+  "gy": 827,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 66,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1197,
+  "gy": 828,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 130,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1197,
+  "gy": 829,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 128,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1198,
+  "gy": 755,
+  "level": 0,
+  "what": "walls",
+  "from": 85,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1198,
+  "gy": 774,
+  "level": 0,
+  "what": "walls",
+  "from": 70,
+  "to": 255,
+  "why": "nothing to stand on"
+ },
+ {
+  "c": 0,
+  "gx": 1198,
+  "gy": 812,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 130,
+  "why": "nothing to stand on"
+ },
+ {
+  "c": 0,
+  "gx": 1199,
+  "gy": 817,
+  "level": 0,
+  "what": "walls",
+  "from": 32,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1199,
+  "gy": 822,
+  "level": 0,
+  "what": "walls",
+  "from": 206,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1200,
+  "gy": 760,
+  "level": 0,
+  "what": "walls",
+  "from": 32,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1200,
+  "gy": 816,
+  "level": 0,
+  "what": "walls",
+  "from": 64,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1200,
+  "gy": 820,
+  "level": 0,
+  "what": "walls",
+  "from": 17,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1200,
+  "gy": 821,
+  "level": 0,
+  "what": "walls",
+  "from": 202,
+  "to": 194,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1200,
+  "gy": 828,
+  "level": 0,
+  "what": "walls",
+  "from": 194,
+  "to": 66,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1200,
+  "gy": 829,
+  "level": 0,
+  "what": "walls",
+  "from": 138,
+  "to": 130,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1201,
+  "gy": 760,
+  "level": 0,
+  "what": "walls",
+  "from": 57,
+  "to": 17,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1201,
+  "gy": 769,
+  "level": 0,
+  "what": "walls",
+  "from": 57,
+  "to": 127,
+  "why": "nothing to stand on"
+ },
+ {
+  "c": 0,
+  "gx": 1201,
+  "gy": 820,
+  "level": 0,
+  "what": "walls",
+  "from": 130,
+  "to": 128,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1201,
+  "gy": 821,
+  "level": 0,
+  "what": "walls",
+  "from": 128,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1202,
+  "gy": 801,
+  "level": 0,
+  "what": "walls",
+  "from": 138,
+  "to": 8,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1202,
+  "gy": 826,
+  "level": 0,
+  "what": "walls",
+  "from": 184,
+  "to": 168,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1203,
+  "gy": 765,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 16,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1203,
+  "gy": 766,
+  "level": 0,
+  "what": "walls",
+  "from": 16,
+  "to": 17,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1203,
+  "gy": 767,
+  "level": 0,
+  "what": "walls",
+  "from": 17,
+  "to": 49,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1203,
+  "gy": 798,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 238,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1203,
+  "gy": 817,
+  "level": 0,
+  "what": "walls",
+  "from": 130,
+  "to": 183,
+  "why": "nothing to stand on"
+ },
+ {
+  "c": 0,
+  "gx": 1203,
+  "gy": 823,
+  "level": 0,
+  "what": "walls",
+  "from": 194,
+  "to": 198,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1203,
+  "gy": 824,
+  "level": 0,
+  "what": "walls",
+  "from": 194,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1203,
+  "gy": 827,
+  "level": 0,
+  "what": "walls",
+  "from": 177,
+  "to": 49,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1204,
+  "gy": 760,
+  "level": 0,
+  "what": "walls",
+  "from": 32,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1204,
+  "gy": 765,
+  "level": 0,
+  "what": "walls",
+  "from": 49,
+  "to": 53,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1204,
+  "gy": 766,
+  "level": 0,
+  "what": "walls",
+  "from": 53,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1204,
+  "gy": 767,
+  "level": 0,
+  "what": "walls",
+  "from": 117,
+  "to": 64,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1204,
+  "gy": 785,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 9,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1204,
+  "gy": 786,
+  "level": 0,
+  "what": "walls",
+  "from": 16,
+  "to": 48,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1204,
+  "gy": 787,
+  "level": 0,
+  "what": "walls",
+  "from": 49,
+  "to": 17,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1204,
+  "gy": 801,
+  "level": 0,
+  "what": "walls",
+  "from": 16,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1204,
+  "gy": 818,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 16,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1204,
+  "gy": 821,
+  "level": 0,
+  "what": "walls",
+  "from": 130,
+  "to": 170,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1204,
+  "gy": 829,
+  "level": 0,
+  "what": "walls",
+  "from": 210,
+  "to": 255,
+  "why": "nothing to stand on"
+ },
+ {
+  "c": 0,
+  "gx": 1205,
+  "gy": 759,
+  "level": 0,
+  "what": "walls",
+  "from": 33,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1205,
+  "gy": 785,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 255,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1205,
+  "gy": 786,
+  "level": 0,
+  "what": "walls",
+  "from": 68,
+  "to": 12,
+  "why": "too steep or walled+open"
+ },
+ {
+  "c": 0,
+  "gx": 1205,
+  "gy": 802,
+  "level": 0,
+  "what": "walls",
+  "from": 32,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1205,
+  "gy": 813,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 117,
+  "why": "nothing to stand on"
+ },
+ {
+  "c": 0,
+  "gx": 1205,
+  "gy": 814,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 32,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1205,
+  "gy": 818,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 20,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1205,
+  "gy": 829,
+  "level": 0,
+  "what": "walls",
+  "from": 130,
+  "to": 66,
+  "why": "too steep or walled+open"
+ },
+ {
+  "c": 0,
+  "gx": 1206,
+  "gy": 784,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 64,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1206,
+  "gy": 785,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 2,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1206,
+  "gy": 786,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 128,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1206,
+  "gy": 792,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 170,
+  "why": "nothing to stand on"
+ },
+ {
+  "c": 0,
+  "gx": 1206,
+  "gy": 801,
+  "level": 0,
+  "what": "walls",
+  "from": 64,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1206,
+  "gy": 813,
+  "level": 0,
+  "what": "walls",
+  "from": 2,
+  "to": 66,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1206,
+  "gy": 819,
+  "level": 0,
+  "what": "walls",
+  "from": 214,
+  "to": 192,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1206,
+  "gy": 824,
+  "level": 0,
+  "what": "walls",
+  "from": 57,
+  "to": 255,
+  "why": "nothing to stand on"
+ },
+ {
+  "c": 0,
+  "gx": 1207,
+  "gy": 803,
+  "level": 0,
+  "what": "walls",
+  "from": 170,
+  "to": 2,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1207,
+  "gy": 804,
+  "level": 0,
+  "what": "walls",
+  "from": 128,
+  "to": 40,
+  "why": "too steep or walled+open"
+ },
+ {
+  "c": 0,
+  "gx": 1208,
+  "gy": 767,
+  "level": 0,
+  "what": "walls",
+  "from": 21,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1208,
+  "gy": 797,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 21,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1208,
+  "gy": 803,
+  "level": 0,
+  "what": "walls",
+  "from": 138,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1208,
+  "gy": 804,
+  "level": 0,
+  "what": "walls",
+  "from": 128,
+  "to": 136,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1208,
+  "gy": 823,
+  "level": 0,
+  "what": "walls",
+  "from": 16,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1208,
+  "gy": 824,
+  "level": 0,
+  "what": "walls",
+  "from": 21,
+  "to": 20,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1209,
+  "gy": 792,
+  "level": 0,
+  "what": "walls",
+  "from": 168,
+  "to": 185,
+  "why": "nothing to stand on"
+ },
+ {
+  "c": 0,
+  "gx": 1209,
+  "gy": 801,
+  "level": 0,
+  "what": "walls",
+  "from": 194,
+  "to": 66,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1209,
+  "gy": 802,
+  "level": 0,
+  "what": "walls",
+  "from": 130,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1209,
+  "gy": 803,
+  "level": 0,
+  "what": "walls",
+  "from": 128,
+  "to": 130,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1209,
+  "gy": 804,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 128,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1209,
+  "gy": 828,
+  "level": 0,
+  "what": "walls",
+  "from": 234,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1209,
+  "gy": 829,
+  "level": 0,
+  "what": "walls",
+  "from": 198,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1210,
+  "gy": 793,
+  "level": 0,
+  "what": "walls",
+  "from": 53,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1210,
+  "gy": 827,
+  "level": 0,
+  "what": "walls",
+  "from": 170,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1458,
+  "gy": 630,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 16,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1458,
+  "gy": 631,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 1,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1458,
+  "gy": 632,
+  "level": 0,
+  "what": "walls",
+  "from": 169,
+  "to": 168,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1458,
+  "gy": 649,
+  "level": 0,
+  "what": "walls",
+  "from": 194,
+  "to": 215,
+  "why": "nothing to stand on"
+ },
+ {
+  "c": 0,
+  "gx": 1459,
+  "gy": 631,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 247,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1459,
+  "gy": 632,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 8,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1460,
+  "gy": 630,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 64,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1460,
+  "gy": 631,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 2,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1460,
+  "gy": 632,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 128,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1460,
+  "gy": 633,
+  "level": 0,
+  "what": "walls",
+  "from": 234,
+  "to": 64,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1461,
+  "gy": 622,
+  "level": 0,
+  "what": "walls",
+  "from": 21,
+  "to": 53,
+  "why": "nothing to stand on"
+ },
+ {
+  "c": 0,
+  "gx": 1461,
+  "gy": 623,
+  "level": 0,
+  "what": "walls",
+  "from": 44,
+  "to": 28,
+  "why": "too steep or walled+open"
+ },
+ {
+  "c": 0,
+  "gx": 1461,
+  "gy": 624,
+  "level": 0,
+  "what": "walls",
+  "from": 84,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1461,
+  "gy": 635,
+  "level": 0,
+  "what": "walls",
+  "from": 128,
+  "to": 168,
+  "why": "nothing to stand on"
+ },
+ {
+  "c": 0,
+  "gx": 1462,
+  "gy": 599,
+  "level": 0,
+  "what": "walls",
+  "from": 33,
+  "to": 53,
+  "why": "nothing to stand on"
+ },
+ {
+  "c": 0,
+  "gx": 1462,
+  "gy": 619,
+  "level": 0,
+  "what": "walls",
+  "from": 1,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1462,
+  "gy": 622,
+  "level": 0,
+  "what": "walls",
+  "from": 64,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1462,
+  "gy": 623,
+  "level": 0,
+  "what": "walls",
+  "from": 208,
+  "to": 212,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1462,
+  "gy": 624,
+  "level": 0,
+  "what": "walls",
+  "from": 87,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1462,
+  "gy": 635,
+  "level": 0,
+  "what": "walls",
+  "from": 1,
+  "to": 169,
+  "why": "nothing to stand on"
+ },
+ {
+  "c": 0,
+  "gx": 1463,
+  "gy": 599,
+  "level": 0,
+  "what": "walls",
+  "from": 41,
+  "to": 125,
+  "why": "nothing to stand on"
+ },
+ {
+  "c": 0,
+  "gx": 1463,
+  "gy": 602,
+  "level": 0,
+  "what": "walls",
+  "from": 33,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1463,
+  "gy": 635,
+  "level": 0,
+  "what": "walls",
+  "from": 32,
+  "to": 168,
+  "why": "nothing to stand on"
+ },
+ {
+  "c": 0,
+  "gx": 1464,
+  "gy": 597,
+  "level": 0,
+  "what": "walls",
+  "from": 33,
+  "to": 53,
+  "why": "nothing to stand on"
+ },
+ {
+  "c": 0,
+  "gx": 1464,
+  "gy": 599,
+  "level": 0,
+  "what": "walls",
+  "from": 40,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1464,
+  "gy": 635,
+  "level": 0,
+  "what": "walls",
+  "from": 57,
+  "to": 185,
+  "why": "nothing to stand on"
+ },
+ {
+  "c": 0,
+  "gx": 1465,
+  "gy": 602,
+  "level": 0,
+  "what": "walls",
+  "from": 16,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1465,
+  "gy": 618,
+  "level": 0,
+  "what": "walls",
+  "from": 128,
+  "to": 192,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1466,
+  "gy": 604,
+  "level": 0,
+  "what": "walls",
+  "from": 32,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1466,
+  "gy": 607,
+  "level": 0,
+  "what": "walls",
+  "from": 33,
+  "to": 169,
+  "why": "nothing to stand on"
+ },
+ {
+  "c": 0,
+  "gx": 1466,
+  "gy": 623,
+  "level": 0,
+  "what": "walls",
+  "from": 170,
+  "to": 222,
+  "why": "too steep or walled+open"
+ },
+ {
+  "c": 0,
+  "gx": 1467,
+  "gy": 599,
+  "level": 0,
+  "what": "walls",
+  "from": 185,
+  "to": 128,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1467,
+  "gy": 622,
+  "level": 0,
+  "what": "walls",
+  "from": 64,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1467,
+  "gy": 623,
+  "level": 0,
+  "what": "walls",
+  "from": 86,
+  "to": 84,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1469,
+  "gy": 640,
+  "level": 0,
+  "what": "walls",
+  "from": 185,
+  "to": 153,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1469,
+  "gy": 641,
+  "level": 0,
+  "what": "walls",
+  "from": 49,
+  "to": 57,
+  "why": "nothing to stand on"
+ },
+ {
+  "c": 0,
+  "gx": 1470,
+  "gy": 610,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 169,
+  "why": "nothing to stand on"
+ },
+ {
+  "c": 0,
+  "gx": 1470,
+  "gy": 617,
+  "level": 0,
+  "what": "walls",
+  "from": 16,
+  "to": 214,
+  "why": "nothing to stand on"
+ },
+ {
+  "c": 0,
+  "gx": 1470,
+  "gy": 637,
+  "level": 0,
+  "what": "walls",
+  "from": 86,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1471,
+  "gy": 598,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 16,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1471,
+  "gy": 599,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 1,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1471,
+  "gy": 600,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 32,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1471,
+  "gy": 637,
+  "level": 0,
+  "what": "walls",
+  "from": 84,
+  "to": 86,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1471,
+  "gy": 641,
+  "level": 0,
+  "what": "walls",
+  "from": 170,
+  "to": 138,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1471,
+  "gy": 644,
+  "level": 0,
+  "what": "walls",
+  "from": 53,
+  "to": 4,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1471,
+  "gy": 646,
+  "level": 0,
+  "what": "walls",
+  "from": 16,
+  "to": 32,
+  "why": "too steep or walled+open"
+ },
+ {
+  "c": 0,
+  "gx": 1472,
+  "gy": 598,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 20,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1472,
+  "gy": 599,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 234,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1472,
+  "gy": 600,
+  "level": 0,
+  "what": "walls",
+  "from": 32,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1472,
+  "gy": 601,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 32,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1472,
+  "gy": 607,
+  "level": 0,
+  "what": "walls",
+  "from": 32,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1472,
+  "gy": 609,
+  "level": 0,
+  "what": "walls",
+  "from": 169,
+  "to": 1,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1472,
+  "gy": 633,
+  "level": 0,
+  "what": "walls",
+  "from": 84,
+  "to": 68,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1472,
+  "gy": 637,
+  "level": 0,
+  "what": "walls",
+  "from": 64,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1472,
+  "gy": 645,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 64,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1472,
+  "gy": 646,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 32,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1472,
+  "gy": 647,
+  "level": 0,
+  "what": "walls",
+  "from": 128,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1473,
+  "gy": 598,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 68,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1473,
+  "gy": 599,
+  "level": 0,
+  "what": "walls",
+  "from": 68,
+  "to": 185,
+  "why": "too steep or walled+open"
+ },
+ {
+  "c": 0,
+  "gx": 1473,
+  "gy": 600,
+  "level": 0,
+  "what": "walls",
+  "from": 40,
+  "to": 117,
+  "why": "too steep or walled+open"
+ },
+ {
+  "c": 0,
+  "gx": 1473,
+  "gy": 601,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 8,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1473,
+  "gy": 623,
+  "level": 0,
+  "what": "walls",
+  "from": 138,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1473,
+  "gy": 637,
+  "level": 0,
+  "what": "walls",
+  "from": 21,
+  "to": 17,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1473,
+  "gy": 641,
+  "level": 0,
+  "what": "walls",
+  "from": 41,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1473,
+  "gy": 645,
+  "level": 0,
+  "what": "walls",
+  "from": 185,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1473,
+  "gy": 646,
+  "level": 0,
+  "what": "walls",
+  "from": 49,
+  "to": 57,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1474,
+  "gy": 598,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 64,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1474,
+  "gy": 599,
+  "level": 0,
+  "what": "walls",
+  "from": 64,
+  "to": 66,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1474,
+  "gy": 600,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 130,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1474,
+  "gy": 601,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 128,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1474,
+  "gy": 609,
+  "level": 0,
+  "what": "walls",
+  "from": 170,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1474,
+  "gy": 610,
+  "level": 0,
+  "what": "walls",
+  "from": 144,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1474,
+  "gy": 623,
+  "level": 0,
+  "what": "walls",
+  "from": 128,
+  "to": 130,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1474,
+  "gy": 637,
+  "level": 0,
+  "what": "walls",
+  "from": 84,
+  "to": 222,
+  "why": "nothing to stand on"
+ },
+ {
+  "c": 0,
+  "gx": 1474,
+  "gy": 646,
+  "level": 0,
+  "what": "walls",
+  "from": 130,
+  "to": 2,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1474,
+  "gy": 647,
+  "level": 0,
+  "what": "walls",
+  "from": 61,
+  "to": 191,
+  "why": "nothing to stand on"
+ },
+ {
+  "c": 0,
+  "gx": 1474,
+  "gy": 648,
+  "level": 0,
+  "what": "walls",
+  "from": 32,
+  "to": 177,
+  "why": "nothing to stand on"
+ },
+ {
+  "c": 0,
+  "gx": 1475,
+  "gy": 598,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 255,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1475,
+  "gy": 600,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 1,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1475,
+  "gy": 601,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 32,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1475,
+  "gy": 611,
+  "level": 0,
+  "what": "walls",
+  "from": 128,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1475,
+  "gy": 643,
+  "level": 0,
+  "what": "walls",
+  "from": 57,
+  "to": 41,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1475,
+  "gy": 644,
+  "level": 0,
+  "what": "walls",
+  "from": 33,
+  "to": 32,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1475,
+  "gy": 645,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 16,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1475,
+  "gy": 646,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 1,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1476,
+  "gy": 600,
+  "level": 0,
+  "what": "walls",
+  "from": 17,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1476,
+  "gy": 601,
+  "level": 0,
+  "what": "walls",
+  "from": 33,
+  "to": 41,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1476,
+  "gy": 612,
+  "level": 0,
+  "what": "walls",
+  "from": 33,
+  "to": 169,
+  "why": "nothing to stand on"
+ },
+ {
+  "c": 0,
+  "gx": 1476,
+  "gy": 635,
+  "level": 0,
+  "what": "walls",
+  "from": 20,
+  "to": 190,
+  "why": "nothing to stand on"
+ },
+ {
+  "c": 0,
+  "gx": 1476,
+  "gy": 645,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 4,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1476,
+  "gy": 646,
+  "level": 0,
+  "what": "walls",
+  "from": 80,
+  "to": 251,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1477,
+  "gy": 602,
+  "level": 0,
+  "what": "walls",
+  "from": 41,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1477,
+  "gy": 609,
+  "level": 0,
+  "what": "walls",
+  "from": 185,
+  "to": 255,
+  "why": "nothing to stand on"
+ },
+ {
+  "c": 0,
+  "gx": 1477,
+  "gy": 631,
+  "level": 0,
+  "what": "walls",
+  "from": 53,
+  "to": 33,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1477,
+  "gy": 645,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 64,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1477,
+  "gy": 646,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 2,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1478,
+  "gy": 633,
+  "level": 0,
+  "what": "walls",
+  "from": 53,
+  "to": 16,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1479,
+  "gy": 610,
+  "level": 0,
+  "what": "walls",
+  "from": 136,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1479,
+  "gy": 624,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 2,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1480,
+  "gy": 646,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 170,
+  "why": "nothing to stand on"
+ },
+ {
+  "c": 0,
+  "gx": 1484,
+  "gy": 608,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 185,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1485,
+  "gy": 624,
+  "level": 0,
+  "what": "walls",
+  "from": 32,
+  "to": 49,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1485,
+  "gy": 633,
+  "level": 0,
+  "what": "walls",
+  "from": 21,
+  "to": 20,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1486,
+  "gy": 622,
+  "level": 0,
+  "what": "walls",
+  "from": 1,
+  "to": 21,
+  "why": "nothing to stand on"
+ },
+ {
+  "c": 0,
+  "gx": 1487,
+  "gy": 622,
+  "level": 0,
+  "what": "walls",
+  "from": 32,
+  "to": 64,
+  "why": "too steep or walled+open"
+ },
+ {
+  "c": 0,
+  "gx": 1488,
+  "gy": 600,
+  "level": 0,
+  "what": "walls",
+  "from": 41,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1488,
+  "gy": 601,
+  "level": 0,
+  "what": "walls",
+  "from": 32,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1488,
+  "gy": 621,
+  "level": 0,
+  "what": "walls",
+  "from": 64,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1488,
+  "gy": 622,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 64,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1488,
+  "gy": 633,
+  "level": 0,
+  "what": "walls",
+  "from": 49,
+  "to": 53,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1488,
+  "gy": 634,
+  "level": 0,
+  "what": "walls",
+  "from": 53,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1489,
+  "gy": 601,
+  "level": 0,
+  "what": "walls",
+  "from": 32,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1489,
+  "gy": 635,
+  "level": 0,
+  "what": "walls",
+  "from": 16,
+  "to": 20,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1489,
+  "gy": 636,
+  "level": 0,
+  "what": "walls",
+  "from": 53,
+  "to": 32,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1490,
+  "gy": 601,
+  "level": 0,
+  "what": "walls",
+  "from": 41,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1490,
+  "gy": 602,
+  "level": 0,
+  "what": "walls",
+  "from": 32,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1490,
+  "gy": 635,
+  "level": 0,
+  "what": "walls",
+  "from": 16,
+  "to": 84,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1490,
+  "gy": 640,
+  "level": 0,
+  "what": "walls",
+  "from": 136,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1491,
+  "gy": 609,
+  "level": 0,
+  "what": "walls",
+  "from": 171,
+  "to": 33,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1491,
+  "gy": 610,
+  "level": 0,
+  "what": "walls",
+  "from": 160,
+  "to": 168,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1491,
+  "gy": 636,
+  "level": 0,
+  "what": "walls",
+  "from": 136,
+  "to": 206,
+  "why": "nothing to stand on"
+ },
+ {
+  "c": 0,
+  "gx": 1492,
+  "gy": 601,
+  "level": 0,
+  "what": "walls",
+  "from": 8,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1492,
+  "gy": 619,
+  "level": 0,
+  "what": "walls",
+  "from": 16,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1492,
+  "gy": 638,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 130,
+  "why": "nothing to stand on"
+ },
+ {
+  "c": 0,
+  "gx": 1493,
+  "gy": 615,
+  "level": 0,
+  "what": "walls",
+  "from": 113,
+  "to": 117,
+  "why": "nothing to stand on"
+ },
+ {
+  "c": 0,
+  "gx": 1493,
+  "gy": 620,
+  "level": 0,
+  "what": "walls",
+  "from": 128,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1493,
+  "gy": 622,
+  "level": 0,
+  "what": "walls",
+  "from": 41,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1494,
+  "gy": 619,
+  "level": 0,
+  "what": "walls",
+  "from": 170,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1494,
+  "gy": 620,
+  "level": 0,
+  "what": "walls",
+  "from": 16,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1495,
+  "gy": 618,
+  "level": 0,
+  "what": "walls",
+  "from": 202,
+  "to": 136,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1495,
+  "gy": 619,
+  "level": 0,
+  "what": "walls",
+  "from": 168,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1495,
+  "gy": 621,
+  "level": 0,
+  "what": "walls",
+  "from": 128,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1496,
+  "gy": 639,
+  "level": 0,
+  "what": "walls",
+  "from": 32,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1498,
+  "gy": 601,
+  "level": 0,
+  "what": "walls",
+  "from": 41,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1498,
+  "gy": 604,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 16,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1498,
+  "gy": 605,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 1,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1498,
+  "gy": 619,
+  "level": 0,
+  "what": "walls",
+  "from": 202,
+  "to": 8,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1498,
+  "gy": 622,
+  "level": 0,
+  "what": "walls",
+  "from": 223,
+  "to": 85,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1499,
+  "gy": 604,
+  "level": 0,
+  "what": "walls",
+  "from": 20,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1499,
+  "gy": 605,
+  "level": 0,
+  "what": "walls",
+  "from": 40,
+  "to": 214,
+  "why": "too steep or walled+open"
+ },
+ {
+  "c": 0,
+  "gx": 1500,
+  "gy": 604,
+  "level": 0,
+  "what": "walls",
+  "from": 64,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1500,
+  "gy": 605,
+  "level": 0,
+  "what": "walls",
+  "from": 128,
+  "to": 117,
+  "why": "too steep or walled+open"
+ },
+ {
+  "c": 0,
+  "gx": 1500,
+  "gy": 621,
+  "level": 0,
+  "what": "walls",
+  "from": 171,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1501,
+  "gy": 604,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 64,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1501,
+  "gy": 605,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 2,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1501,
+  "gy": 606,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 128,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1501,
+  "gy": 623,
+  "level": 0,
+  "what": "walls",
+  "from": 16,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1501,
+  "gy": 634,
+  "level": 0,
+  "what": "walls",
+  "from": 198,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1501,
+  "gy": 639,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 255,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1501,
+  "gy": 641,
+  "level": 0,
+  "what": "walls",
+  "from": 136,
+  "to": 169,
+  "why": "nothing to stand on"
+ },
+ {
+  "c": 0,
+  "gx": 1502,
+  "gy": 604,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 255,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1502,
+  "gy": 608,
+  "level": 0,
+  "what": "walls",
+  "from": 168,
+  "to": 187,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1502,
+  "gy": 624,
+  "level": 0,
+  "what": "walls",
+  "from": 16,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1502,
+  "gy": 629,
+  "level": 0,
+  "what": "walls",
+  "from": 64,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1502,
+  "gy": 630,
+  "level": 0,
+  "what": "walls",
+  "from": 86,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1502,
+  "gy": 633,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 64,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1502,
+  "gy": 634,
+  "level": 0,
+  "what": "walls",
+  "from": 64,
+  "to": 66,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1502,
+  "gy": 635,
+  "level": 0,
+  "what": "walls",
+  "from": 70,
+  "to": 214,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1502,
+  "gy": 637,
+  "level": 0,
+  "what": "walls",
+  "from": 70,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1503,
+  "gy": 635,
+  "level": 0,
+  "what": "walls",
+  "from": 64,
+  "to": 68,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1503,
+  "gy": 636,
+  "level": 0,
+  "what": "walls",
+  "from": 70,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1504,
+  "gy": 635,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 64,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1504,
+  "gy": 636,
+  "level": 0,
+  "what": "walls",
+  "from": 64,
+  "to": 66,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1504,
+  "gy": 637,
+  "level": 0,
+  "what": "walls",
+  "from": 66,
+  "to": 194,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1504,
+  "gy": 638,
+  "level": 0,
+  "what": "walls",
+  "from": 198,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1505,
+  "gy": 608,
+  "level": 0,
+  "what": "walls",
+  "from": 16,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1505,
+  "gy": 609,
+  "level": 0,
+  "what": "walls",
+  "from": 32,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1505,
+  "gy": 616,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 202,
+  "why": "nothing to stand on"
+ },
+ {
+  "c": 0,
+  "gx": 1505,
+  "gy": 618,
+  "level": 0,
+  "what": "walls",
+  "from": 129,
+  "to": 149,
+  "why": "nothing to stand on"
+ },
+ {
+  "c": 0,
+  "gx": 1505,
+  "gy": 630,
+  "level": 0,
+  "what": "walls",
+  "from": 234,
+  "to": 251,
+  "why": "nothing to stand on"
+ },
+ {
+  "c": 0,
+  "gx": 1505,
+  "gy": 631,
+  "level": 0,
+  "what": "walls",
+  "from": 206,
+  "to": 239,
+  "why": "nothing to stand on"
+ },
+ {
+  "c": 0,
+  "gx": 1506,
+  "gy": 609,
+  "level": 0,
+  "what": "walls",
+  "from": 168,
+  "to": 40,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1506,
+  "gy": 611,
+  "level": 0,
+  "what": "walls",
+  "from": 169,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1506,
+  "gy": 612,
+  "level": 0,
+  "what": "walls",
+  "from": 40,
+  "to": 41,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1506,
+  "gy": 613,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 49,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1506,
+  "gy": 621,
+  "level": 0,
+  "what": "walls",
+  "from": 41,
+  "to": 169,
+  "why": "nothing to stand on"
+ },
+ {
+  "c": 0,
+  "gx": 1506,
+  "gy": 633,
+  "level": 0,
+  "what": "walls",
+  "from": 33,
+  "to": 247,
+  "why": "nothing to stand on"
+ },
+ {
+  "c": 0,
+  "gx": 1506,
+  "gy": 642,
+  "level": 0,
+  "what": "walls",
+  "from": 141,
+  "to": 157,
+  "why": "nothing to stand on"
+ },
+ {
+  "c": 0,
+  "gx": 1506,
+  "gy": 643,
+  "level": 0,
+  "what": "walls",
+  "from": 32,
+  "to": 33,
+  "why": "nothing to stand on"
+ },
+ {
+  "c": 0,
+  "gx": 1507,
+  "gy": 608,
+  "level": 0,
+  "what": "walls",
+  "from": 169,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1507,
+  "gy": 612,
+  "level": 0,
+  "what": "walls",
+  "from": 169,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1507,
+  "gy": 621,
+  "level": 0,
+  "what": "walls",
+  "from": 40,
+  "to": 168,
+  "why": "nothing to stand on"
+ },
+ {
+  "c": 0,
+  "gx": 1507,
+  "gy": 633,
+  "level": 0,
+  "what": "walls",
+  "from": 70,
+  "to": 111,
+  "why": "nothing to stand on"
+ },
+ {
+  "c": 0,
+  "gx": 1508,
+  "gy": 612,
+  "level": 0,
+  "what": "walls",
+  "from": 169,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1508,
+  "gy": 616,
+  "level": 0,
+  "what": "walls",
+  "from": 61,
+  "to": 8,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1508,
+  "gy": 619,
+  "level": 0,
+  "what": "walls",
+  "from": 234,
+  "to": 66,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1508,
+  "gy": 628,
+  "level": 0,
+  "what": "walls",
+  "from": 64,
+  "to": 117,
+  "why": "nothing to stand on"
+ },
+ {
+  "c": 0,
+  "gx": 1508,
+  "gy": 629,
+  "level": 0,
+  "what": "walls",
+  "from": 40,
+  "to": 41,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1508,
+  "gy": 630,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 32,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1508,
+  "gy": 632,
+  "level": 0,
+  "what": "walls",
+  "from": 84,
+  "to": 68,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1508,
+  "gy": 633,
+  "level": 0,
+  "what": "walls",
+  "from": 66,
+  "to": 194,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1508,
+  "gy": 642,
+  "level": 0,
+  "what": "walls",
+  "from": 110,
+  "to": 70,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1509,
+  "gy": 609,
+  "level": 0,
+  "what": "walls",
+  "from": 238,
+  "to": 70,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1509,
+  "gy": 615,
+  "level": 0,
+  "what": "walls",
+  "from": 64,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1509,
+  "gy": 616,
+  "level": 0,
+  "what": "walls",
+  "from": 2,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1509,
+  "gy": 617,
+  "level": 0,
+  "what": "walls",
+  "from": 128,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1509,
+  "gy": 619,
+  "level": 0,
+  "what": "walls",
+  "from": 170,
+  "to": 168,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1509,
+  "gy": 620,
+  "level": 0,
+  "what": "walls",
+  "from": 136,
+  "to": 138,
+  "why": "nothing to stand on"
+ },
+ {
+  "c": 0,
+  "gx": 1509,
+  "gy": 626,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 53,
+  "why": "nothing to stand on"
+ },
+ {
+  "c": 0,
+  "gx": 1509,
+  "gy": 630,
+  "level": 0,
+  "what": "walls",
+  "from": 32,
+  "to": 40,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1509,
+  "gy": 633,
+  "level": 0,
+  "what": "walls",
+  "from": 130,
+  "to": 0,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1509,
+  "gy": 640,
+  "level": 0,
+  "what": "walls",
+  "from": 192,
+  "to": 128,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1510,
+  "gy": 609,
+  "level": 0,
+  "what": "walls",
+  "from": 251,
+  "to": 64,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1510,
+  "gy": 630,
+  "level": 0,
+  "what": "walls",
+  "from": 57,
+  "to": 136,
+  "why": "too steep or walled+open"
+ },
+ {
+  "c": 0,
+  "gx": 1510,
+  "gy": 632,
+  "level": 0,
+  "what": "walls",
+  "from": 238,
+  "to": 4,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1510,
+  "gy": 633,
+  "level": 0,
+  "what": "walls",
+  "from": 146,
+  "to": 187,
+  "why": "nothing to stand on"
+ },
+ {
+  "c": 0,
+  "gx": 1510,
+  "gy": 636,
+  "level": 0,
+  "what": "walls",
+  "from": 66,
+  "to": 70,
+  "why": "too steep or walled"
+ },
+ {
+  "c": 0,
+  "gx": 1510,
+  "gy": 637,
+  "level": 0,
+  "what": "walls",
+  "from": 198,
+  "to": 194,
+  "why": "open"
+ },
+ {
+  "c": 0,
+  "gx": 1136,
+  "gy": 761,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 16,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1137,
+  "gy": 761,
+  "level": 0,
+  "what": "walls",
+  "from": 49,
+  "to": 53,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1137,
+  "gy": 762,
+  "level": 0,
+  "what": "walls",
+  "from": 64,
+  "to": 200,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1137,
+  "gy": 771,
+  "level": 0,
+  "what": "walls",
+  "from": 8,
+  "to": 41,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1137,
+  "gy": 774,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 128,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1139,
+  "gy": 789,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 255,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1141,
+  "gy": 798,
+  "level": 0,
+  "what": "walls",
+  "from": 130,
+  "to": 131,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1141,
+  "gy": 799,
+  "level": 0,
+  "what": "walls",
+  "from": 148,
+  "to": 180,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1142,
+  "gy": 799,
+  "level": 0,
+  "what": "walls",
+  "from": 84,
+  "to": 92,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1148,
+  "gy": 795,
+  "level": 0,
+  "what": "walls",
+  "from": 130,
+  "to": 146,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1148,
+  "gy": 798,
+  "level": 0,
+  "what": "walls",
+  "from": 66,
+  "to": 98,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1149,
+  "gy": 767,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 56,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1149,
+  "gy": 774,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 16,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1149,
+  "gy": 775,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 1,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1149,
+  "gy": 776,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 32,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1149,
+  "gy": 795,
+  "level": 0,
+  "what": "walls",
+  "from": 64,
+  "to": 68,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1149,
+  "gy": 796,
+  "level": 0,
+  "what": "walls",
+  "from": 66,
+  "to": 234,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1149,
+  "gy": 797,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 84,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1149,
+  "gy": 798,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 8,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1150,
+  "gy": 775,
+  "level": 0,
+  "what": "walls",
+  "from": 32,
+  "to": 226,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1150,
+  "gy": 777,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 32,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1150,
+  "gy": 795,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 64,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1150,
+  "gy": 798,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 128,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1151,
+  "gy": 775,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 48,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1151,
+  "gy": 776,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 85,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1151,
+  "gy": 777,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 8,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1152,
+  "gy": 774,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 64,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1152,
+  "gy": 776,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 130,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1152,
+  "gy": 777,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 128,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1155,
+  "gy": 767,
+  "level": 0,
+  "what": "walls",
+  "from": 198,
+  "to": 206,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1156,
+  "gy": 767,
+  "level": 0,
+  "what": "walls",
+  "from": 64,
+  "to": 192,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1164,
+  "gy": 803,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 1,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1164,
+  "gy": 804,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 32,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1165,
+  "gy": 803,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 86,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1165,
+  "gy": 804,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 8,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1166,
+  "gy": 804,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 128,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1183,
+  "gy": 755,
+  "level": 0,
+  "what": "walls",
+  "from": 33,
+  "to": 49,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1183,
+  "gy": 774,
+  "level": 0,
+  "what": "walls",
+  "from": 19,
+  "to": 187,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1184,
+  "gy": 778,
+  "level": 0,
+  "what": "walls",
+  "from": 198,
+  "to": 214,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1185,
+  "gy": 773,
+  "level": 0,
+  "what": "walls",
+  "from": 194,
+  "to": 198,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1185,
+  "gy": 775,
+  "level": 0,
+  "what": "walls",
+  "from": 194,
+  "to": 202,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1185,
+  "gy": 778,
+  "level": 0,
+  "what": "walls",
+  "from": 113,
+  "to": 117,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1185,
+  "gy": 779,
+  "level": 0,
+  "what": "walls",
+  "from": 119,
+  "to": 255,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1185,
+  "gy": 787,
+  "level": 0,
+  "what": "walls",
+  "from": 162,
+  "to": 170,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1186,
+  "gy": 773,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 64,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1186,
+  "gy": 774,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 2,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1186,
+  "gy": 775,
+  "level": 0,
+  "what": "walls",
+  "from": 16,
+  "to": 144,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1187,
+  "gy": 778,
+  "level": 0,
+  "what": "walls",
+  "from": 56,
+  "to": 184,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1189,
+  "gy": 756,
+  "level": 0,
+  "what": "walls",
+  "from": 198,
+  "to": 214,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1189,
+  "gy": 776,
+  "level": 0,
+  "what": "walls",
+  "from": 214,
+  "to": 246,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1189,
+  "gy": 781,
+  "level": 0,
+  "what": "walls",
+  "from": 202,
+  "to": 234,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1190,
+  "gy": 773,
+  "level": 0,
+  "what": "walls",
+  "from": 168,
+  "to": 169,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1190,
+  "gy": 774,
+  "level": 0,
+  "what": "walls",
+  "from": 16,
+  "to": 48,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1190,
+  "gy": 776,
+  "level": 0,
+  "what": "walls",
+  "from": 130,
+  "to": 170,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1190,
+  "gy": 781,
+  "level": 0,
+  "what": "walls",
+  "from": 224,
+  "to": 232,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1191,
+  "gy": 774,
+  "level": 0,
+  "what": "walls",
+  "from": 53,
+  "to": 61,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1191,
+  "gy": 775,
+  "level": 0,
+  "what": "walls",
+  "from": 170,
+  "to": 171,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1199,
+  "gy": 788,
+  "level": 0,
+  "what": "walls",
+  "from": 138,
+  "to": 170,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1203,
+  "gy": 778,
+  "level": 0,
+  "what": "walls",
+  "from": 4,
+  "to": 20,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1203,
+  "gy": 783,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 16,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1203,
+  "gy": 784,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 1,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1203,
+  "gy": 785,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 32,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1204,
+  "gy": 779,
+  "level": 0,
+  "what": "walls",
+  "from": 70,
+  "to": 247,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1204,
+  "gy": 783,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 4,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1204,
+  "gy": 784,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 255,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1205,
+  "gy": 778,
+  "level": 0,
+  "what": "walls",
+  "from": 32,
+  "to": 96,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1205,
+  "gy": 779,
+  "level": 0,
+  "what": "walls",
+  "from": 80,
+  "to": 82,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1205,
+  "gy": 780,
+  "level": 0,
+  "what": "walls",
+  "from": 3,
+  "to": 131,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1205,
+  "gy": 783,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 64,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1205,
+  "gy": 784,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 6,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1458,
+  "gy": 625,
+  "level": 0,
+  "what": "walls",
+  "from": 66,
+  "to": 87,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1468,
+  "gy": 625,
+  "level": 0,
+  "what": "walls",
+  "from": 68,
+  "to": 100,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1470,
+  "gy": 624,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 64,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1470,
+  "gy": 625,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 2,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1470,
+  "gy": 626,
+  "level": 0,
+  "what": "walls",
+  "from": 66,
+  "to": 194,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1475,
+  "gy": 637,
+  "level": 0,
+  "what": "walls",
+  "from": 84,
+  "to": 116,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1476,
+  "gy": 636,
+  "level": 0,
+  "what": "walls",
+  "from": 17,
+  "to": 145,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1477,
+  "gy": 644,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 128,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1486,
+  "gy": 629,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 16,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1487,
+  "gy": 629,
+  "level": 0,
+  "what": "walls",
+  "from": 49,
+  "to": 53,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1492,
+  "gy": 610,
+  "level": 0,
+  "what": "walls",
+  "from": 57,
+  "to": 185,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1492,
+  "gy": 611,
+  "level": 0,
+  "what": "walls",
+  "from": 32,
+  "to": 170,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1498,
+  "gy": 606,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 32,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1499,
+  "gy": 606,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 40,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1500,
+  "gy": 606,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 136,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1508,
+  "gy": 643,
+  "level": 0,
+  "what": "walls",
+  "from": 171,
+  "to": 187,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1508,
+  "gy": 644,
+  "level": 0,
+  "what": "walls",
+  "from": 160,
+  "to": 177,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1509,
+  "gy": 644,
+  "level": 0,
+  "what": "walls",
+  "from": 0,
+  "to": 16,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1509,
+  "gy": 645,
+  "level": 0,
+  "what": "walls",
+  "from": 20,
+  "to": 21,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1510,
+  "gy": 644,
+  "level": 0,
+  "what": "walls",
+  "from": 16,
+  "to": 20,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1510,
+  "gy": 645,
+  "level": 0,
+  "what": "walls",
+  "from": 85,
+  "to": 255,
+  "why": "too steep or walled, near a building"
+ },
+ {
+  "c": 0,
+  "gx": 1489,
+  "gy": 625,
+  "level": 0,
+  "what": "kind",
+  "from": 1,
+  "to": 0,
+  "why": "bare rock"
+ }
+]

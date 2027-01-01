@@ -1,0 +1,198 @@
+{
+ "about": "The Barrens, Horde.",
+ "add": {
+  "97242": "Yelmak's Medley: an Orgrimmar errand (level 15) that starts and ends in the city, so no zone's route carried it. The Barrens already sends you to Orgrimmar at this level.",
+  "97275": "Whuut's the Rush: the second half of Yelmak's Medley, a few steps away.",
+  "97246": "Meal Appeal: an Orgrimmar errand (level 15), all inside the city.",
+  "97249": "Favorite Food: the second part of Meal Appeal.",
+  "97326": "Rocks to Rests: the last part of Meal Appeal, boulders behind Grommash Hold."
+ },
+ "steps": {
+  "819:accept": {
+   "text": "Accept Chen's Empty Keg from the keg on the ground (it sits at one of a few spots in the north)",
+   "why": "the keg moves between nine spots (objects.json 3238), so the arrow's spot may be empty; the words say so."
+  },
+  "3513:accept": {
+   "text": "Accept The Runed Scroll: kill Aean Swiftriver for it. He walks the road north from here, so look along it",
+   "why": "the arrow said the scroll was right here and nobody was there. The scroll drops from Aean Swiftriver, a level 25 elite who walks a long road (cMaNGOS waypoints, about 2,700 yards north toward Camp Taurajo)."
+  },
+  "959:do:1": {
+   "pos": [
+    1413,
+    45.7,
+    33.6
+   ],
+   "why": "Mad Magglish hides in the Wailing Caverns cave mouth. Inside the cave the game names the spot on the continent map (1414), and the recording took that; the zone map's spot is the same place and keeps the step on the Barrens map."
+  },
+  "855:do": {
+   "pos": [
+    1413,
+    44.1,
+    24.4
+   ],
+   "why": "the spot 0.50.258 had; a fresh plan moved it"
+  },
+  "887:do": {
+   "pos": [
+    1413,
+    63.8,
+    47.0
+   ],
+   "why": "the spot 0.50.258 had; a fresh plan moved it"
+  },
+  "869:do": {
+   "pos": [
+    1413,
+    47.8,
+    25.5
+   ],
+   "why": "the spot 0.50.258 had; a fresh plan moved it"
+  },
+  "867:do": {
+   "pos": [
+    1413,
+    39.8,
+    16.2
+   ],
+   "why": "the spot 0.50.258 had; a fresh plan moved it"
+  },
+  "872:do": {
+   "pos": [
+    1413,
+    58.0,
+    24.9
+   ],
+   "why": "the spot 0.50.258 had; a fresh plan moved it"
+  },
+  "895:do": {
+   "pos": [
+    1413,
+    63.5,
+    48.6
+   ],
+   "why": "the spot 0.50.258 had; a fresh plan moved it"
+  },
+  "865:do": {
+   "pos": [
+    1413,
+    60.9,
+    32.7
+   ],
+   "why": "the spot 0.50.258 had; a fresh plan moved it"
+  },
+  "875:do": {
+   "pos": [
+    1413,
+    38.9,
+    13.9
+   ],
+   "why": "the spot 0.50.258 had; a fresh plan moved it"
+  },
+  "95507:do": {
+   "pos": [
+    1413,
+    45.1,
+    14.2
+   ],
+   "why": "the spot 0.50.258 had; a fresh plan moved it"
+  },
+  "899:do": {
+   "pos": [
+    1413,
+    51.1,
+    54.5
+   ],
+   "why": "the spot 0.50.258 had; a fresh plan moved it"
+  },
+  "852:do": {
+   "pos": [
+    1413,
+    45.9,
+    39.7
+   ],
+   "why": "the spot 0.50.258 had; a fresh plan moved it"
+  },
+  "95774:do": {
+   "pos": [
+    1413,
+    49.6,
+    51.7
+   ],
+   "why": "the spot 0.50.258 had; a fresh plan moved it"
+  },
+  "878:do": {
+   "pos": [
+    1413,
+    49.1,
+    54.5
+   ],
+   "why": "the spot 0.50.258 had; a fresh plan moved it"
+  },
+  "98093:do": {
+   "pos": [
+    1413,
+    47.0,
+    77.9
+   ],
+   "why": "the spot 0.50.258 had; a fresh plan moved it"
+  },
+  "893:do": {
+   "pos": [
+    1413,
+    43.3,
+    81.3
+   ],
+   "why": "the spot 0.50.258 had; a fresh plan moved it"
+  },
+  "846:turnin": {
+   "pos": [
+    1413,
+    46.1,
+    81.2
+   ],
+   "why": "the spot 0.50.258 had; a fresh plan moved it"
+  },
+  "849:turnin": {
+   "pos": [
+    1413,
+    46.1,
+    81.2
+   ],
+   "why": "the spot 0.50.258 had; a fresh plan moved it"
+  }
+ },
+ "pace": {
+  "843": [
+   1,
+   "kept on the pace it had before the newer quests went in: adding quests must not move the quests already here to another pace"
+  ],
+  "846": [
+   1,
+   "kept on the pace it had before the newer quests went in: adding quests must not move the quests already here to another pace"
+  ],
+  "849": [
+   1,
+   "kept on the pace it had before the newer quests went in: adding quests must not move the quests already here to another pace"
+  ],
+  "891": [
+   1,
+   "kept on the pace it had before the newer quests went in: adding quests must not move the quests already here to another pace"
+  ],
+  "896": [
+   1,
+   "kept on the pace it had before the newer quests went in: adding quests must not move the quests already here to another pace"
+  ],
+  "6548": [
+   1,
+   "kept on the pace it had before the newer quests went in: adding quests must not move the quests already here to another pace"
+  ],
+  "6629": [
+   1,
+   "kept on the pace it had before the newer quests went in: adding quests must not move the quests already here to another pace"
+  ],
+  "6543": [
+   2,
+   "pays about 70% of this zone's usual XP for its time"
+  ]
+ }
+}

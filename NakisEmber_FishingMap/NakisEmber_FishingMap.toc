@@ -1,0 +1,12 @@
+## Interface: 16001, 16002
+## Title: Embertrace Fishing Marks
+## Notes: Part of Embertrace, so keep it ticked. Fishing schools and floating wreckage on the world map and the minimap. Loaded only while you have one of them switched on.
+## Author: Naki
+## Version: 0.50.410
+## X-License: GPL-3.0 for code and data; art and name all rights reserved (see LICENSE.txt and THIRD_PARTY.md)
+## LoadOnDemand: 1
+## Dependencies: NakisEmber
+
+Marks.lua
+Spots.lua
+Marks.xml

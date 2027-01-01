@@ -1,0 +1,83 @@
+{
+ "_note": "8949 Falrin's Vendetta asks for warbeads from ogres INSIDE Dire Maul or Blackrock Spire, so the three kinds that stand in the open by the Maul (11440, 11442, 11443, 5% each) are left out. Checked against the sources on game build 1.60.1.71619: 96266 Secret of the Barrow Deeps, the Brooch of the Wardens: AllTheThings says Alliance only, but its lead-up 96265 is for both, QuestieDB's recorded games name no side for the quest and call its giver, Thera Duskwhisper, friendly to both. 97182 An Offering of Vengeance: the quest's own words send you to feed the freed Ancient Equine Spirit in Dire Maul, and 97183 begins with that spirit; Factoruide had it handed back to Danitha Morr, who gave it. 98918 Conquering the Isles: only forever-db lists it, so it was set aside as an old quest, but players have been paid for it in Forever and its Horde twin 98919 is in every source. 7649 to 7651, the Enchanted Thorium Platemail books: AllTheThings has turned them on and names Lorekeeper Lydros as the giver, but only somebody holding the book gets the quest, so the book is what begins it; otherwise everybody near his level would see an icon for a quest they cannot take. Object 525441: forever-db names it in French; AllTheThings calls it Wasp Nest.",
+ "quests": {
+  "96266": {
+   "faction": "B"
+  },
+  "97182": {
+   "end": [
+    "npc:14566"
+   ],
+   "end_pos": [
+    [
+     1444,
+     60.3,
+     31.4
+    ]
+   ]
+  },
+  "98918": {
+   "flags": [
+    "new_in_forever"
+   ],
+   "set_aside": null,
+   "zone": 2524,
+   "category": "PVP"
+  },
+  "8949": {
+   "objectives": [
+    {
+     "target": "item:21982",
+     "source": "both",
+     "from": [
+      "npc:9196",
+      "npc:9197",
+      "npc:9198",
+      "npc:9199",
+      "npc:9200",
+      "npc:9201",
+      "npc:9216",
+      "npc:9217",
+      "npc:9218",
+      "npc:9219",
+      "npc:10584",
+      "npc:10601",
+      "npc:10602",
+      "npc:11441",
+      "npc:11444",
+      "npc:11445",
+      "npc:11448",
+      "npc:11450",
+      "npc:11501",
+      "npc:14351"
+     ],
+     "need": 25,
+     "log": "item"
+    }
+   ]
+  },
+  "7649": {
+   "start": [
+    "item:18769"
+   ],
+   "start_pos": []
+  },
+  "7650": {
+   "start": [
+    "item:18770"
+   ],
+   "start_pos": []
+  },
+  "7651": {
+   "start": [
+    "item:18771"
+   ],
+   "start_pos": []
+  }
+ },
+ "objects": {
+  "525441": {
+   "name": "Wasp Nest"
+  }
+ }
+}

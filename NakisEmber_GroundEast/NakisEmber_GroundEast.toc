@@ -1,0 +1,10 @@
+## Interface: 16001, 16002
+## Title: Embertrace Ground (Eastern Kingdoms)
+## Notes: Part of Embertrace, so keep it ticked. Where you can walk, swim or not go at all in the Eastern Kingdoms and Zephras Isle, and the ways between places. Loaded only when the arrow asks.
+## Author: Naki
+## Version: 0.50.410
+## X-License: GPL-3.0 (see LICENSE.txt and THIRD_PARTY.md)
+## LoadOnDemand: 1
+
+Ground_0.lua
+Ground_2991.lua

@@ -1,0 +1,104 @@
+{
+ "note": "Pinned inputs for tools/build.py. Bump a commit to take a newer upstream, rebuild, and read the coverage diff before committing. Order matters: AllTheThings and pfQuest first, forever-db only fills what they leave empty, then what players' games saw (EG Link, QuestieDB's Forever traces: tools/observed.py) settles where things stand and who gives what, then recorded/ and corrections/ (ours) win over all of them.",
+ "sources": [
+  {
+   "id": "allthethings",
+   "repo": "https://github.com/ATTWoWAddon/AllTheThings.git",
+   "commit": "490cb08547facaa5798e15fb1d709a12cdb56f4b",
+   "licence": "MIT, Copyright (c) 2026 AllTheThings WoW Addon",
+   "used": "db/Camelot (the Forever database): quests, givers, positions, levels, prerequisites, objectives"
+  },
+  {
+   "id": "pfquest",
+   "repo": "https://github.com/shagu/pfQuest.git",
+   "commit": "104f35678ca39ab1fb78b655f815cc7016f5e0c8",
+   "licence": "MIT, Copyright (c) 2017-2021 Eric Mauser (Shagu)",
+   "used": "db/*.lua and db/enUS/*.lua (vanilla): quest names and text, turn-ins, spawns, drops"
+  },
+  {
+   "id": "foreverdb",
+   "repo": "https://github.com/foreverfraddons/forever-db.git",
+   "commit": "c1074ed90a648ce9609d8a5a42bbd7c111ad5d9d",
+   "licence": "GPL-3.0 (merged data: QuestieDB Forever GPL-3.0, VMaNGOS GPL-2.0+, cMaNGOS GPL-3.0, pfQuest MIT, AllTheThings MIT, Drop Tables CC BY-SA 4.0, LegacyForever and Shortest Path Forever GPL-3.0+; its own notice also names Kovarel and InFlight, whose tables we don't read)",
+   "used": "ForeverDB/ and ForeverDB_Full/ (2026.12.29.361, Dec 29 2026): fills what the sources above leave empty: quest levels, names, givers, turn-ins, objectives and their text, chains, npc/object/item names, spots, drops. Also the dungeon pages, innkeepers, map tables, and the fishing and farming pages (route/fishing_*.py, build_farm_drops.py).",
+   "note": "Tables read: quest, qg, qe, qx, qtext, npc, obj, nfac, spm, spz, item, qsp, qsrc, qinfo, qrw, spw, area, dng, umaa, drop, odrop; for the fishing and farming pages also gnode, idrop, seen, ahprice, ahsales, agrid, abord, zbord, tgrid. Never the merged vend, qrep, repitem, repnpc, rfaci, kovrep (Kovarel) or ftime, ftimeEst (InFlight). The fishing pages also read the raw recordings in combed/ and recorded/: their own vend (what a shop showed a player) and sp (where a player met somebody)."
+  },
+  {
+   "id": "polestar",
+   "repo": "https://github.com/fitzforge/polestar.git",
+   "commit": "faf271e1798a8e984bcf1983a5a5deb93d971d59",
+   "licence": "GPL-3.0-only for the quest, quest_start, quest_end and quest_objective tables (its datapackage.json). Not used: spawn, npc, object, prerequisite tables, and the mechanic, step and note tables (CC BY 4.0). Credits in its forever-db/NOTICE.md.",
+   "used": "forever-db/data/ quest, quest_start, quest_end, quest_objective only: fills givers, hand-ins and objectives that the sources above leave empty (tools/fill_polestar.py), and says what dungeon quests pay (tools/build_dungeon_xp.py). Never its guides, routes, step order or guide text.",
+   "note": "Fetched Dec 29 2026 from main at this commit (the four tables are the same as on Dec 25 2026) (datapackage version 2026.12.1). Tables read, with sha256: quest.jsonl a599272c0cde562a; quest_start.jsonl 7c093b78978fcbfd; quest_end.jsonl 2d63d2a6f692c451; quest_objective.jsonl a91d4867fa667df7. Fetch with tools/fetch_polestar.py."
+  },
+  {
+   "id": "dungeonroutes",
+   "repo": "https://github.com/Checkov23/ForeverDungeonRoutes.git",
+   "commit": "c5361eb66dfa9d8ac83e361fbfa909a47419dfd6",
+   "licence": "GPL-3.0-or-later, Copyright (c) 2026 Checkov23 (MIT up to its 1.5.6; the pin is newer)",
+   "used": "ForeverDungeonRoutes/Data/ only (Dungeons, Encounters, Entrances, DefaultRoutes, WingPortals, and from Floors and Pictures only the world and frame numbers that tie a floor picture to the world): boss order, boss and rare spots, route lines, floor links, entrances; read by route/build_dungeons.py. Never Rooms or MapNotes, never maps/ (Santiago Reyes's pictures) or tiles/ (Blizzard art), never its note text."
+  },
+  {
+   "id": "eglink",
+   "repo": "https://github.com/JIVESCORP/eg-link-output-wowf.git",
+   "commit": "c98f75e483a30efe6d0e7aa324687a384dd337cb",
+   "licence": "CC BY 4.0. Data from Efficient Games (https://efficient.games), licensed under CC BY 4.0.",
+   "used": "data/wowf/ and data/wow_classic_beta/, every build: npcs, trainers, vendors (where players stood at a window, quests offered and taken; what class trainers teach, from which level and for how much), objectives (where counts went up), quests.enUS (the server's quest description: objectives in order, levels, start item), quest_scan (which quests the live server has open), creatures, encounters and combat-log positions inside instances, loot (quest item drops, boss rolls, items seen in loot windows), quest_prerequisites, item_uses. Read by tools/read_eglink.py, tools/observed.py, tools/dungeons.py, route/build_dungeons.py and route/build_class_training.py."
+  },
+  {
+   "id": "foreverdata",
+   "repo": "https://github.com/Danpiel/foreverdata.git",
+   "commit": "bb699f202a1749c910af2f091374a4663449ac7b",
+   "licence": "MIT (EG Link part CC BY 4.0, Data from Efficient Games, https://efficient.games)",
+   "used": "professions.json (2026.12.29): recipes, which you start with, trainer costs, who sells, gives and drops the rest, what a dish does; factions.json: the names of standings. Not recipe_instances. Read by route/build_professions.py and route/fishing_catches.py, not by tools/build.py."
+  },
+  {
+   "id": "questiedb",
+   "repo": "https://github.com/Questie/QuestieDB.git",
+   "commit": "406706f1feb5889460abeae028f288ff953b8122",
+   "licence": "Its LICENSE.md: the Questie team allows copying under the GPLv3 terms, contributions after 21.10.2026 are GPLv3, but it cannot promise every historic contributor agrees and says 'when in doubt consider QuestieDB content ... all rights reserved'. Taken under the GPLv3 terms it offers. Not the Questie name or logo.",
+   "used": "src/corrections/Forever/traces/ (QuestieTrace: spawns, quest starts and ends, objectives, drops, quest relations) and src/corrections/Forever/forever*Fixes.lua (hand fixes), plus src/corrections/enum/zones.lua for zone ids and support/Forever/Zones/ (dungeons.lua, areaIdToUiMapId.lua, instanceIdToAreaId.lua: which area is which dungeon, and its door) and support/Forever/QuestXP/xpDB-traces.lua (the XP hand-ins paid in recorded games). Never src/corrections/Forever/generated/ (a Wowhead import) and no hand fix whose comment rests on Wowhead. Read by tools/read_questiedb.py and tools/dungeons.py."
+  },
+  {
+   "id": "droptables",
+   "manual": true,
+   "repo": "https://github.com/valcheffnet/DropTables.git",
+   "commit": "55c84ef",
+   "file": "data/shared.json (Dec 29 2026)",
+   "licence": "CC BY-SA 4.0 for the data. Credit: Forever Drop Tables contributors, https://github.com/valcheffnet/DropTables. Its code (all rights reserved) and its mob names are not used.",
+   "used": "How often the mobs that carry a quest-starting item drop it, from bodies players opened in Forever: tools/read_droptables.py writes corrections/drop-tables.json. For the Farming page, route/forever_counts.py reads data/shared.json and quest-items.json put in questdb/.sources/droptables/ (from commit 5845d8d6). Not fetched by tools/build.py."
+  },
+  {
+   "id": "tinydb",
+   "manual": true,
+   "repo": "TinyDB, an addon by Tiny Elf (install it like any addon; we read one file of it)",
+   "file": "TinyDB/Data/Recorded.lua (put at questdb/.sources/tinydb/), sha256 18f3615ab659035e28944f5e9a8ade3835eb35738a0eb5feb10dd00cfcd76bc9",
+   "licence": "GPL-3.0-or-later, its recorded data included. Credit Tiny Elf; its name and pictures are not used",
+   "used": "What players' games recorded in Forever: loot from opened bodies, dungeon kills, quest rewards, vendors, recipes, and gear's own numbers. Read by route/forever_recorded.py for route/build_farm_drops.py. Not part of tools/build.py."
+  },
+  {
+   "id": "cmangos",
+   "manual": true,
+   "repo": "https://github.com/cmangos/classic-db.git",
+   "file": "Full_DB/ClassicDB_1_12_1_z2815.sql.gz (put at questdb/.sources/cmangos/, gitignored)",
+   "licence": "GPL-3.0 (its COPYRIGHT.md: the game's content stays Blizzard's)",
+   "used": "Spawn heights (tools/build_heights.py), who stands inside a dungeon (tools/inside_spawns.py), walking roads (tools/read_walks.py), the items a hand-in needs in your bags (kept in hints/in-hand.json), and the loot, vendor, trainer and fishing tables behind the Farming, profession, trainer and fishing tables (route/farm_sources.py, build_class_training.py, build_gathering.py, fishing_*.py). The fishing scripts also take CMANGOS_DB, your copy of the clone."
+  },
+  {
+   "id": "shortestpathforever",
+   "manual": true,
+   "repo": "https://github.com/cjber/shortest-path-forever.git",
+   "file": "1.61.0 (a clone with its Nav folder, at questdb/.sources/spf/, or named in SPF_ROOT)",
+   "licence": "GPL-3.0-or-later, Cillian Berragan",
+   "used": "Its walking maps and data, read offline: the ground the arrow walks on (tools/build_ground.py), ways in (tools/build_ways.py), passes between zones (tools/build_gate_seeds.py), boat and portal docks (route/build_crossings.py, copied into it) and where trainers stand (route/build_class_training.py, build_prof_trainers.py). None of its code or maps is in the addon."
+  },
+  {
+   "id": "factoruide",
+   "repo": "https://github.com/brouznouf/factoruide.git",
+   "commit": "4135357e4f693e309804a3d38035ab3ece232095",
+   "sha256_forever_sqlite_zst": "08b0b79bc44055d46c4c299194bcc4f9673146daf8d8e27383e564253920ddb9",
+   "licence": "data/forever.sqlite.zst: GPL-3.0 for the compilation and the parts Factoruide holds rights on (its data/LICENSE); third-party parts keep their own terms: game data is Blizzard's, Questie's data has no stated licence, AllTheThings' and pfQuest's data are MIT, VMaNGOS GPL-2.0-or-later, cMaNGOS GPL-3.0, EG Link CC BY 4.0. Code MIT.",
+   "used": "data/forever.sqlite.zst, rows that do not cite Wowhead: quest givers and hand-ins, quest and NPC/object names and levels, objective text (tools/fill_factoruide.py, gap filler, marked `factoruide`). A row that cites only QuestieDB is also dropped where QuestieDB's Wowhead-built delta-base touches that fact (tools/taint.py). Not read: its spawn spots, NPC paths, respawns."
+  }
+ ]
+}

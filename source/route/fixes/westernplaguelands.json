@@ -1,0 +1,41 @@
+{
+ "about": "Western Plaguelands, Horde. The Bulwark (Tirisfal's map) is the hub.",
+ "drop": {
+  "5051": "Two Halves Become One needs Good Luck Charm (5050). The Horde gets that one from Jeremiah Payson in the Undercity (players' games, Dec 2026; the old tables only knew Ol' Emma in Stormwind), so this can come in the next time the zone is planned; until then it stays out of the rows already saved"
+ },
+ "add": {
+  "93030": "The Knight of Mourning: a level 58 quest on the west coast of Tirisfal, filed under Tirisfal (levels 1 to 12), so no route's level range took it. The Bulwark is the nearest place a route of this level stands."
+ },
+ "notes": [
+  {
+   "after": "start",
+   "text": "Bring A Call to Arms: The Plaguelands! from Orgrimmar, Undercity or Thunder Bluff: Scarlet Diversions at the Bulwark needs it."
+  }
+ ],
+ "pace": {
+  "4984": [
+   2,
+   "pays about 80% of this zone's usual XP for its time"
+  ],
+  "4987": [
+   2,
+   "pays about 70% of this zone's usual XP for its time"
+  ]
+ },
+ "steps": {
+  "5504:do:1": {
+   "text": "Mantles of the Dawn: hand in Scourgestones to Argent Officer Garush here for each Argent Dawn Valor Token",
+   "pos": null,
+   "made": true,
+   "why": "The token comes from 5406 and its kin."
+  },
+  "5901:do:1": {
+   "pos": [
+    1423,
+    36.2,
+    30.0
+   ],
+   "why": "1.12 has nothing there; it was the middle between two old marks. The thing itself lies here (pfQuest, cMaNGOS)."
+  }
+ }
+}

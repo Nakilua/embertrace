@@ -1,0 +1,24 @@
+{
+ "about": "Mulgore, the tauren start.",
+ "add": {
+  "97485": "Traditions of the Bluff: a small Thunder Bluff errand (level 10) that starts and ends in the city, so no zone's route carried it. Tauren are in Thunder Bluff at this level anyway; for the other races it is not worth the trip."
+ },
+ "pace": {
+  "771": [
+   2,
+   "pays about 70% of this zone's usual XP for its time"
+  ],
+  "776": [
+   3,
+   "pays about a third of this zone's usual XP for its time"
+  ],
+  "861": [
+   3,
+   "pays about a third of this zone's usual XP for its time"
+  ],
+  "97485": [
+   2,
+   "a trip into Thunder Bluff for one quest"
+  ]
+ }
+}

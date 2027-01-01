@@ -1,0 +1,106 @@
+## Interface: 16001, 16002
+## Title: Embertrace
+## Notes: So much more than a leveling guide: routes from 1 to 60 for Horde and Alliance, dungeons, professions, gear, farming, fishing and a level 60 page. One small card with your next step, and an arrow that takes you there.
+## Author: Naki
+## IconTexture: Interface\AddOns\NakisEmber\Art\ember-l-bright
+## X-License: GPL-3.0 for code and data; art and name all rights reserved (see LICENSE.txt)
+## Version: 0.50.410
+## OptionalDeps: NakisRoad, ShortestPathForever, MapUtils, Auctionator
+## SavedVariables: NakisRoadPerf, NakisRoadSettings
+## SavedVariablesPerCharacter: NakisRoadChar
+
+Core.lua
+Settings.lua
+Theme.lua
+Dusk.lua
+Kit.lua
+DuskKit.lua
+Tips.lua
+Perf.lua
+Smooth.lua
+Tracker.lua
+Box.lua
+RouteLoad.lua
+Guide.lua
+Trip.lua
+Wants.lua
+QuestDB.lua
+Spawns.lua
+Window.lua
+Book.lua
+Data\Flights.lua
+Data\Crossings.lua
+Data\Inns.lua
+Data\PaceClock.lua
+Data\Rounds.lua
+Data\Side.lua
+Data\ClassTraining.lua
+Data\ProfTrainers.lua
+Data\Dungeons.lua
+Data\DungeonXP.lua
+Data\Gather.lua
+Travel.lua
+Rounds.lua
+Flight.lua
+FlightCard.lua
+Road.lua
+Pins.lua
+Pins.xml
+PinsForever.lua
+MapUtilsLink.lua
+QuestTips.lua
+Rates.lua
+Data\Doors_Learned.lua
+Data\Gates.lua
+Data\Gates_Learned.lua
+Data\Towns.lua
+Data\Ways.lua
+Data\Winding.lua
+Data\Camps.lua
+Doors.lua
+Spf.lua
+Ways.lua
+Ground.lua
+Roads.lua
+Arrow.lua
+Buttons.lua
+Auto.lua
+Profession.lua
+Gathering.lua
+Farm.lua
+TipFacts.lua
+Fishing.lua
+Splits.lua
+Learn.lua
+Town.lua
+Data\QuestNeeds.lua
+Data\GoalWords.lua
+Keep.lua
+Auction.lua
+Blessings.lua
+Data\Consumes.lua
+Low.lua
+Browser.lua
+Pull.lua
+Herald.lua
+Near.lua
+Shop.lua
+Train.lua
+Talent.lua
+Picker.lua
+Cleanup.lua
+Embers.lua
+Side.lua
+Dungeon.lua
+Tabs.lua
+FarmBook.lua
+Gear.lua
+Comms.lua
+Guild.lua
+Group.lua
+Party.lua
+Plates.lua
+Targets.lua
+Rares.lua
+Lookup.lua
+Polish.lua

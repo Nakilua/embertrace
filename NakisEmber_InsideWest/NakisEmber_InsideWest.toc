@@ -1,0 +1,9 @@
+## Interface: 16001, 16002
+## Title: Embertrace Inside (Kalimdor)
+## Notes: Part of Embertrace, so keep it ticked. The floors, stairs, doors and lifts of every cave, house, tower and city in Kalimdor. Loaded only when the arrow asks.
+## Author: Naki
+## Version: 0.50.410
+## X-License: GPL-3.0 (see LICENSE.txt and THIRD_PARTY.md)
+## LoadOnDemand: 1
+
+Inside_1.lua

@@ -1,0 +1,25 @@
+{
+ "about": "Wetlands, Alliance.",
+ "add": {
+  "467": "Stonegear's Search: sends you to Pilot Stonegear in Dun Morogh, who gives Search for Incendicite. Filed under Dun Morogh (levels 1 to 12), so no route's level range took it.",
+  "466": "Search for Incendicite: the ore is in the Wetlands (Thelgen Rock) but the quest is filed under Dun Morogh, where the pilot stands, so no route carried it."
+ },
+ "pace": {
+  "467": [
+   3,
+   "two trips to Dun Morogh for one quest"
+  ],
+  "466": [
+   3,
+   "two trips to Dun Morogh for one quest"
+  ],
+  "98283": [
+   1,
+   "kept on the pace it had before the newer quests went in: they raised this zone's usual pay, and adding quests must not take one away"
+  ],
+  "98230": [
+   3,
+   "pays about half of this zone's usual XP for its time"
+  ]
+ }
+}

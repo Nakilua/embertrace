@@ -1,0 +1,81 @@
+## Interface: 16001, 16002
+## Title: Embertrace Routes
+## Notes: Part of Embertrace, so keep it ticked. The leveling guides, every zone for both factions. Loaded as you log in while you level; at 60 only when you open a guide.
+## Author: Naki
+## Version: 0.50.410
+## X-License: GPL-3.0 (see LICENSE.txt and THIRD_PARTY.md)
+## LoadOnDemand: 1
+## Dependencies: NakisEmber
+
+Host.lua
+Route_AlteracMountains.lua
+Route_ArathiHighlands.lua
+Route_Ashenvale.lua
+Route_Azshara.lua
+Route_Badlands.lua
+Route_BlastedLands.lua
+Route_BurningSteppes.lua
+Route_Desolace.lua
+Route_Durotar.lua
+Route_DustwallowMarsh.lua
+Route_EasternPlaguelands.lua
+Route_Felwood.lua
+Route_Feralas.lua
+Route_HillsbradFoothills.lua
+Route_MountHyjal.lua
+Route_Mulgore.lua
+Route_Riverglades.lua
+Route_SearingGorge.lua
+Route_Shendralas.lua
+Route_Silithus.lua
+Route_SilverpineForest.lua
+Route_StonetalonMountains.lua
+Route_StranglethornVale.lua
+Route_SwampofSorrows.lua
+Route_Tanaris.lua
+Route_TheBarrens.lua
+Route_TheHinterlands.lua
+Route_ThousandNeedles.lua
+Route_TirisfalGlades.lua
+Route_UnGoroCrater.lua
+Route_WesternPlaguelands.lua
+Route_Winterspring.lua
+Route_ZephrasIsle.lua
+Route_AlteracMountains_Alliance.lua
+Route_ArathiHighlands_Alliance.lua
+Route_Ashenvale_Alliance.lua
+Route_Azshara_Alliance.lua
+Route_Badlands_Alliance.lua
+Route_BlastedLands_Alliance.lua
+Route_BurningSteppes_Alliance.lua
+Route_Darkshore_Alliance.lua
+Route_Desolace_Alliance.lua
+Route_DunMorogh_Alliance.lua
+Route_Duskwood_Alliance.lua
+Route_DustwallowMarsh_Alliance.lua
+Route_EasternPlaguelands_Alliance.lua
+Route_ElwynnForest_Alliance.lua
+Route_Felwood_Alliance.lua
+Route_Feralas_Alliance.lua
+Route_HillsbradFoothills_Alliance.lua
+Route_LochModan_Alliance.lua
+Route_MountHyjal_Alliance.lua
+Route_RedridgeMountains_Alliance.lua
+Route_Riverglades_Alliance.lua
+Route_SearingGorge_Alliance.lua
+Route_Shendralas_Alliance.lua
+Route_Silithus_Alliance.lua
+Route_StonetalonMountains_Alliance.lua
+Route_StranglethornVale_Alliance.lua
+Route_SwampofSorrows_Alliance.lua
+Route_Tanaris_Alliance.lua
+Route_Teldrassil_Alliance.lua
+Route_TheHinterlands_Alliance.lua
+Route_ThousandNeedles_Alliance.lua
+Route_UnGoroCrater_Alliance.lua
+Route_WesternPlaguelands_Alliance.lua
+Route_Westfall_Alliance.lua
+Route_Wetlands_Alliance.lua
+Route_Winterspring_Alliance.lua
+Route_ZephrasIsle_Alliance.lua
+Guide_SleepingBag.lua

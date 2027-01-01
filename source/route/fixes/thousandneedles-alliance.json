@@ -1,0 +1,15 @@
+{
+ "about": "Thousand Needles, Alliance.",
+ "add": {
+  "98155": "Pristine Pesterhide Pelts: given at Thalanaar, the Alliance's way into Thousand Needles, and filed under Feralas (levels 40 and up), so no route's level range took this level 29 quest."
+ },
+ "stop": {
+  "98156": "Packaged Pristine Pelts: the delivery that follows Pristine Pesterhide Pelts goes from Thalanaar to Kimberly Grant in Stormwind. This route never goes to Stormwind, and the zones that would carry it along are far above its level, so no route takes it up. Take it along if you like and hand it in when you are next in Stormwind."
+ },
+ "pace": {
+  "98155": [
+   3,
+   "a ride to Thalanaar, at the far west end, for one quest"
+  ]
+ }
+}

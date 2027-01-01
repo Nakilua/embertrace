@@ -1,0 +1,14 @@
+{
+ "about": "Arathi Highlands, Alliance.",
+ "steps": {
+  "652:do:1": {
+   "pos": [
+    1417,
+    64.5,
+    27.5
+   ],
+   "text": "Breaking the Keystone: kill Fozruk (elite) for the Rod of Order. He walks the hills, so look around",
+   "why": "The arrow was far from the data. Fozruk (npc 2611) stands at 64.5,27.5 and drops the Rod of Order."
+  }
+ }
+}

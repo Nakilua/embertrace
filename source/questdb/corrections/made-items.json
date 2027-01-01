@@ -1,0 +1,16 @@
+{
+ "_note": "Items a quest asks for that a player makes or gathers anywhere (a potion, a bar, a skinned hide): no map mark for them. Recipes whose name is the item's name count too (build_spawns.py).",
+ "made": {
+  "3388": "Lesser Troll's Blood Elixir (Alchemy)",
+  "3575": "Iron Bar (Smelting)",
+  "7964": "Solid Sharpening Stone (Blacksmithing)",
+  "12404": "Dense Sharpening Stone (Blacksmithing)",
+  "12644": "Dense Grinding Stone (Blacksmithing)",
+  "250065": "Savory Stag Sliders (Cooking)",
+  "15407": "Cured Rugged Hide (Leatherworking)",
+  "11590": "Mechanical Repair Kit (Engineering)",
+  "260244": "Benevolent Bouquet (made from Vibrant Flowers)",
+  "12360": "Arcanite Bar (Alchemy transmute)",
+  "5770": "Robes of Arcana (Tailoring)"
+ }
+}

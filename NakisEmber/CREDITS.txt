@@ -1,0 +1,62 @@
+Embertrace, by Naki (Nakisong on CurseForge)
+A leveling guide for World of Warcraft: Forever.
+
+It would not exist without people who share their work openly. Thank you to:
+
+  AllTheThings        quests, givers and where they stand          (MIT)
+  pfQuest             Shagu's quest and drop database              (MIT)
+  forever-db          the merged Forever database. Among its own
+                      sources is LegacyForever, by Cillian Berragan   (GPL v3)
+  Questie             what players' games recorded, hand fixes     (GPL v3 as its
+                      team offers it; older parts were never formally licensed)
+  Efficient Games     Data from Efficient Games (https://efficient.games),
+                      licensed under CC BY 4.0
+                      (https://creativecommons.org/licenses/by/4.0/).
+                      Changed: grouped, rounded and merged with the rest.
+  cMaNGOS, VMaNGOS    the original game's world, rebuilt by hand   (GPL)
+  Shortest Path Forever, by Cillian Berragan
+                      the ground the arrow walks on, ways in,
+                      boat docks and trainers                      (GPL v3 or later)
+  Forever Dungeon Routes, by Checkov23
+                      bosses, floors and entrances                 (GPL v3 or later)
+  TinyDB, by Tiny Elf recorded loot, vendors and rewards           (GPL v3 or later)
+  Polestar's open quest tables, by Fitz and contributors
+                      a few hand-ins and XP (no guides or routes)  (GPL v3)
+  Factoruide, by brouznouf
+                      a few gaps filled                            (GPL v3)
+  Forever Drop Tables contributors, https://github.com/valcheffnet/DropTables
+                      recorded drops and skinning, turned into chances
+                                                                   (CC BY-SA 4.0,
+                      https://creativecommons.org/licenses/by-sa/4.0/)
+                      Its counts include Blackthornes Farmer's (MIT,
+                      Copyright (c) 2026 Blackthornes) and Everloot's: "Data from
+                      Everloot (https://everloot.app), CC BY-SA 4.0".
+  LibForeverProfessions, by Danpiel, and Chain Reaction's players
+                      recipes, trainers and who sells them         (MIT)
+  wowsims             level 60 stat weights leaned on              (MIT)
+  BarStutter Removal  the idea of letting two busy corners of the
+                      game's own screen rest (Smooth.lua)
+  VSCO 2 Community Edition, by Versilian Studios
+                      two marimba notes behind the addon's sounds      (CC0)
+  FLUX.2 [klein] 4B, by Black Forest Labs
+                      the brushwork over our own picture of the
+                      guild hall, and the leaves, flowers, flames
+                      and stars in our trails                      (Apache 2.0)
+  Muse, by Meta       an AI: it painted the pets that sleep on your card,
+                      the dragon of the dragon trail and the paper
+                      lantern of the lantern trail, from our own
+                      descriptions. We cut them out, seated them and
+                      made them breathe
+
+The ways inside houses, caves and towers are our own work: we worked them out from
+the shape of the game's own buildings. No model, picture or file of the game is here.
+
+Lettering: IM Fell English by Igino Marini, Marcellus by Brian J. Bonislawsky (Astigmatic),
+Alegreya Sans by the Alegreya Sans Project Authors, and in the fishing journal the figures of
+EB Garamond by the EB Garamond Project Authors, all under the SIL Open Font License.
+
+The code and data are free software (GNU GPL v3). The artwork and the name Embertrace are
+Naki's, all rights reserved. The whole of it is in LICENSE.txt and THIRD_PARTY.md.
+
+World of Warcraft, its quests and its names belong to Blizzard Entertainment. Embertrace is
+not affiliated with or endorsed by Blizzard Entertainment or any project above.

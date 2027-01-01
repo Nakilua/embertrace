@@ -1,0 +1,96 @@
+{
+ "about": "Ashenvale, Horde",
+ "steps": {
+  "6543:do:3": {
+   "text": "The Warsong Reports: talk to the Warsong Outrider for his report. He rides between two spots in the east, so the arrow checks both",
+   "obj": "Warsong Outrider Update",
+   "why": "the Outrider rides between two spots. The step names its objective so the card moves on when he is done. The quest is picked up in the Barrens, so this is a carried step (fixed in carry_outside)."
+  },
+  "6571:do:1": {
+   "text": "Warsong Supplies: Pixel, right here in Splintertree, swaps the Saw Blades for a Deadly Blunderbuss. Engineers make one, or buy it at the Auction House. No blunderbuss? Skip this part for now",
+   "obj": "Warsong Saw Blades",
+   "why": "the Saw Blades come from a side quest (6581, cMaNGOS): Pixel trades them for a Deadly Blunderbuss (item 4369, nothing drops it)."
+  },
+  "6571:do:2": {
+   "text": "Warsong Supplies: the Axe Shipment is a crate on the Booty Bay docks in Stranglethorn. Grab it next time you are there",
+   "obj": "Warsong Axe Shipment",
+   "why": "the Axe Shipment is an object on the Booty Bay docks (cMaNGOS gameobject 178204, Stranglethorn), not in Ashenvale."
+  },
+  "6571:do:3": {
+   "text": "Warsong Supplies: click a Warsong Oil barrel. They sit at the Warsong Lumber Camp in the east and by the road west of Splintertree",
+   "obj": "Warsong Oil",
+   "why": "Warsong Oil barrels (object 178195) stand in two places, 10 spawns."
+  },
+  "6571:do:4": {
+   "text": "Warsong Supplies: kill Foulweald furbolgs until one drops Logging Rope (about 1 in 10)",
+   "obj": "Logging Rope",
+   "why": "Logging Rope drops at 10% from Foulweald and Thistlefur furbolgs (cMaNGOS creature_loot_template). Spot: the one 0.50.258 had; a fresh plan moved it.",
+   "pos": [
+    1440,
+    53.8,
+    62.5
+   ]
+  },
+  "1195:do:1": {
+   "text": "The Sacred Flame: fill the Etched Phial at the Sacred Flame on the hill",
+   "obj": "Filled Etched Phial",
+   "why": "the arrow went to the flame before the phial was in hand. Words only; the order is patched in the Lua (the phial comes first)."
+  },
+  "1195:do:2": {
+   "text": "The Sacred Flame: kill Laughing Sisters for the Etched Phial (they always drop it)",
+   "obj": "Etched Phial",
+   "why": "the arrow went to the flame before the phial was in hand. Etched Phial 5867 drops from Laughing Sister 4054 at 100%, looted at 58.9,56.6."
+  },
+  "6544:do:1": {
+   "work": "escort",
+   "why": "Torek's Assault is an escort: you follow Torek into Silverwing Outpost. The game's own line (Take Silverwing Outpost.) has no escort word in it, so the step would show as a plain visit."
+  },
+  "6503:do": {
+   "pos": [
+    1440,
+    73.7,
+    71.9
+   ],
+   "why": "the spot 0.50.258 had; a fresh plan moved it"
+  },
+  "98251:do": {
+   "pos": [
+    1440,
+    41.0,
+    65.6
+   ],
+   "why": "the spot 0.50.258 had; a fresh plan moved it"
+  },
+  "98252:do": {
+   "pos": [
+    1440,
+    40.0,
+    60.3
+   ],
+   "why": "the spot 0.50.258 had; a fresh plan moved it"
+  },
+  "25:do": {
+   "pos": [
+    1440,
+    48.9,
+    70.8
+   ],
+   "why": "the spot 0.50.258 had; a fresh plan moved it"
+  }
+ },
+ "seq": {
+  "1195": {
+   "order": [
+    2,
+    1
+   ],
+   "why": "the arrow went to the flame before the phial was in hand. The Laughing Sisters drop the Etched Phial first, then it is filled at the Sacred Flame. Was patched by hand in the route file; a rebuild lost it."
+  }
+ },
+ "pace": {
+  "6441": [
+   1,
+   "kept on the pace it had before the newer quests went in: adding quests must not move the quests already here to another pace"
+  ]
+ }
+}

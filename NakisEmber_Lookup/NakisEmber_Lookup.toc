@@ -1,0 +1,9 @@
+## Interface: 16001, 16002
+## Title: Embertrace Look Up
+## Notes: Part of Embertrace, so keep it ticked. Where things come from (8734 people and mobs, 1508 objects, 2399 items), loaded only when you look something up.
+## Author: Naki
+## Version: 0.50.410
+## X-License: GPL-3.0 (see LICENSE.txt and THIRD_PARTY.md)
+## LoadOnDemand: 1
+
+Lookup.lua

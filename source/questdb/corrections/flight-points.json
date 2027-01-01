@@ -1,0 +1,40 @@
+{
+ "_note": "The two druids' own flight points in Nighthaven, Moonglade. AllTheThings gives point 62 to the Horde and 63 to the Alliance; the game's own tables say the other way round (build 1.60.1.71619: 62 flies to Rut'theran Village and 63 to Thunder Bluff, one way each, both free), and the people agree: Silva Fil'naveth (11800) flies the Alliance's druids to Darnassus, Bunthen Plainswind (11798) the Horde's to Thunder Bluff. Their spots are where players have seen the two stand. 40, the Horde point at Gadgetzan, stood 51 yards south of Bulkrek Ragefist (7824); it is where players see him now.",
+ "flightpaths": {
+  "40": {
+   "pos": [
+    [
+     1446,
+     51.6,
+     25.5
+    ]
+   ]
+  },
+  "62": {
+   "faction": "A",
+   "npcs": [
+    11800
+   ],
+   "pos": [
+    [
+     1450,
+     44.3,
+     45.3
+    ]
+   ]
+  },
+  "63": {
+   "faction": "H",
+   "npcs": [
+    11798
+   ],
+   "pos": [
+    [
+     1450,
+     44.4,
+     45.8
+    ]
+   ]
+  }
+ }
+}

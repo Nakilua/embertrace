@@ -1,0 +1,22 @@
+## Interface: 16001, 16002
+## Title: Embertrace Guild Errands
+## Notes: Part of Embertrace, so keep it ticked. The guild's notice board: what guildmates need, who takes it on, and how it is paid. Loaded only when there is news, or when you open the Guild page.
+## Author: Naki
+## Version: 0.50.410
+## X-License: GPL-3.0 (see LICENSE.txt and THIRD_PARTY.md)
+## LoadOnDemand: 1
+## Dependencies: NakisEmber
+## SavedVariables: NakisEmberGuildDB
+
+Words.lua
+People.lua
+Things.lua
+Hunt.lua
+Board.lua
+Shelf.lua
+Wire.lua
+Say.lua
+Act.lua
+Track.lua
+Pay.lua
+Start.lua

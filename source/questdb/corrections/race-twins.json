@@ -1,0 +1,16 @@
+{
+ "_note": "Mount Hyjal's Veteran of the Third War tells one story to orcs, night elves, tauren, trolls and the Horde's Skyborne (Lifted by Legacy 92101, Praise 92102) and another to humans, dwarves, undead, gnomes and the Alliance's Skyborne (Wake Memories 93510, Praise 93551; AllTheThings names the races). Both are handed in to him at the same spot, where he gives Ends Meet (93567) to every race; forever-db names only the first of the two before it.",
+ "quests": {
+  "93567": {
+   "pre": [
+    92102,
+    93551
+   ]
+  },
+  "93551": {
+   "next": [
+    93567
+   ]
+  }
+ }
+}

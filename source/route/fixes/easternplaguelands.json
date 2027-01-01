@@ -1,0 +1,56 @@
+{
+ "about": "Work steps that did not say where, or pointed at a counter.",
+ "steps": {
+  "6026:do:1": {
+   "text": "That's Asking A Lot: miners smelt a Thorium Bar, blacksmiths make a Golden Rod, engineers a Hi-Explosive Bomb and an Unstable Trigger. Buy what you need at the Auction House",
+   "pos": null,
+   "made": true,
+   "why": "Mining, Blacksmithing 125, Engineering 235 and 200."
+  },
+  "5513:do:1": {
+   "text": "Mantles of the Dawn: hand in Scourgestones to Duke Nicholas Zverenhoff here for each Argent Dawn Valor Token",
+   "pos": null,
+   "made": true,
+   "why": "The token comes from 5508 to 5510."
+  },
+  "5517:do:1": {
+   "text": "Chromatic Mantle of the Dawn: hand in Scourgestones to Duke Nicholas Zverenhoff here for each Argent Dawn Valor Token",
+   "pos": null,
+   "made": true,
+   "why": "The token comes from 5508 to 5510."
+  },
+  "6146:do:1": {
+   "text": "Nathanos' Ruse: The Grand Crusader's Command and the Rotten Apple come with the quest. Eat the apple at Tyr's Hand",
+   "pos": [
+    1423,
+    75.2,
+    71.1
+   ],
+   "why": "The quest's own words; Crusader Lord Valdelmar stands there."
+  },
+  "6164:do:1": {
+   "pos": [
+    1423,
+    14.0,
+    24.2
+   ],
+   "why": "1.12 has nothing there; it was the middle between two old marks. The thing itself lies here (pfQuest, cMaNGOS)."
+  },
+  "5181:do:1": {
+   "pos": [
+    1423,
+    44.3,
+    41.2
+   ],
+   "why": "1.12 has nothing there; it was the middle between two old marks. The thing itself lies here (pfQuest, cMaNGOS)."
+  },
+  "5181:do:2": {
+   "pos": [
+    1423,
+    46.9,
+    55.5
+   ],
+   "why": "1.12 has nothing there; it was the middle between two old marks. The thing itself lies here (pfQuest, cMaNGOS)."
+  }
+ }
+}

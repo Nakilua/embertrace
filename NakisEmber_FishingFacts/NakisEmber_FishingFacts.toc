@@ -1,0 +1,14 @@
+## Interface: 16001, 16002
+## Title: Embertrace Fishing Facts
+## Notes: Part of Embertrace, so keep it ticked. What the fishing journal knows: waters, fish, pools and tackle. Loaded only once you fish or open it.
+## Author: Naki
+## Version: 0.50.410
+## X-License: GPL-3.0 (see LICENSE.txt and THIRD_PARTY.md)
+## LoadOnDemand: 1
+## Dependencies: NakisEmber, NakisEmber_Fishing
+
+Data\Fish.lua
+Data\Waters.lua
+Data\Pools.lua
+Data\Tackle.lua
+Know.lua

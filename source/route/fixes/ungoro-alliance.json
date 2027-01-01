@@ -1,0 +1,23 @@
+{
+ "about": "Work steps that did not say where, or pointed at the wrong place.",
+ "steps": {
+  "3909:do:1": {
+   "text": "The Videre Elixir: trade the Evoroot to Gregan Brewspewer for the Videre Elixir",
+   "why": "Gregan makes it from an Evoroot (cMaNGOS quest 4041), so the root comes first."
+  },
+  "3909:do:2": {
+   "text": "The Videre Elixir: take the Evoroot that Miblon Snarltooth guards",
+   "first": "Buy Bait from Gregan Brewspewer in Feralas first. It lures Miblon Snarltooth away from the root.",
+   "why": "Gregan (7775) sells the Bait (11141)."
+  }
+ },
+ "seq": {
+  "3909": {
+   "order": [
+    2,
+    1
+   ],
+   "why": "One needs the other first."
+  }
+ }
+}

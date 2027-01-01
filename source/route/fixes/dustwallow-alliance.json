@@ -1,0 +1,20 @@
+{
+ "about": "Dustwallow Marsh, Alliance.",
+ "steps": {
+  "1203:do:1": {
+   "text": "Jarl Needs a Blade: blacksmiths make a Moonsteel Broadsword. Make one, or buy it at the Auction House",
+   "items": [
+    [
+     3853,
+     1
+    ]
+   ],
+   "made": true,
+   "why": "The rows held 81570, a copy of this quest from another version of the game that wants another item (217281). AllTheThings' Forever list and the server's own quest text give 1203 and the Moonsteel Broadsword blacksmiths make (3853)."
+  },
+  "1218:do:1": {
+   "text": "Soothing Spices: buy 3 from Helenia Olden in Theramore",
+   "why": "The seller had no name."
+  }
+ }
+}

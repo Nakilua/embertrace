@@ -1,0 +1,17 @@
+## Interface: 16001, 16002
+## Title: Embertrace Quest Database
+## Notes: Part of Embertrace, so keep it ticked. Every WoW: Forever quest the guide knows (6433), loaded only when the guide asks for it.
+## Author: Naki
+## Version: 0.50.410
+## X-License: GPL-3.0 (see LICENSE.txt and THIRD_PARTY.md)
+## LoadOnDemand: 1
+
+Quests_1.lua
+Quests_2.lua
+Quests_3.lua
+Quests_4.lua
+Quests_5.lua
+Horde.lua
+Open.lua
+Items.lua
+Drops.lua

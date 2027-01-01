@@ -1,0 +1,11 @@
+## Interface: 16001, 16002
+## Title: Embertrace Inside
+## Notes: Part of Embertrace, so keep it ticked. Reads the maps of every cave, house, tower and city, so the arrow leads you up the right stairs and out by the right door. Loaded only when the arrow asks.
+## Author: Naki
+## Version: 0.50.410
+## X-License: GPL-3.0 (see LICENSE.txt and THIRD_PARTY.md)
+## LoadOnDemand: 1
+## Dependencies: NakisEmber
+
+Inside.lua
+Dive.lua

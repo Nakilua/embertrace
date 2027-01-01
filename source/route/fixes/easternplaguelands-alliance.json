@@ -1,0 +1,60 @@
+{
+ "about": "Eastern Plaguelands, Alliance.",
+ "steps": {
+  "5247:do:1": {
+   "text": "Fragments of the Past: an Enchanted Thorium Bar is made by enchanters, and the Crystal Restore by alchemists. Buy both at the Auction House if you need to",
+   "made": true,
+   "why": "The road had no place for this step. Both are crafted items; nothing drops them."
+  },
+  "5247:do:2": {
+   "pos": [
+    1444,
+    58.9,
+    36.0
+   ],
+   "why": "The arrow was far from the data. The Dire Pool (object 178224) has both its spots at 50.8,52.3 in Feralas. The Dire Pool stands on Eldreth Row in Dire Maul (quest text; cMaNGOS object 178224 at -4033, 1345). 50.8,52.3 was the middle of two old marks."
+  },
+  "6026:do:1": {
+   "text": "That's Asking A Lot: miners smelt a Thorium Bar, blacksmiths make a Golden Rod, engineers a Hi-Explosive Bomb and an Unstable Trigger. Buy what you need at the Auction House",
+   "pos": null,
+   "made": true,
+   "why": "Mining, Blacksmithing 125, Engineering 235 and 200."
+  },
+  "5513:do:1": {
+   "text": "Mantles of the Dawn: hand in Scourgestones to Duke Nicholas Zverenhoff here for each Argent Dawn Valor Token",
+   "pos": null,
+   "made": true,
+   "why": "The token comes from 5508 to 5510."
+  },
+  "5517:do:1": {
+   "text": "Chromatic Mantle of the Dawn: hand in Scourgestones to Duke Nicholas Zverenhoff here for each Argent Dawn Valor Token",
+   "pos": null,
+   "made": true,
+   "why": "The token comes from 5508 to 5510."
+  },
+  "5181:do:1": {
+   "pos": [
+    1423,
+    44.3,
+    41.2
+   ],
+   "why": "1.12 has nothing there; it was the middle between two old marks. The thing itself lies here (pfQuest, cMaNGOS)."
+  },
+  "5181:do:2": {
+   "pos": [
+    1423,
+    46.9,
+    55.5
+   ],
+   "why": "1.12 has nothing there; it was the middle between two old marks. The thing itself lies here (pfQuest, cMaNGOS)."
+  },
+  "6164:do:1": {
+   "pos": [
+    1423,
+    14.0,
+    24.2
+   ],
+   "why": "1.12 has nothing there; it was the middle between two old marks. The thing itself lies here (pfQuest, cMaNGOS)."
+  }
+ }
+}

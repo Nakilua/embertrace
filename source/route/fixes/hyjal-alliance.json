@@ -1,0 +1,35 @@
+{
+ "about": "Mount Hyjal, Alliance.",
+ "steps": {
+  "93567:do:1": {
+   "pos": [
+    2482,
+    27.5,
+    50.9
+   ],
+   "why": "The veteran's story is told to him: the giver and taker, Veteran of the Third War, stands here."
+  },
+  "96301:do:1": {
+   "guess": [],
+   "why": "The spot is right (the game's own counted progress); the unnamed second stop is the Vacant Heart item the quest hands you."
+  },
+  "95108:do:2": {
+   "pos": [
+    2482,
+    26.5,
+    60.6
+   ],
+   "guess": [
+    "where"
+   ],
+   "text": "Mystic Mix: smash the two cauldrons in the Deadwood Death Mystic camp",
+   "why": "The road had no place for this step. The cauldrons have no spawns in the data; they stand in the mystics camp."
+  },
+  "92433:do:1": {
+   "text": "Now We're Cooking: 6 Savory Stag Sliders. Cooks make them. Buy them at the Auction House if you need to",
+   "pos": null,
+   "made": true,
+   "why": "Cooking 225."
+  }
+ }
+}

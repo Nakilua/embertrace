@@ -1,0 +1,60 @@
+{
+ "about": "Route files that are kept as they are. build_route.py does not plan these again (not with 'all' either, and so not from pace_repair.py): on Dec 20 2026 every zone was planned afresh and played through by the test runs (route/roadwalk.py, 18 runs a zone: three paces, six ways of playing), before against after. These came out worse with nothing gained, so the order that is there stays. A hand fix for one of these zones is not applied until its line here is taken out; when you do that, run 'python3 route/roadwalk.py <road> --json' before and after and compare, and look for the thing its line names.",
+ "kept": [
+  {
+   "zone": "stranglethorn",
+   "side": "A",
+   "why": "A fresh plan doubles back: on Speed about 5 km for Goblin Sponsorship and another 5 km for The Big Payback. Over the 18 test runs: 10 more trips back (38 km of them), 8 more walked-past pickups, 48 km longer, no quest gained."
+  },
+  {
+   "zone": "stranglethorn",
+   "side": "H",
+   "why": "A fresh plan is 47 km longer over the 18 test runs (up to 12 km on one Completionist run) with 3 more trips back, and no quest gained."
+  },
+  {
+   "zone": "dustwallow",
+   "side": "H",
+   "why": "A fresh plan is 1.1 km longer on every one of the 18 test runs and hands in nothing more. It also moves The Brood of Onyxia (1170 to 1172) onto Speed."
+  },
+  {
+   "zone": "easternplaguelands",
+   "side": "H",
+   "why": "A fresh plan is 4.6 km longer on every Balanced test run, walks past 2 more pickups, and hands in nothing more."
+  },
+  {
+   "zone": "easternplaguelands",
+   "side": "A",
+   "why": "A fresh plan takes Augustus' Receipt Book (6164) off Speed and Balanced: Speed hands in 2 fewer quests for the same distance."
+  },
+  {
+   "zone": "riverglades",
+   "side": "A",
+   "why": "A fresh plan is about 1.9 km longer on the runs that take every pickup on the way (the other runs come out 0.2 km shorter) and hands in nothing more: 9 km longer over the 18 test runs."
+  },
+  {
+   "zone": "searinggorge",
+   "side": "A",
+   "why": "A fresh plan takes Fiery Menace! (7724) off Speed and Balanced: one quest fewer on both, for no other change."
+  },
+  {
+   "zone": "blastedlands",
+   "side": "H",
+   "why": "A fresh plan takes Everything Counts In Large Amounts (3501) off Speed: one quest fewer there, for no other change."
+  },
+  {
+   "zone": "ungoro",
+   "side": "H",
+   "why": "A fresh plan takes Microcrystal Contamination (87494) off Speed and Balanced, and its Completionist runs come out up to 4.7 km longer for the same quests."
+  },
+  {
+   "zone": "silithus",
+   "side": "H",
+   "why": "A fresh plan swaps The New Frontier for its Thunder Bluff twin (1000 for 1004, you can only take one) and the opening legs come out 4.5 km longer on every test run. Worth a look by hand: the Orgrimmar twin (1018) starts beside Taking Back Silithus."
+  },
+  {
+   "zone": "westernplaguelands",
+   "side": "A",
+   "why": "A fresh plan folds The Eastern Plagues (6185) into one spot between its two: the SI:7 insignias in the south and Nathanos Blightcaller, an elite, in the west. The test runs gained nothing either way."
+  }
+ ]
+}

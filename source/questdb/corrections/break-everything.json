@@ -1,0 +1,334 @@
+{
+ "_note": "A pass over everything already in the addon that tried to break it. AllTheThings types a giver's spot by hand; here two other tables (pfQuest, forever-db, the 1.12 server) put the giver themself 60 to 320 yards away and agree with each other: Pilot Bellowfiz (415), Nixx Sprocketspring (3638, 3639, 3644), Crusader Lord Valdelmar (6147), Herald Moonstalker (1047, 5091), Myriam Moonsinger (6626, seen in the game). Heralath Fallowbrook (1142) is found inside Razorfen Kraul, not in Darnassus. The Theramore Lieutenant walks; players took the quest from him at 65.1, 47.1. The Sparklematic 5200 quests began from two things that do not exist. The renewals of the two membership cards were given and taken by different sides' people (3645 Tinkmaster Overspark, 3647 Oglethorpe Obnoticus, both ways). The Horde's testing equipment is in the Undercity, not Ironforge. Innkeeper Fizzgrimble stands at his inn, not in the desert 930 yards west of Gadgetzan.",
+ "npcs": {
+  "4510": {
+   "pos": [
+    [
+     1413,
+     42.9,
+     90.2
+    ]
+   ],
+   "pos_source": "foreverdb-door",
+   "inside": "Razorfen Kraul"
+  },
+  "4947": {
+   "only": true,
+   "pos": [
+    [
+     1445,
+     65.1,
+     47.1
+    ],
+    [
+     1445,
+     67.1,
+     53.2
+    ],
+    [
+     1445,
+     67.2,
+     51.0
+    ],
+    [
+     1445,
+     69.2,
+     49.9
+    ],
+    [
+     1445,
+     68.1,
+     48.2
+    ]
+   ]
+  },
+  "7733": {
+   "only": true,
+   "pos": [
+    [
+     1446,
+     52.5,
+     28.0
+    ]
+   ]
+  }
+ },
+ "quests": {
+  "415": {
+   "start": [
+    "npc:1378",
+    "npc:1872"
+   ],
+   "start_pos": [
+    [
+     1426,
+     49.4,
+     48.4
+    ]
+   ]
+  },
+  "3638": {
+   "start": [
+    "npc:8126"
+   ],
+   "start_pos": [
+    [
+     1446,
+     52.4,
+     27.2
+    ]
+   ]
+  },
+  "3639": {
+   "start": [
+    "npc:8126"
+   ],
+   "start_pos": [
+    [
+     1446,
+     52.4,
+     27.2
+    ]
+   ]
+  },
+  "3644": {
+   "start": [
+    "npc:8126"
+   ],
+   "start_pos": [
+    [
+     1446,
+     52.4,
+     27.2
+    ]
+   ]
+  },
+  "6147": {
+   "start": [
+    "npc:11898"
+   ],
+   "start_pos": [
+    [
+     1423,
+     75.2,
+     71.1
+    ]
+   ]
+  },
+  "1047": {
+   "start": [
+    "npc:10878"
+   ],
+   "start_pos": [
+    [
+     1457,
+     47.8,
+     82.0
+    ],
+    [
+     1438,
+     27.1,
+     64.0
+    ]
+   ]
+  },
+  "5091": {
+   "start": [
+    "npc:10878"
+   ],
+   "start_pos": [
+    [
+     1457,
+     47.8,
+     82.0
+    ],
+    [
+     1438,
+     27.1,
+     64.0
+    ]
+   ]
+  },
+  "6626": {
+   "start": [
+    "npc:12866"
+   ],
+   "start_pos": [
+    [
+     1413,
+     49.0,
+     94.9
+    ]
+   ]
+  },
+  "1142": {
+   "start": [
+    "npc:4510"
+   ],
+   "start_pos": [
+    [
+     1413,
+     42.9,
+     90.2
+    ]
+   ]
+  },
+  "1219": {
+   "end_pos": [
+    [
+     1445,
+     65.1,
+     47.1
+    ],
+    [
+     1445,
+     67.1,
+     53.2
+    ],
+    [
+     1445,
+     67.2,
+     51.0
+    ]
+   ]
+  },
+  "1220": {
+   "start": [
+    "npc:4947"
+   ],
+   "start_pos": [
+    [
+     1445,
+     65.1,
+     47.1
+    ],
+    [
+     1445,
+     67.1,
+     53.2
+    ],
+    [
+     1445,
+     67.2,
+     51.0
+    ]
+   ]
+  },
+  "4601": {
+   "start": [
+    "object:175084"
+   ],
+   "start_pos": [
+    [
+     1426,
+     24.3,
+     39.8
+    ]
+   ]
+  },
+  "4602": {
+   "start": [
+    "object:175085"
+   ],
+   "start_pos": [
+    [
+     1426,
+     24.3,
+     39.8
+    ]
+   ]
+  },
+  "4603": {
+   "start": [
+    "object:175084"
+   ],
+   "start_pos": [
+    [
+     1426,
+     24.3,
+     39.8
+    ]
+   ]
+  },
+  "4604": {
+   "start": [
+    "object:175085"
+   ],
+   "start_pos": [
+    [
+     1426,
+     24.3,
+     39.8
+    ]
+   ]
+  },
+  "4605": {
+   "start": [
+    "object:175084"
+   ],
+   "start_pos": [
+    [
+     1426,
+     24.3,
+     39.8
+    ]
+   ]
+  },
+  "4606": {
+   "start": [
+    "object:175085"
+   ],
+   "start_pos": [
+    [
+     1426,
+     24.3,
+     39.8
+    ]
+   ]
+  },
+  "3645": {
+   "faction": "A",
+   "start": [
+    "npc:7944"
+   ],
+   "start_pos": [
+    [
+     1455,
+     69.6,
+     50.4
+    ]
+   ]
+  },
+  "3647": {
+   "faction": "H",
+   "start": [
+    "npc:7406"
+   ],
+   "start_pos": [
+    [
+     1434,
+     28.4,
+     76.3
+    ]
+   ]
+  },
+  "4561": {
+   "end_pos": [
+    [
+     1458,
+     47.6,
+     73.2
+    ]
+   ]
+  },
+  "4661": {
+   "end_pos": [
+    [
+     1458,
+     47.8,
+     73.0
+    ]
+   ]
+  }
+ }
+}

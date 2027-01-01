@@ -1,0 +1,16 @@
+## Interface: 16001, 16002
+## Title: Embertrace Fishing
+## Notes: Part of Embertrace, so keep it ticked. One key for all of fishing, the ring and the little journal. Loaded only for who uses them.
+## Author: Naki
+## Version: 0.50.410
+## X-License: GPL-3.0 for code and data; art and name all rights reserved (see LICENSE.txt and THIRD_PARTY.md)
+## LoadOnDemand: 1
+## Dependencies: NakisEmber
+
+Kit.lua
+Key.lua
+Otter.lua
+Leap.lua
+Ring.lua
+Slip.lua
+Last.lua

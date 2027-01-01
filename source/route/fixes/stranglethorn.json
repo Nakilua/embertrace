@@ -1,0 +1,45 @@
+{
+ "about": "Hand fixes for the Stranglethorn Vale route (python route/build_route.py stranglethorn).",
+ "pace": {
+  "97047": [
+   2,
+   "a hunt for the cage key and a Kurzen uniform in the compound"
+  ],
+  "97048": [
+   2,
+   "follows The Cook in the Cage"
+  ]
+ },
+ "steps": {
+  "196:do:1": {
+   "pos": [
+    1434,
+    27.7,
+    46.4
+   ],
+   "why": "from play: the arrow sat at 33.2,38.4, off the Jungle Stalkers (npc 687 spots 23-31,44-51; one was looted at 28.7,44.9)."
+  },
+  "79236:do:1": {
+   "text": "Cherry for Your Thoughts?: buy Cherry Grog from Nixxrax Fillamug in Booty Bay",
+   "why": "The seller had no name."
+  },
+  "339:do:1": {
+   "pos": [
+    1434,
+    24.6,
+    10.7
+   ],
+   "first": "Nearly every troll, ogre and murloc in Stranglethorn can drop a page. The ones you miss are often at the Auction House.",
+   "why": "The arrow stood at the auction house in Booty Bay. About a hundred kinds of foes drop the pages (1.12); most of them stand close together here."
+  },
+  "342:do:1": {
+   "pos": [
+    1434,
+    24.6,
+    10.7
+   ],
+   "first": "Nearly every troll, ogre and murloc in Stranglethorn can drop a page. The ones you miss are often at the Auction House.",
+   "why": "The arrow stood at the auction house in Booty Bay. About a hundred kinds of foes drop the pages (1.12); most of them stand close together here."
+  }
+ }
+}

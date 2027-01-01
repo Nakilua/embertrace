@@ -1,0 +1,23 @@
+{
+ "about": "Azshara, Horde.",
+ "add": {
+  "91735": "Remote Contact: Orgrimmar's lead-in to Jediga in Azshara. It has a twin in the Undercity and one in Thunder Bluff (you can only take one); the route already visits Orgrimmar, so this is the one it carries."
+ },
+ "pace": {
+  "86812": [
+   1,
+   "kept on the pace it had before the newer quests went in: they raised this zone's usual pay, and adding quests must not take one away"
+  ],
+  "86813": [
+   1,
+   "kept on the pace it had before the newer quests went in: they raised this zone's usual pay, and adding quests must not take one away"
+  ]
+ },
+ "steps": {
+  "91610:do:1": {
+   "text": "Winter Frontier Fishery: fish up Raw Winter Squid off the coast of Azshara. It bites from late September to mid March",
+   "pos": null,
+   "why": "The fishing journal knows (Tackle.lua)."
+  }
+ }
+}

@@ -1,0 +1,11 @@
+## Interface: 16001, 16002
+## Title: Embertrace Packing
+## Notes: Part of Embertrace, so keep it ticked. What you carry on the road (water, food, ammo, reagents): a word before it runs out, and one click at a seller to fill up again. Loaded at your first seller, not at login.
+## Author: Naki
+## Version: 0.50.410
+## X-License: GPL-3.0 (see LICENSE.txt)
+## LoadOnDemand: 1
+## Dependencies: NakisEmber
+
+Pack.lua
+Shelf.lua

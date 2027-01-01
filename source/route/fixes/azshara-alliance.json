@@ -1,0 +1,20 @@
+{
+ "about": "Azshara, Alliance.",
+ "steps": {
+  "88812:do:2": {
+   "pos": [
+    1447,
+    66.5,
+    91.7
+   ],
+   "guess": [],
+   "text": "Reclaiming Ravencrest: touch the three power stones in the ruins",
+   "why": "The road had no place for this step. The stones have no spawns in the data; the quest area sits at 66.5,91.7 (the data spots)."
+  },
+  "89228:do:1": {
+   "text": "Winter Frontier Fishery: fish up Raw Winter Squid off the coast of Azshara. It bites from late September to mid March",
+   "pos": null,
+   "why": "The fishing journal knows (Tackle.lua)."
+  }
+ }
+}

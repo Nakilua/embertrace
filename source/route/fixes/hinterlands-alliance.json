@@ -1,0 +1,11 @@
+{
+ "about": "Work steps that did not say where, or pointed at a counter.",
+ "steps": {
+  "3842:do:1": {
+   "text": "A Short Incubation: 2 Elixir of Lesser Fortitude, made by alchemists. Buy them at the Auction House if you need to",
+   "pos": null,
+   "made": true,
+   "why": "Alchemy 175."
+  }
+ }
+}

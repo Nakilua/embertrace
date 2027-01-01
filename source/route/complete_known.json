@@ -1,0 +1,203 @@
+{
+ "about": "Quests that are nowhere in the guide, each with the plain reason. route/complete.py reads this; questdb/tests/test_route_complete.py fails when a quest is nowhere without a reason, and when a reason here has gone stale (the quest is placed now, or left out by a rule). One quest, one group.",
+ "groups": [
+  {
+   "why": "starts from an item or a spot the data cannot place yet: no giver to send you to. Picking it up once with the Recorder on fills it in, and then it can go on a route",
+   "quests": [
+    78823,
+    79945,
+    87451,
+    90813,
+    91607,
+    91746,
+    92094,
+    92707,
+    93163,
+    93451,
+    93568,
+    93574,
+    93971,
+    94926,
+    95555,
+    95599,
+    95751,
+    95935,
+    95936,
+    96561,
+    97270,
+    97821,
+    99233
+   ]
+  },
+  {
+   "why": "the data now places what starts it (the Shadowy Assassins come beside Magistrate Maleb in Southshore when Foreboding Plans is handed in; the Ship Schedule is in a Pirate's Footlocker off the Tanaris pirates, about 1 in 110): waits to be put on its zone's route, or to leave the pirates' rare drop out with its reason",
+   "quests": [
+    2876
+   ]
+  },
+  {
+   "why": "a class quest: it belongs on the class pages, which do not carry it for this side yet",
+   "quests": [
+    6681,
+    78261,
+    78307,
+    78676,
+    78699,
+    80455,
+    84330
+   ]
+  },
+  {
+   "why": "the lead-in to a Deadmines quest: the dungeon page carries the quest itself, the lead-in could join it",
+   "quests": [
+    2041
+   ]
+  },
+  {
+   "why": "a level 2 errand inside a city: by the time a route reaches that city it pays next to nothing",
+   "quests": [
+    332,
+    333,
+    334,
+    97263
+   ]
+  },
+  {
+   "why": "level 60 by the game's own data (rewards, weekly duels, crafting hand-ins, pirate reputation, the Hyjal and Barrow Deeps errands): after leveling, not on the way",
+   "quests": [
+    1036,
+    4621,
+    8249,
+    9272,
+    95818,
+    95821,
+    96265,
+    96266,
+    97252,
+    96339,
+    96344,
+    96351,
+    96366,
+    96383,
+    96603,
+    97029,
+    97235,
+    97266,
+    97267,
+    98372,
+    98477
+   ]
+  },
+  {
+   "why": "the arena chest in Stranglethorn: a free-for-all fight every three hours, not a quest a route can lead you through",
+   "quests": [
+    7810
+   ]
+  },
+  {
+   "why": "a level 34 find on the starting isle (a level 1 to 10 land): far above its route, and what follows it is level 60",
+   "quests": [
+    93161
+   ]
+  },
+  {
+   "why": "a neutral quest in the other side's land (Westfall and Redridge for the Horde; Durotar and the Barrens, Ratchet included, for the Alliance): no route of this side runs there at that level",
+   "quests": [
+    103,
+    104,
+    136,
+    138,
+    139,
+    140,
+    152,
+    834,
+    835,
+    858,
+    863,
+    865,
+    887,
+    888,
+    890,
+    892,
+    894,
+    895,
+    896,
+    900,
+    901,
+    902,
+    1069,
+    3741,
+    92706,
+    97005,
+    97253,
+    97281,
+    97282
+   ]
+  },
+  {
+   "why": "a Horde chain at the far edge of Duskwood that needs a rare drop from giants in Desolace, on the other continent: no Horde route passes both",
+   "quests": [
+    1372,
+    1383,
+    1388,
+    1391
+   ]
+  },
+  {
+   "why": "inside the Deeprun Tram, which has no map the guide's arrow can point on",
+   "quests": [
+    6661,
+    6662
+   ]
+  },
+  {
+   "why": "a level 44 chain whose giver hides in Westfall (a level 10 to 20 land) and wants a Truesilver Bar: no route passes there at that level",
+   "quests": [
+    48,
+    49,
+    50,
+    51,
+    53
+   ]
+  },
+  {
+   "why": "picked up in Theramore but done in Thousand Needles five levels before the Dustwallow route: tried on a route, it read as a long ride for one quest. Its lead-in and its follow-up go with it",
+   "quests": [
+    1132,
+    1133,
+    1135
+   ]
+  },
+  {
+   "why": "handed out in the Alterac Mountains, done in Azshara on the other continent: tried on a route, it read as two sea crossings for one quest",
+   "quests": [
+    96609
+   ]
+  },
+  {
+   "why": "wants Nightcrawlers and a Shiny Bauble: the data now names the seller (Catherine Leland, the fishing shop in Stormwind's canals, sells both), so it waits to be fitted into a Stormwind errand",
+   "quests": [
+    95065
+   ]
+  },
+  {
+   "why": "Thunder Bluff to the Alterac Mountains and back, across the sea, for one kill: no Horde route makes that trip at level 37",
+   "quests": [
+    1136
+   ]
+  },
+  {
+   "why": "one item from Duskwood and one from the Wetlands for a giver in Stormwind: it spans two routes, neither can carry it alone",
+   "quests": [
+    335,
+    336
+   ]
+  },
+  {
+   "why": "the lead-in to the Alcaz dungeon quest (level 48 to 53) set in Dustwallow, a level 35 to 45 land: belongs with the dungeon page",
+   "quests": [
+    95283
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1512 @@
+{
+ "why": "What the dungeon route source has wrong or does not say, by dungeon (or wing) and stop number. route/build_dungeons.py reads it (correct) before it writes addon/NakisEmber/Data/Dungeons.lua, and route/stops_in_place.py does the same to the file as it stands. A stop keeps its number for good, quests point at it: `order` only says the way through. `was` is the name the source gives (a list when the file carried another name of ours before): if that stops matching, the source has changed and the entry must be looked at again. `new` is a stop of ours. null takes a field away; `drop` takes a whole stop out (its number stays unused), when the game shows it is no stop of its own. `sideWay` is the way through for a group that came in by the second door: its `order`, and `at`, who stands somewhere else then. `trade` is [skill line, from this skill, until your skill's limit is this]: a stop only for people of that craft. `say` (120 letters at most) is what a friend says at that stop, `tips` (three at most, 140 letters each) before you go in: our own words, checked against what `from` names.",
+ "dungeons": {
+  "ragefire": {
+   "from": "game table DungeonEncounter; video notes ragefire-chasm A; wiki Ragefire Chasm",
+   "tips": [
+    "The door is in the Cleft of Shadow, inside Orgrimmar.",
+    "Maur Grimtotem's body lies in the first big room. Keep right to find it."
+   ],
+   "order": [
+    1,
+    2,
+    4,
+    3
+   ]
+  },
+  "deadmines": {
+   "from": "wiki Deadmines; video notes deadmines A; players' fights",
+   "tips": [
+    "The way in is the big house in Moonbrook, then down through the mine.",
+    "The undead miners for the union cards and the badge are in the mine, before the portal."
+   ],
+   "stops": {
+    "4": {
+     "was": "Gilnid",
+     "say": "The gunpowder is in the alcove past him. Fire the cannon with it to open the ship door."
+    },
+    "5": {
+     "was": "Mr. Smite",
+     "say": "Ship door shut? Take the gunpowder from the alcove past Gilnid and fire the cannon."
+    },
+    "8": {
+     "was": "Edwin VanCleef",
+     "say": "The tunnel at the back leads out. Alliance: loot the letter off him too."
+    }
+   }
+  },
+  "wailingcaverns": {
+   "from": "wiki Wailing Caverns, Muyoh (Disciple of Naralex); video notes wailing-caverns A",
+   "tips": [
+    "The portal lies deep in the cave and elites roam in front of it. Form your group first.",
+    "Four fang lords must fall before the last boss comes: Anacondra, Cobrahn, Pythas and Serpentis."
+   ],
+   "order": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    10,
+    9
+   ],
+   "stops": {
+    "8": {
+     "was": "Verdan the Everliving",
+     "say": "The pool behind him takes you back to the start. You need to go there next."
+    },
+    "9": {
+     "was": "Mutanus the Devourer",
+     "after": [
+      1,
+      2,
+      5,
+      7
+     ],
+     "say": "He comes while the Disciple wakes Naralex. Stay close to the Disciple."
+    },
+    "10": {
+     "new": true,
+     "name": "Disciple of Naralex",
+     "kind": "talk",
+     "talk": [
+      3678
+     ],
+     "floor": 279,
+     "x": 46.5,
+     "y": 56.0,
+     "seen": true,
+     "after": [
+      1,
+      2,
+      5,
+      7
+     ],
+     "say": "Back at the start: take the pool behind Verdan. Clear the way, then talk to him and guard him."
+    }
+   }
+  },
+  "shadowfang": {
+   "from": "wiki Shadowfang Keep, Deathstalker Adamant; video notes shadowfang-keep A and B",
+   "tips": [
+    "The keep stands on the hill just north of Pyrewood Village."
+   ],
+   "order": [
+    1,
+    10,
+    11,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "stops": {
+    "1": {
+     "was": "Rethilgore",
+     "say": "The prisoner in the cell next to him opens the way on. Kill him first, then free the prisoner."
+    },
+    "2": {
+     "was": "Razorclaw the Butcher",
+     "say": "Go through the door into the house, not up the ramp on the right."
+    },
+    "4": {
+     "was": "Commander Springvale",
+     "say": "Upstairs go left. Right only leads you back round."
+    },
+    "7": {
+     "was": "Fenrus the Devourer",
+     "say": "The Book of Ur is in his room: first shelf on the left, at the bottom."
+    },
+    "10": {
+     "new": true,
+     "name": "Deathstalker Adamant",
+     "kind": "talk",
+     "talk": [
+      3849
+     ],
+     "floor": 310,
+     "x": 75.5,
+     "y": 65.0,
+     "ok": false,
+     "side": "H",
+     "after": [
+      1
+     ],
+     "say": "He opens the courtyard door for you. Follow him."
+    },
+    "11": {
+     "new": true,
+     "name": "Sorcerer Ashcrombe",
+     "kind": "talk",
+     "talk": [
+      3850
+     ],
+     "floor": 310,
+     "x": 72.6,
+     "y": 61.4,
+     "seen": true,
+     "side": "A",
+     "after": [
+      1
+     ],
+     "say": "He opens the courtyard door for you. Follow him."
+    }
+   }
+  },
+  "blackfathom": {
+   "from": "game table DungeonEncounter; players' fights; video notes blackfathom-deeps A and B; wiki Baron Aquanis, Twilight Lord Kelris",
+   "tips": [
+    "You swim in: the way leads through the water by the old temple on the Zoram Strand."
+   ],
+   "order": [
+    1,
+    9,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "stops": {
+    "1": {
+     "was": "Ghamoo-ra"
+    },
+    "2": {
+     "was": "Lady Sarevess",
+     "say": "Just past the pool. She is easy to walk past."
+    },
+    "3": {
+     "was": "Gelihast",
+     "enc": 2914
+    },
+    "4": {
+     "was": "Lorgus Jett",
+     "kind": "optional"
+    },
+    "5": {
+     "was": "Baron Aquanis",
+     "enc": null,
+     "side": "H",
+     "only": [
+      6921
+     ],
+     "say": "Click the Fathom Stone and he comes."
+    },
+    "6": {
+     "was": "Old Serra'kis",
+     "say": "He is under water. Skip him if you like."
+    },
+    "7": {
+     "was": "Twilight Lord Kelris",
+     "say": "After him light the four candles one at a time. Each brings a wave, then the door opens."
+    },
+    "8": {
+     "was": "Aku'mai",
+     "after": [
+      7
+     ],
+     "say": "Door shut? Light the four candles in Kelris's room, one at a time. Each brings a wave."
+    },
+    "9": {
+     "new": true,
+     "name": "Argent Guard Thaelrid",
+     "kind": "talk",
+     "talk": [
+      4787
+     ],
+     "floor": 221,
+     "x": 20.3,
+     "y": 76.7,
+     "ok": false,
+     "optional": true,
+     "say": "He lies wounded in the alcove southwest of Ghamoo-ra's pool."
+    }
+   }
+  },
+  "stockade": {
+   "from": "wiki Stormwind Stockade; video notes stormwind-stockade A",
+   "stops": {
+    "1": {
+     "was": "Targorr the Dread",
+     "say": "He is not always in the same cell. Look into the others too."
+    },
+    "2": {
+     "was": "Dextren Ward",
+     "say": "He is not always in the same cell. Look into the others too."
+    },
+    "4": {
+     "was": "Kam Deepfury",
+     "say": "He is not always in the same cell. Look into the others too."
+    },
+    "6": {
+     "was": "Bazil Thredd",
+     "say": "He is not always in the same cell. Look into the others too."
+    }
+   }
+  },
+  "gnomeregan": {
+   "from": "wiki Gnomeregan, Grubbis, Blastmaster Emi Shortfuse, Workshop Key, Goblin Transponder; video notes gnomeregan A to C",
+   "tips": [
+    "Take the lift down, then go left for the front door. It needs no key. Straight on is the back door.",
+    "Horde: Scooty in Booty Bay gives you a transponder. The teleporter beside him brings you here.",
+    "Techbot and the first punch cards are out here, before the portal."
+   ],
+   "stops": {
+    "1": {
+     "was": "Grubbis",
+     "kind": "optional",
+     "say": "Left side tunnel. Talk to Emi Shortfuse and guard her, then he comes."
+    },
+    "3": {
+     "was": "Electrocutioner 6000",
+     "say": "Loot the Workshop Key off him. It opens the back door next time."
+    },
+    "6": {
+     "was": "Mekgineer Thermaplugg",
+     "say": "Click the buttons to stop the bombs. Horde: loot the combination, then open the safe behind him."
+    }
+   }
+  },
+  "razorfenkraul": {
+   "from": "wiki Razorfen Kraul; video notes razorfen-kraul A to C; players' fights",
+   "tips": [
+    "It is in the far south of the Barrens, just west of the Great Lift. Razorfen Downs is the other one, to the east."
+   ],
+   "stops": {
+    "7": {
+     "was": "Agathelos the Raging",
+     "say": "Horde: the bat cave for the guano is close to him."
+    },
+    "9": {
+     "was": "Charlga Razorflank",
+     "say": "Willix waits past her, his way out takes about 15 minutes. Horde: loot the scroll off her."
+    }
+   }
+  },
+  "razorfendowns": {
+   "from": "wiki Tuten'kash, Plaguemaw the Rotting, Extinguishing the Idol; video notes razorfen-downs A and B",
+   "tips": [
+    "It is in the far south of the Barrens, east of the Great Lift. Razorfen Kraul is the other one, to the west."
+   ],
+   "order": [
+    2,
+    7,
+    1,
+    3,
+    4,
+    5,
+    6
+   ],
+   "stops": {
+    "1": {
+     "was": "Plaguemaw the Rotting",
+     "only": [
+      3525
+     ],
+     "say": "He comes at the end of Belnistrasz's escort. Guard him while he works on the idol."
+    },
+    "2": {
+     "was": "Tuten'kash",
+     "say": "Ring the gong and clear the wave, three times over. Then he comes."
+    },
+    "6": {
+     "was": "Amnennar the Coldbringer",
+     "say": "The blue orb beside him is for The Coldbringer's Eye. Click it when he is dead."
+    },
+    "7": {
+     "new": true,
+     "name": "Belnistrasz",
+     "kind": "talk",
+     "talk": [
+      8516
+     ],
+     "floor": 300,
+     "x": 77.2,
+     "y": 8.9,
+     "seen": true,
+     "optional": true,
+     "say": "Everyone hands in the first quest before anyone starts the second. That one is an escort."
+    }
+   }
+  },
+  "sm_graveyard": {
+   "from": "wiki Scarlet Monastery, Vorrel's Revenge; video notes scarlet-monastery A and B",
+   "tips": [
+    "In the great hall take the portal on the far left. It needs no key.",
+    "Horde: Vorrel Sengutz, on the rack in Vishas's room, wants his ring. Nancy Vishas has it, at 31, 32 in the Alterac Mountains."
+   ]
+  },
+  "sm_library": {
+   "from": "wiki Scarlet Monastery, Scarlet Key; video notes scarlet-monastery A and C",
+   "tips": [
+    "In the great hall take the portal on the far right. It needs no key."
+   ],
+   "stops": {
+    "1": {
+     "was": "Houndmaster Loksey",
+     "say": "In the side room, to the right of the first courtyard. He is easy to walk past."
+    },
+    "2": {
+     "was": "Arcanist Doan",
+     "say": "Loot the chest behind him. The Scarlet Key in it opens the Armory and the Cathedral."
+    }
+   }
+  },
+  "sm_armory": {
+   "from": "wiki Scarlet Monastery, Scarlet Key; video notes scarlet-monastery A, D and E",
+   "tips": [
+    "In the great hall take the second portal from the right. One of you needs the Scarlet Key, from the end of the Library."
+   ],
+   "stops": {
+    "1": {
+     "was": "Herod",
+     "say": "When he falls, a crowd of trainees runs in. Stay together."
+    }
+   }
+  },
+  "sm_cathedral": {
+   "from": "wiki Scarlet Monastery, Scarlet Key; video notes scarlet-monastery A and E",
+   "tips": [
+    "In the great hall take the second portal from the left. One of you needs the Scarlet Key, from the end of the Library."
+   ],
+   "order": [
+    3,
+    1,
+    2
+   ],
+   "stops": {
+    "1": {
+     "was": "Scarlet Commander Mograine",
+     "say": "Clear the whole cathedral before you start on him."
+    },
+    "3": {
+     "was": "High Inquisitor Fairbanks",
+     "say": "Side room to the right of the altar. Click the torch on the wall to get in."
+    }
+   }
+  },
+  "uldaman": {
+   "from": "wiki Uldaman, Annora, The Lost Dwarves, Staff of Prehistoria, Ironaya; video notes uldaman B and C; game table DungeonEncounter",
+   "tips": [
+    "The portal lies deep in the tunnels, past elite dwarves. Go in as a group.",
+    "A back door in Dustwind Gulch, further east, brings you straight to the Obsidian Sentinel."
+   ],
+   "order": [
+    2,
+    1,
+    9,
+    3,
+    4,
+    10,
+    5,
+    6,
+    7,
+    8
+   ],
+   "stops": {
+    "1": {
+     "was": "The Lost Dwarves",
+     "side": "H",
+     "say": "Loot the medallion from their chest. It is half of the staff for Ironaya's door."
+    },
+    "2": {
+     "was": "Revelosh",
+     "say": "Loot the Shaft of Tsol. With the dwarves' medallion it becomes the staff for Ironaya's door."
+    },
+    "3": {
+     "was": "Ironaya",
+     "after": [
+      2
+     ],
+     "say": "Join the shaft and the medallion into a staff, then use it in the map room. That opens her door."
+    },
+    "8": {
+     "was": "Archaedas",
+     "say": "Talk to the discs behind him before you go. They start a quest."
+    },
+    "9": {
+     "new": true,
+     "name": "Baelog",
+     "kind": "talk",
+     "talk": [
+      6906,
+      6907,
+      6908
+     ],
+     "floor": 230,
+     "x": 58.4,
+     "y": 92.2,
+     "seen": true,
+     "side": "A",
+     "say": "Friends of yours. The chest beside them holds the medallion for Ironaya's door."
+    },
+    "10": {
+     "new": true,
+     "name": "Annora",
+     "kind": "talk",
+     "talk": [
+      11073
+     ],
+     "trade": [
+      333,
+      200,
+      300
+     ],
+     "floor": 230,
+     "x": 50.1,
+     "y": 60.4,
+     "ok": false,
+     "say": "Your enchanting trainer, in a side cave. She shows herself once the scorpids in there are dead."
+    }
+   }
+  },
+  "zulfarrak": {
+   "from": "wiki Zul'Farrak, Weegli Blastfuse, Mallet of Zul'Farrak; video notes zulfarrak A to C; players' fights",
+   "tips": [
+    "Want Gahz'rilla? One of you needs the Mallet of Zul'Farrak. Make it in the Hinterlands before you come.",
+    "The gate is at the end of a canyon in the far northwest of Tanaris."
+   ],
+   "order": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    12,
+    8,
+    9,
+    10,
+    11
+   ],
+   "stops": {
+    "5": {
+     "was": "Nekrum Gutchewer",
+     "mute": true,
+     "say": "Take the key off the Executioner and open the cages. Then hold the stairs: he comes in the last wave."
+    },
+    "7": {
+     "was": "Sergeant Bly",
+     "kind": "talk",
+     "talk": [
+      7604
+     ],
+     "optional": true,
+     "say": "First let Weegli blow the door open. Then talk to Bly: he turns on you and drops the rod."
+    },
+    "9": {
+     "was": "Gahz'rilla",
+     "say": "Ring the gong by the pool with the Mallet of Zul'Farrak and he comes."
+    },
+    "12": {
+     "was": "Chief Ukorz Sandscalp",
+     "say": "Door shut? Ask Weegli Blastfuse at the stairs to blow it open."
+    }
+   }
+  },
+  "maraudon": {
+   "from": "wiki Maraudon, Celebrian Rod; video notes maraudon A and B",
+   "tips": [
+    "Take the orange way, on the right. Noxxion is on that side. The purple way on the left leads to Lord Vyletongue.",
+    "The orange pool, the shadowshards and three of the five khans are out here, before the portals.",
+    "Later the waterfall takes you down and there is no climbing back. Finish everything above it first."
+   ],
+   "order": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    10,
+    6,
+    7,
+    11,
+    8,
+    9
+   ],
+   "stops": {
+    "1": {
+     "was": "Noxxion",
+     "say": "Loot the rod off him. It is half of the Scepter of Celebras."
+    },
+    "2": {
+     "was": "Razorlash",
+     "say": "At the end of a side cave. Easy to walk past."
+    },
+    "3": {
+     "was": "Lord Vyletongue",
+     "say": "Loot the diamond, the other half of the scepter. After him comes the waterfall: no way back up."
+    },
+    "5": {
+     "was": "Celebras the Cursed",
+     "say": "He is down the waterfall. There is no climbing back, so finish everything above it first."
+    },
+    "10": {
+     "new": true,
+     "name": "Celebras the Redeemed",
+     "kind": "talk",
+     "talk": [
+      13716
+     ],
+     "floor": 281,
+     "x": 24.7,
+     "y": 13.1,
+     "ok": false,
+     "optional": true,
+     "after": [
+      5
+     ],
+     "say": "Stay with him and he makes the Scepter of Celebras with you."
+    },
+    "11": {
+     "new": true,
+     "name": "Zaetar's Spirit",
+     "kind": "talk",
+     "talk": [
+      12238
+     ],
+     "floor": 281,
+     "x": 25.6,
+     "y": 79.9,
+     "ok": false,
+     "optional": true,
+     "after": [
+      7
+     ],
+     "say": "He shows himself when the Princess is dead."
+    }
+   }
+  },
+  "sunkentemple": {
+   "from": "game table DungeonEncounter; players' fights; wiki Sunken Temple, Secret of the Circle; video notes sunken-temple B",
+   "tips": [
+    "The temple stands in the lake. Go down through the ruins: the portal is at the very bottom.",
+    "Six trolls on the balconies bar the way to Jammal'an. All six must die."
+   ],
+   "order": [
+    1,
+    9,
+    7,
+    2,
+    4,
+    5,
+    8
+   ],
+   "stops": {
+    "1": {
+     "was": "Atal'alarion",
+     "say": "Click the statues: south, north, southwest, southeast, northwest, northeast. Then he comes."
+    },
+    "2": {
+     "was": "Jammal'an the Prophet",
+     "after": [
+      9
+     ],
+     "say": "The six trolls on the balconies must die first. That opens the way to him."
+    },
+    "3": {
+     "was": "Dreamscythe",
+     "drop": true
+    },
+    "4": {
+     "was": "Weaver",
+     "name": "Dreamscythe & Weaver"
+    },
+    "5": {
+     "was": "Morphaz",
+     "name": "Morphaz & Hazzas"
+    },
+    "6": {
+     "was": "Hazzas",
+     "drop": true
+    },
+    "7": {
+     "was": "Avatar of Hakkar",
+     "say": "For The God Hakkar. Put out the flames with the blood of the bloodkeepers."
+    },
+    "8": {
+     "was": "Shade of Eranikus",
+     "after": [
+      2
+     ],
+     "say": "Jammal'an must be dead first. Kill all four dragons too, or they join his fight."
+    },
+    "9": {
+     "new": true,
+     "name": "The six trolls on the balconies",
+     "kind": "boss",
+     "floor": 220,
+     "x": 49.3,
+     "y": 48.0,
+     "seen": true,
+     "mute": true,
+     "say": "Gasher, Hukku, Loro, Mijan, Zolo and Zul'Lor. All six must die before you can reach Jammal'an."
+    }
+   }
+  },
+  "blackrockdepths": {
+   "from": "wiki Blackrock Depths, Grim Guzzler, The Royal Rescue; video notes blackrock-depths A and B; players' fights",
+   "tips": [
+    "The Shadowforge Key opens the big doors. Its quest comes from a ghost outside, seen only while you are dead.",
+    "Go down the chain to the middle of Blackrock Mountain, then along the ledge above the lava.",
+    "A full clear takes hours. Say first which bosses you all need."
+   ],
+   "order": [
+    4,
+    6,
+    5,
+    7,
+    8,
+    2,
+    1,
+    3,
+    9,
+    22,
+    10,
+    11,
+    14,
+    13,
+    15,
+    12,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+   ],
+   "stops": {
+    "1": {
+     "was": "Bael'Gar",
+     "say": "Kill him before you close the big gate. It shuts the way to him."
+    },
+    "3": {
+     "was": "Fineous Darkvire",
+     "say": "For the key: loot Ironfel off him and bring it to the statue in the Shrine of Thaurissan."
+    },
+    "4": {
+     "was": "High Interrogator Gerstahn",
+     "say": "Close to the door: straight ahead, then right."
+    },
+    "7": {
+     "was": "Ring of Law",
+     "say": "Walk in and wait. It is a different boss each time."
+    },
+    "12": {
+     "was": "Plugger Spazzring",
+     "kind": "optional",
+     "say": "Leave him for last. Kill him or rob him and the whole bar turns on you."
+    },
+    "13": {
+     "was": "Hurley Blackbreath",
+     "kind": "optional",
+     "say": "Smash the three beer kegs and he comes out."
+    },
+    "14": {
+     "was": "Phalanx",
+     "say": "Buy six ales from Plugger. Hand them to Private Rocknot, two at a time: he breaks the back door."
+    },
+    "18": {
+     "was": "The Seven",
+     "say": "Talk to Doom'rel to start the fight. Miner? Talk to Gloom'rel first: he teaches Dark Iron."
+    },
+    "19": {
+     "was": "Magmus",
+     "say": "Door shut? Take the torches off two Shadowforge Flame Keepers and light both braziers."
+    },
+    "20": {
+     "was": "Emperor Dagran Thaurissan",
+     "say": "Leave Princess Moira alive. She takes your quest when he is dead."
+    },
+    "21": {
+     "was": "Princess Moira Bronzebeard",
+     "kind": "talk",
+     "talk": [
+      8929
+     ],
+     "enc": null,
+     "optional": true,
+     "after": [
+      20
+     ],
+     "say": "Don't kill her. Talk to her once the Emperor is dead."
+    },
+    "22": {
+     "was": "The Vault",
+     "say": "Twelve relic coffer keys open the boxes here. Then Watchman Doomgrip comes."
+    }
+   }
+  },
+  "lowerblackrock": {
+   "from": "wiki Seal of Ascension, Urok Doomhowl, Blackrock Spire; video notes lower-blackrock-spire B; players' fights",
+   "tips": [
+    "Inside, go right and drop down for the Lower Spire. It needs no key. The door on the left is the Upper Spire.",
+    "Someone here for Kibler's worg pup? Catch it in the cage before the group kills them all."
+   ],
+   "order": [
+    16,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    10,
+    9,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "stops": {
+    "2": {
+     "was": "Highlord Omokk",
+     "say": "Take his head along if you want to call Urok Doomhowl later."
+    },
+    "3": {
+     "was": "Spirestone Battle Lord, Spirestone Lord Magus",
+     "name": "Spirestone Battle Lord & Spirestone Lord Magus"
+    },
+    "5": {
+     "was": "Bijou",
+     "kind": "talk",
+     "talk": [
+      10257
+     ],
+     "optional": true,
+     "say": "A goblin, on your side. The boxes with her belongings are further on, past Voone."
+    },
+    "7": {
+     "was": "Mother Smolderweb",
+     "say": "Jump out of the window in Vosh'gajin's room. That leads to the spider tunnels."
+    },
+    "9": {
+     "was": "Urok Doomhowl",
+     "kind": "optional",
+     "say": "Put Omokk's head on a pike at the tribute pile and he comes. The pike is past the second bridge."
+    },
+    "12": {
+     "was": "Halycon",
+     "say": "Need a worg pup? Cage one before the group kills them all."
+    },
+    "16": {
+     "new": true,
+     "name": "Vaelan",
+     "kind": "talk",
+     "talk": [
+      10296,
+      10299
+     ],
+     "optional": true,
+     "say": "On the ledge by the first wooden bridge. He looks like a Scarshield Infiltrator until you come close."
+    }
+   }
+  },
+  "upperblackrock": {
+   "from": "video notes upper-blackrock-spire B and C; wiki Solakar Flamewreath, Seal of Ascension; players' fights",
+   "tips": [
+    "Inside, take the door on the left. One of you needs the Seal of Ascension. It opens for all.",
+    "The Seal comes from Vaelan in the Lower Spire, and it is a long quest."
+   ],
+   "stops": {
+    "1": {
+     "was": "Pyroguard Emberseer",
+     "say": "Clear the guards around the altar first."
+    },
+    "2": {
+     "was": "Solakar Flamewreath",
+     "say": "Loot Father Flame at the end of the rookery to call him. The eggs hatch when you come near."
+    },
+    "5": {
+     "was": "Warchief Rend Blackhand",
+     "say": "You fight in the arena: waves first, then Rend on his dragon Gyth."
+    },
+    "6": {
+     "was": "The Beast",
+     "say": "Fight him with your back to a wall."
+    },
+    "7": {
+     "was": "Lord Valthalak",
+     "say": "Comes only when you call him with the brazier from his quest. No brazier? Walk on."
+    }
+   }
+  },
+  "onyxia": {
+   "from": "Blizzard raid article 24303009; video notes onyxias-lair A and B",
+   "tips": [
+    "Every one of you needs a Drakefire Amulet in the bags. It comes at the end of a long quest chain."
+   ]
+  },
+  "scholomance": {
+   "from": "wiki Scholomance, Skeleton Key; video notes scholomance A and B; players' fights",
+   "tips": [
+    "You need the Skeleton Key. Its quests start at the Bulwark for the Horde, at Chillwind Camp for the Alliance.",
+    "Rattlegore drops the Viewing Room Key. It opens the back half."
+   ],
+   "stops": {
+    "1": {
+     "was": "Kirtonos the Herald",
+     "say": "Only with the Blood of Innocents, from Eva Sarkhoff's quests. Click the brazier and stay in the room. No blood? Walk on."
+    },
+    "3": {
+     "was": "Rattlegore",
+     "say": "Loot the Viewing Room Key off him. It opens the back half."
+    },
+    "4": {
+     "was": "Marduk Blackpool",
+     "kind": "optional",
+     "say": "The students leave you alone. Hit a teacher and the whole class joins in."
+    },
+    "5": {
+     "was": "Vectus",
+     "kind": "optional",
+     "mute": true,
+     "say": "The students leave you alone. Hit a teacher and the whole class joins in."
+    },
+    "6": {
+     "was": "Ras Frostwhisper",
+     "say": "Have the keepsake for him? Use it before you kill him."
+    },
+    "7": {
+     "was": "Kormok",
+     "say": "Comes only when you call him with a brazier from a quest. No brazier? Walk on."
+    },
+    "8": {
+     "was": "Lorekeeper Polkelt",
+     "say": "Six teachers in six rooms. Clear the rooms too, or Gandling won't come."
+    },
+    "9": {
+     "was": "Doctor Theolen Krastinov",
+     "say": "Once you have done Eva Sarkhoff's quests, he can drop the Blood of Innocents for Kirtonos."
+    },
+    "14": {
+     "was": "Darkmaster Gandling",
+     "after": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ],
+     "say": "He comes only when all six teachers and everyone in their rooms are dead."
+    }
+   }
+  },
+  "stratholme": {
+   "from": "wiki Stratholme, Magistrate Barthilas (two places, by the door you use), Key to the City, Stratholme Courier; video notes stratholme A and B; players' fights",
+   "tips": [
+    "Two doors: the main gate leads to the living side, the side gate to the undead side.",
+    "The Scarlet Key opens the Scarlet Bastion, half of the living side. It lies in the Scarlet Monastery's Library."
+   ],
+   "order": [
+    1,
+    11,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    17,
+    12,
+    13,
+    14,
+    15,
+    16,
+    18,
+    19
+   ],
+   "sideWay": {
+    "order": [
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19
+    ],
+    "at": {
+     "17": [
+      56.8,
+      15.4
+     ]
+    }
+   },
+   "stops": {
+    "3": {
+     "was": "Postmaster Malown",
+     "say": "He comes once you open three postboxes. The Stratholme Courier near Ezra Grimm's shop has the keys."
+    },
+    "4": {
+     "was": "The Unforgiven",
+     "kind": "optional"
+    },
+    "6": {
+     "was": "Malor the Zealous",
+     "say": "The box behind him holds the medallion Aurius asks for."
+    },
+    "7": {
+     "was": "Crimson Hammersmith",
+     "say": "Comes only if you click the plans on the floor. Leave them if you don't want him."
+    },
+    "9": {
+     "was": "Archivist Galford",
+     "say": "For The Archivist also burn the archive in his room."
+    },
+    "10": {
+     "was": "Balnazzar",
+     "say": "On his quest? His head drops only once you have handed in The Archivist."
+    },
+    "11": {
+     "was": "Ezra Grimm",
+     "say": "His shop is right by the gate. The box of tobacco for the quest is inside."
+    },
+    "12": {
+     "was": "Nerub'enkan",
+     "say": "Clear the ziggurat behind the boss too. All three open the way to the Baron."
+    },
+    "15": {
+     "was": "Black Guard Swordsmith",
+     "say": "Comes only if you click the plans on the floor. Leave them if you don't want him."
+    },
+    "17": {
+     "was": "Magistrate Barthilas",
+     "after": null,
+     "x": 64.1,
+     "y": 72.6,
+     "say": "Loot his key. It opens the gate to the ziggurats, and the side gate next time. In by the side gate? He's at the far end."
+    },
+    "18": {
+     "was": "Ramstein the Gorger",
+     "after": [
+      12,
+      14,
+      16
+     ],
+     "say": "Gate shut? Clear all three ziggurats first, everyone inside them too."
+    }
+   }
+  },
+  "diremaul_east": {
+   "from": "wiki Dire Maul, Old Ironbark; video notes dire-maul A; players' fights",
+   "tips": [
+    "This wing needs no key. Pusillin drops the Crescent Key here, for the other two wings."
+   ],
+   "stops": {
+    "1": {
+     "was": "Pusillin",
+     "say": "Talk to him and he runs off. Talk again at every stop. At the last one he fights."
+    },
+    "5": {
+     "was": "Old Ironbark",
+     "kind": "talk",
+     "talk": [
+      11491,
+      14241
+     ],
+     "after": [
+      4
+     ],
+     "seen": null,
+     "say": "Talk to him and he breaks the big door to Alzzin."
+    },
+    "6": {
+     "was": "Alzzin the Wildshaper",
+     "say": "Door shut? Talk to Old Ironbark, he breaks it open."
+    }
+   }
+  },
+  "diremaul_west": {
+   "from": "wiki Dire Maul; video notes dire-maul (West)",
+   "tips": [
+    "One of you needs the Crescent Key. Pusillin drops it in the east wing."
+   ],
+   "stops": {
+    "5": {
+     "was": "Immol'thar",
+     "say": "Shut down all five pylons first. They keep his prison shut."
+    }
+   }
+  },
+  "diremaul_north": {
+   "from": "wiki Dire Maul, Stomper Kreeg; video notes dire-maul B and North; players' fights",
+   "tips": [
+    "One of you needs the Crescent Key, from Pusillin in the east wing. For the tribute chest kill only King Gordok.",
+    "For the tribute you also need a lockpicker or a strong seaforium charge, for the inner door.",
+    "For the trap: a Thorium Widget and Frost Oil. For the ogre suit: 4 Bolts of Runecloth, 8 Rugged Leather, 2 Rune Threads."
+   ],
+   "order": [
+    1,
+    2,
+    3,
+    4,
+    8,
+    5,
+    6,
+    7
+   ],
+   "stops": {
+    "1": {
+     "was": "Guard Mol'dar",
+     "kind": "optional",
+     "say": "He can drop the inner door key. Leave him alive if you want the tribute chest."
+    },
+    "2": {
+     "was": "Stomper Kreeg",
+     "kind": "optional",
+     "say": "Leave him alive if you want his quest. He gives it once the King is dead."
+    },
+    "3": {
+     "was": "Guard Fengus",
+     "kind": "optional",
+     "say": "Leave him alive if you want the tribute chest."
+    },
+    "4": {
+     "was": "Guard Slip'kik",
+     "kind": "optional",
+     "say": "Fix the broken trap with a Thorium Widget and Frost Oil. It holds him so you can pass."
+    },
+    "5": {
+     "was": "Captain Kromcrush",
+     "kind": "optional",
+     "say": "Wear the ogre suit and he lets you pass. Leave him alive, he has a quest for you."
+    },
+    "6": {
+     "was": "Cho'Rush the Observer",
+     "kind": "optional",
+     "say": "Leave him alive if you want the tribute chest."
+    },
+    "7": {
+     "was": "King Gordok",
+     "say": "For the tribute chest kill only him. Then talk to Mizzle."
+    },
+    "8": {
+     "was": "Knot Thimblejack",
+     "kind": "talk",
+     "talk": [
+      14338
+     ],
+     "optional": true,
+     "say": "Free him with the Gordok Shackle Key. He makes the ogre suit that gets you past Kromcrush."
+    }
+   }
+  },
+  "dalaran": {
+   "from": "Blizzard forum topic 2406041; game table ItemSparse; video notes city-of-dalaran A and B; players' fights",
+   "tips": [
+    "The sewer gate is locked. One of you needs the Dalaran Sewer Key. The quest Heart of Disruption gives it.",
+    "Horde: the Grimy Key from the quest Key to the City does not open it."
+   ],
+   "stops": {
+    "2": {
+     "was": "Lyn the Ignored",
+     "say": "She comes only if one of you has a Tome of Dalaran."
+    },
+    "3": {
+     "was": "Arcane Anomaly",
+     "say": "You are out of the sewers. Take the bosses up here in any order you like."
+    },
+    "5": {
+     "was": "Fel Ancient",
+     "say": "Talk to the mages. They bring down the wall in front of it."
+    },
+    "6": {
+     "was": "Mana Elemental",
+     "name": "Arcanic Enigma"
+    },
+    "8": {
+     "was": "Shade of the Archmage",
+     "say": "Talk to Modera in the Violet Citadel. She opens the portal to it."
+    }
+   }
+  },
+  "drownedcity": {
+   "from": "video notes drowned-city A and B; players' fights; questdb items (idol dropped by 260202)",
+   "tips": [
+    "The door is under water. Naga swim around it.",
+    "You can't drink under water, so go easy on your mana."
+   ],
+   "stops": {
+    "3": {
+     "was": "Primeval Elemental",
+     "say": "Side tunnel after Zul'Alai, marked by a mana fish. Kill the Undying Offerings and it comes."
+    },
+    "6": {
+     "was": "Captain Dreadrise",
+     "say": "Click the orb after him. It takes the barrier down."
+    },
+    "8": {
+     "was": "Deathless Guardians",
+     "name": "Deathless Marrow",
+     "say": "Eat and drink before you click the idol. Then one fight follows the next."
+    }
+   }
+  },
+  "blackmawhold": {
+   "from": "video notes blackmaw-hold A and B; Blizzard raid article 24303009; players' fights",
+   "tips": [
+    "The portal behind the last boss leads into The Barrow Deeps."
+   ],
+   "stops": {
+    "3": {
+     "was": "Bonesnout the Unbroken",
+     "say": "Destroy the satyr camps around him first. They make him much tougher."
+    },
+    "5": {
+     "was": "Unbound Spirit",
+     "say": "Break the three totems first."
+    },
+    "6": {
+     "was": "Elder Shaman Bloodmane",
+     "say": "One of the totems for The Twin Bears is in this room."
+    },
+    "9": {
+     "was": "Varrox Bleakhoof",
+     "say": "Jump down the hole past the Behemoth to get to him."
+    }
+   }
+  },
+  "hyjalsummit": {
+   "from": "video notes hyjal-summit; Blizzard raid article 24303009",
+   "tips": [
+    "Bring a hunter. A Tranquilizing Shot drops in here and you need it later."
+   ],
+   "stops": {
+    "2": {
+     "was": "Ancient of Decay",
+     "say": "From here there are three ways. Take them in any order you like."
+    },
+    "13": {
+     "was": [
+      "The Wild King",
+      "Valdrus Blackthorn"
+     ],
+     "name": "Valdrus Blackthorne"
+    }
+   }
+  },
+  "alcazprison": {
+   "from": "video notes alcaz-prison A and B; game table ItemSparse; Blizzard hotfix topic 2403040; players' fights",
+   "tips": [
+    "The door is in the basement of the keep on Alcaz Island. Swim there and follow the way up from the north docks.",
+    "Leave The Questioner for last. Take Mason Connery's quest inside before you kill him."
+   ],
+   "order": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    6
+   ],
+   "stops": {
+    "2": {
+     "was": "Overseer Wrex",
+     "say": "Loot the keyring off him. It opens the way down."
+    },
+    "4": {
+     "was": "Commander Folkar",
+     "kind": "talk",
+     "talk": [
+      260386
+     ],
+     "optional": true,
+     "side": "H",
+     "say": "Hand in here and take his next quest before you fight Blazeroar."
+    },
+    "5": {
+     "was": "Blazeroar",
+     "say": "Look for Zarla Ober. At about 30% she turns into the dragon, with full health."
+    },
+    "6": {
+     "was": "The Questioner",
+     "say": "Loot the shackle key off him. Mason Connery then waits for you at the entrance."
+    },
+    "7": {
+     "new": true,
+     "name": "Mason Connery",
+     "kind": "talk",
+     "talk": [
+      264770,
+      264845
+     ],
+     "optional": true,
+     "say": "In the cell in Blazeroar's room. Take his quest before you kill The Questioner."
+    }
+   }
+  },
+  "excavationsite": {
+   "from": "video notes excavation-site-wetlands A and B; quest data (who takes 95772 and 95647); players' fights",
+   "tips": [
+    "At the meeting stone take the trail uphill. The cave is the wrong way."
+   ],
+   "order": [
+    1,
+    2,
+    5,
+    3,
+    6,
+    4
+   ],
+   "stops": {
+    "4": {
+     "was": "Relic Guardian",
+     "say": "Loot the Titan Relic off it and click it. It starts a quest."
+    },
+    "5": {
+     "new": true,
+     "name": "Daewyn Songblade",
+     "kind": "talk",
+     "talk": [
+      262465
+     ],
+     "optional": true,
+     "side": "A",
+     "say": "In a tent at the Lost Dig Site, after Shadetooth."
+    },
+    "6": {
+     "new": true,
+     "name": "Ardin Grassman",
+     "kind": "talk",
+     "talk": [
+      262681
+     ],
+     "optional": true,
+     "side": "A",
+     "say": "On the platform before the last boss."
+    }
+   }
+  },
+  "ruinsoflordaeron": {
+   "from": "Blizzard hotfix of 7 November; video notes ruins-of-lordaeron A and B; players' fights",
+   "tips": [
+    "The door is in the ruins above Undercity: through the gates, up and left. Don't take the lift. Alliance: guards stand at the gates."
+   ],
+   "order": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    6
+   ],
+   "stops": {
+    "2": {
+     "was": "The Butcher",
+     "name": "The Baron",
+     "say": "Loot his head. Both sides have a quest for it."
+    },
+    "6": {
+     "was": "Rath'mael",
+     "say": "The body beside him is the one for A Frightened Request."
+    }
+   }
+  },
+  "shapersterrace": {
+   "from": "video notes the-shapers-terrace A and B; Blizzard hotfix of 10 November; questdb items 11184 to 11188; players' fights",
+   "tips": [
+    "Bring 15 red, 15 blue, 15 green and 15 yellow Power Crystals. The last boss needs all four colors.",
+    "Some crystals lie inside too. The rest you find in Un'Goro Crater."
+   ],
+   "order": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    11,
+    7,
+    8,
+    9,
+    10
+   ],
+   "stops": {
+    "1": {
+     "was": "Cinder",
+     "kind": "boss",
+     "optional": null,
+     "say": "Click the panel with 15 red Power Crystals and it comes. The last boss needs this one dead."
+    },
+    "3": {
+     "was": "Snowtalon",
+     "kind": "boss",
+     "optional": null,
+     "say": "Behind the waterfall on the left. Click the panel with 15 blue Power Crystals and it comes."
+    },
+    "4": {
+     "was": "Vitrix",
+     "kind": "boss",
+     "optional": null,
+     "say": "Click the panel with 15 green Power Crystals and it comes."
+    },
+    "5": {
+     "was": [
+      "Ravasaur Hunters",
+      "Tor'Rel and Izha'Rel"
+     ],
+     "name": "Tor'Rel & Izha'Rel"
+    },
+    "7": {
+     "was": "Thunderhoof",
+     "say": "The ledge past the Matriarch is narrow. If you fall, you land outside the dungeon."
+    },
+    "9": {
+     "was": "Bolt",
+     "kind": "boss",
+     "optional": null,
+     "say": "Click the panel with 15 yellow Power Crystals and it comes."
+    },
+    "10": {
+     "was": "Nanaya",
+     "after": [
+      1,
+      3,
+      4,
+      9
+     ],
+     "say": "She comes only when all four crystal bosses are dead."
+    },
+    "11": {
+     "was": "King Op",
+     "say": "In the cave after the Matriarch."
+    }
+   }
+  },
+  "kroldok": {
+   "from": "video notes kroldok-stronghold A and B; game table ItemSparse; Blizzard forum topic 2427135; players' fights",
+   "tips": [
+    "The door is east of Twilight's Shroud, off a side path.",
+    "Tunk drops the moulding for a shortcut key. In town it takes 4 Thick Leather and 12 Iron Bars. The key helps on your next run."
+   ],
+   "order": [
+    1,
+    2,
+    3,
+    4,
+    7,
+    5,
+    6,
+    8
+   ],
+   "stops": {
+    "3": {
+     "was": "Handler Ashka",
+     "name": "War Handler Ashka"
+    },
+    "4": {
+     "was": "Tunk",
+     "say": "Kill him for the moulding. It starts Key Ingredients, the quest for the shortcut key."
+    },
+    "5": {
+     "was": "Zalfan Moonshadow",
+     "side": "A"
+    },
+    "6": {
+     "was": "Nar'gurk",
+     "say": "Loot the tome off him before his body is gone."
+    },
+    "7": {
+     "was": "Bossman Toof",
+     "mute": true
+    },
+    "8": {
+     "was": "Overseer Mugg",
+     "name": "Overlord Mugg"
+    }
+   }
+  },
+  "barrowdeeps": {
+   "from": "Blizzard raid article 24303009; Blizzard forum topic 2447354; video notes barrow-deeps",
+   "tips": [
+    "Three ways in: Winterspring, Mount Hyjal at about 70, 62, or the portal behind the last boss of Blackmaw Hold.",
+    "Each of the first five bosses drops a shard. You need all five for the sealed wing."
+   ],
+   "stops": {
+    "6": {
+     "was": "Ravus and Darlissa",
+     "name": "Ravus & Darlissa",
+     "kind": "optional",
+     "after": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "say": "Sealed: you need the shards of the first five bosses and Watchers reputation. Not open? Then you're done here."
+    },
+    "7": {
+     "was": "Del'lynar Songwood",
+     "kind": "optional",
+     "say": "Sealed: you need the shards of the first five bosses and Watchers reputation. Not open? Then you're done here."
+    },
+    "8": {
+     "was": "Sonya Darkhallow",
+     "kind": "optional",
+     "say": "Sealed: you need the shards of the first five bosses and Watchers reputation. Not open? Then you're done here."
+    },
+    "9": {
+     "was": "Umbrinoth",
+     "kind": "optional",
+     "say": "Sealed: you need the shards of the first five bosses and Watchers reputation. Not open? Then you're done here."
+    }
+   }
+  },
+  "hallofthanes": {
+   "from": "Blizzard forum topics 2402451 and 2367730; video notes hall-of-thanes A; players' fights; quest data (96395)",
+   "tips": [
+    "The door is in Ironforge's throne room, down the passage on the left. Horde: the guards attack you all the way."
+   ],
+   "order": [
+    5,
+    1,
+    2,
+    3,
+    4
+   ],
+   "stops": {
+    "2": {
+     "was": "Infurnus",
+     "name": "Magmatus",
+     "say": "Kill the summoner beside him first."
+    },
+    "4": {
+     "was": "Durgen Dirgehammer",
+     "say": "The Treaty of Understanding lies in the vault close by. Easy to miss."
+    },
+    "5": {
+     "new": true,
+     "name": "Ghostly Attendant",
+     "kind": "talk",
+     "talk": [
+      265002
+     ],
+     "optional": true,
+     "say": "A ghost near the entrance. Take the quest before you fight Faldrim."
+    }
+   }
+  }
+ }
+}

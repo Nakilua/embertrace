@@ -1,0 +1,11 @@
+{
+ "about": "Work steps that did not say where, or pointed at a counter.",
+ "steps": {
+  "654:do:3": {
+   "text": "Tanaris Field Sampling: the Field Testing Kit comes with the quest. If you lose it, Alessandro Luca in the Undercity sells another",
+   "pos": null,
+   "made": true,
+   "why": "The arrow left Tanaris for the Undercity to buy a thing you already carry (AllTheThings: given by the quest)."
+  }
+ }
+}

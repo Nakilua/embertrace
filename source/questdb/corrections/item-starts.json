@@ -1,0 +1,59 @@
+{
+ "_note": "Quests that start from an item, not from where they are handed in. Resting in Pieces: A Talking Head drops from the Rot Hide gnolls and starts it; the Shallow Grave only takes it (cMaNGOS quest_template SrcItemId, no giver rows). Partial Mystical Notes (95384) and Torn Mystical Scroll (95385): the pickup spots are where they were picked up in play (client 71542); the items themselves are named by the client. A Darker Truth (96294), Merrick's Bow (96138), the two Shipping Labels (98247, 98248) and Last Wishes (96561): the client's item table says an item begins each, and the databases also list the one who takes it as its giver; players' games only ever saw that one take it, never offer it (EG Link).",
+ "quests": {
+  "460": {
+   "start": [
+    "item:3317"
+   ],
+   "start_pos": []
+  },
+  "95384": {
+   "start_pos": [
+    [
+     1434,
+     43.0,
+     34.6
+    ]
+   ]
+  },
+  "95385": {
+   "start_pos": [
+    [
+     1434,
+     29.0,
+     82.5
+    ]
+   ]
+  },
+  "96294": {
+   "start": [
+    "item:273658"
+   ],
+   "start_pos": []
+  },
+  "96138": {
+   "start": [
+    "item:281142"
+   ],
+   "start_pos": []
+  },
+  "98247": {
+   "start": [
+    "item:280179"
+   ],
+   "start_pos": []
+  },
+  "98248": {
+   "start": [
+    "item:280180"
+   ],
+   "start_pos": []
+  },
+  "96561": {
+   "start": [
+    "item:274800"
+   ],
+   "start_pos": []
+  }
+ }
+}

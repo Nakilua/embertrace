@@ -1,0 +1,17 @@
+{
+ "about": "Work steps that did not say where, or pointed at a counter.",
+ "steps": {
+  "565:do:1": {
+   "text": "Bartolo's Yeti Fur Cloak: tailors make a Bolt of Woolen Cloth, leatherworkers a Hillman's Cloak. Buy both at the Auction House if you need to",
+   "pos": null,
+   "made": true,
+   "why": "At the counters of banks, mailboxes and auction houses players' counts go up too, and the arrow went there. Tailoring 55, Leatherworking 125.",
+   "obj": "Bolt of Woolen Cloth, Hillman's Cloak"
+  },
+  "565:do:2": {
+   "text": "Bartolo's Yeti Fur Cloak: buy Fine Thread from Micha Yance in Southshore",
+   "why": "The seller had no name.",
+   "obj": "Fine Thread"
+  }
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "about": "Shen'dralas, Horde.",
+ "steps": {
+  "93058:do:1": {
+   "pos": [
+    2652,
+    49.6,
+    27.1
+   ],
+   "why": "Where the Gelkis captives are held, from the objective's own creature spawns. The Horde's guide had the place, the Alliance's did not. It is the same quest from the same giver."
+  },
+  "93125:do:1": {
+   "pos": [
+    2652,
+    34.1,
+    78.0
+   ],
+   "why": "The escort starts where Rokren stands (his own spot, seen)."
+  },
+  "96060:do:1": {
+   "pos": [
+    2652,
+    49.9,
+    58.7
+   ],
+   "why": "The wildlife that counts (Bear, Blind Screecher, Prowler, named by ATT) pooled; they roam the central forest."
+  },
+  "93606:do:1": {
+   "pos": [
+    2652,
+    63.5,
+    74.6
+   ],
+   "guess": [],
+   "text": "Not on Squealing Terms: make the Benevolent Bouquet",
+   "why": "The road had no place for this step. The bouquet is made at the quest area (the data area for its parts)."
+  }
+ }
+}

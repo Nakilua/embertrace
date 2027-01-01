@@ -1,0 +1,123 @@
+{
+ "quests": {
+  "96075": {
+   "faction": "B"
+  },
+  "96087": {
+   "end": [
+    "npc:227853"
+   ],
+   "end_pos": [
+    [
+     1434,
+     28.5,
+     75.8
+    ]
+   ]
+  },
+  "8922": {
+   "pre": [
+    84147,
+    84148,
+    84149,
+    84150,
+    84151,
+    84152,
+    84153,
+    84154,
+    97447
+   ]
+  },
+  "8923": {
+   "pre": [
+    84155,
+    84156,
+    84157,
+    84158,
+    84159,
+    84160,
+    84161,
+    84162,
+    97411
+   ]
+  },
+  "8960": {
+   "pre": [
+    84179,
+    84180,
+    84181,
+    84182,
+    84183,
+    84184,
+    84185,
+    84186,
+    97449
+   ]
+  },
+  "9032": {
+   "pre": [
+    84187,
+    84188,
+    84189,
+    84190,
+    84191,
+    84192,
+    84193,
+    84194,
+    97413
+   ]
+  },
+  "8961": {
+   "pre": [
+    8960,
+    9032
+   ]
+  },
+  "84187": {
+   "next": [
+    9032
+   ]
+  },
+  "84188": {
+   "next": [
+    9032
+   ]
+  },
+  "84189": {
+   "next": [
+    9032
+   ]
+  },
+  "84190": {
+   "next": [
+    9032
+   ]
+  },
+  "84191": {
+   "next": [
+    9032
+   ]
+  },
+  "84192": {
+   "next": [
+    9032
+   ]
+  },
+  "84193": {
+   "next": [
+    9032
+   ]
+  },
+  "84194": {
+   "next": [
+    9032
+   ]
+  },
+  "97413": {
+   "next": [
+    9032
+   ]
+  }
+ },
+ "_note": "The dungeon armor chain (8922, 8923, 8960, 9032): Forever gives its first, middle and last class steps new numbers (84147-84194 and 9744x/9741x, dropped old ones 8905-9022 per AllTheThings), so what opens the shared steps is the new ones, each side its own; AllTheThings lists both sides' under the Alliance's Bodley's Unfortunate Fate and none under the Horde's; forever-db's newest table lost the Horde's half before 8961, which AllTheThings still has."
+}

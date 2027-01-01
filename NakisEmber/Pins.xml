@@ -1,0 +1,15 @@
+<Ui xmlns="http://www.blizzard.com/wow/ui/">
+	<!-- Embertrace's world map pins (Pins.lua): the map's own pin system, so other map addons see them -->
+	<Frame name="NakisRoadMapPinTemplate" mixin="NakisRoadMapPinMixin" virtual="true">
+		<Size x="18" y="18"/>
+		<Scripts>
+			<OnLoad method="OnLoad"/>
+		</Scripts>
+	</Frame>
+	<Frame name="NakisRoadMapWashTemplate" mixin="NakisRoadMapWashMixin" virtual="true">
+		<Size x="32" y="32"/>
+		<Scripts>
+			<OnLoad method="OnLoad"/>
+		</Scripts>
+	</Frame>
+</Ui>

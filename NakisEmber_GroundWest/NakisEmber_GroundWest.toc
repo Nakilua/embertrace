@@ -1,0 +1,9 @@
+## Interface: 16001, 16002
+## Title: Embertrace Ground (Kalimdor)
+## Notes: Part of Embertrace, so keep it ticked. Where you can walk, swim or not go at all in Kalimdor, and the ways between places. Loaded only when the arrow asks.
+## Author: Naki
+## Version: 0.50.410
+## X-License: GPL-3.0 (see LICENSE.txt and THIRD_PARTY.md)
+## LoadOnDemand: 1
+
+Ground_1.lua

@@ -1,0 +1,47 @@
+{
+ "_note": "Who takes a quest no database has a hand-in for, by the quest's own words in the game (its objective text, EG Link): Amongst the Ruins 'Bring the Fathom Core to Je'neu Sancrea', Ever After 'Speak with the Rugged Traveler' (222530: Polestar's open quest_end table names that id for this quest, and players' games saw the traveler, EG Link), Honorable Mentions 'Speak with Aisarra Nightmeadow', Camping 101: Engineering 'Speak with Sprite Jumpsprocket in Stormwind', The Broken Glaive 'Deliver ... to the Shen'dralar Ancient'. The Valor Family gives no name: Sirra Von'Indi gives it and takes the four quests before it, so she is marked a guess. Good Luck Charm (5050): Ol' Emma gives it in Stormwind and Jeremiah Payson in the Undercity, one spot for each.",
+ "quests": {
+  "908": {
+   "end": [
+    "npc:12736"
+   ]
+  },
+  "82062": {
+   "end": [
+    "npc:222530"
+   ]
+  },
+  "96366": {
+   "end": [
+    "npc:264797"
+   ]
+  },
+  "98287": {
+   "end": [
+    "npc:11026"
+   ]
+  },
+  "98830": {
+   "end": [
+    "npc:14358"
+   ]
+  },
+  "98447": {
+   "end": [
+    "npc:268"
+   ],
+   "end_guess": [
+    "npc:268"
+   ]
+  },
+  "5050": {
+   "start_pos": [
+    [
+     1453,
+     60.2,
+     57.0
+    ]
+   ]
+  }
+ }
+}

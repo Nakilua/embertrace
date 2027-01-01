@@ -1,0 +1,12 @@
+## Interface: 16001, 16002
+## Title: Embertrace Prices
+## Notes: Part of Embertrace, so keep it ticked. What everything sold for the last time you pressed Get prices at the auction house. Loaded only there, or when a price is first asked for.
+## Author: Naki
+## Version: 0.50.410
+## X-License: GPL-3.0 (see LICENSE.txt)
+## LoadOnDemand: 1
+## Dependencies: NakisEmber
+## OptionalDeps: NakisRoad_Prices
+## SavedVariables: NakisRoadPrices
+
+Prices.lua

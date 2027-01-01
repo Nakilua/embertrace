@@ -1,0 +1,14 @@
+{
+ "about": "Tirisfal Glades, the undead start.",
+ "steps": {
+  "1886:do:1": {
+   "pos": [
+    1421,
+    53.2,
+    29.6
+   ],
+   "text": "The Deathstalkers: kill Astor Hadren for his Letter of Introduction. He walks the road in Silverpine",
+   "why": "Astor Hadren walks the road between the Sepulcher and the north of Silverpine; the data's middle spot is off the road. Was written by hand in the route file; a rebuild lost it. A rogue quest: the class pass places it."
+  }
+ }
+}

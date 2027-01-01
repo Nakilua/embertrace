@@ -1,0 +1,41 @@
+{
+ "about": "Work steps that did not say where, or pointed at a counter.",
+ "steps": {
+  "1371:do:1": {
+   "text": "Gizmo for Warug: an Advanced Target Dummy is made by engineers. Buy it at the Auction House if you need to",
+   "pos": null,
+   "made": true,
+   "why": "Engineering 185."
+  },
+  "92754:do:1": {
+   "text": "A New Need for Shadow Protection: 3 Greater Shadow Protection Potion, made by alchemists. Buy them at the Auction House if you need to",
+   "pos": null,
+   "made": true,
+   "why": "Alchemy 290."
+  },
+  "92818:do:1": {
+   "text": "Big, No, MASSIVE Iron Axes: 2 Massive Iron Axe, made by blacksmiths. Buy them at the Auction House if you need to",
+   "pos": null,
+   "made": true,
+   "why": "Blacksmithing 160."
+  },
+  "92817:do:1": {
+   "text": "Leather Technique: a Barbaric Harness is made by leatherworkers. Buy it at the Auction House if you need to",
+   "pos": null,
+   "made": true,
+   "why": "Leatherworking 165."
+  },
+  "92814:do:1": {
+   "text": "I Need a Tailor: a White Bandit Mask is made by tailors. Buy it at the Auction House if you need to",
+   "pos": null,
+   "made": true,
+   "why": "Tailoring 180."
+  },
+  "92755:do:1": {
+   "text": "Mysterious Mysticism: 3 Greater Mystic Essence, which come from enchanters (disenchanting). Buy them at the Auction House if you need to",
+   "pos": null,
+   "made": true,
+   "why": "A disenchanting material."
+  }
+ }
+}

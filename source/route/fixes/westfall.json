@@ -1,0 +1,27 @@
+{
+ "about": "Westfall, Alliance.",
+ "add": {
+  "97220": "Philmor's Favor: a Stormwind delivery (level 15) that starts and ends in the city, so no zone's route carried it. Westfall already sends you to Stormwind at this level.",
+  "97222": "Gatehouse Goods: the second half of Philmor's Favor, same spot in the Trade District.",
+  "97234": "Reading Room: a Stormwind delivery to the library (level 18), all inside the city.",
+  "97237": "Shelf Picked: the second half of Reading Room, four books in the library and back."
+ },
+ "pace": {
+  "65": [
+   2,
+   "pays about 60% of this zone's usual XP for its time"
+  ],
+  "399": [
+   1,
+   "kept on the pace it had before the newer quests went in: they raised this zone's usual pay, and adding quests must not take one away"
+  ]
+ },
+ "steps": {
+  "92749:do:1": {
+   "text": "A Dynamite Plan: 10 Rough Dynamite, made by engineers. Buy them at the Auction House if you need to",
+   "pos": null,
+   "made": true,
+   "why": "Engineering 30."
+  }
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "about": "Ashenvale, Alliance.",
+ "steps": {
+  "1046:do:1": {
+   "text": "Raene's Cleansing: Dartol's Rod is handed to you with the quest. Use it to take wolf form for this part",
+   "made": true,
+   "why": "The road had no place for this step. The rod is the quest's given item (cMaNGOS SrcItem); nothing to walk to."
+  }
+ }
+}

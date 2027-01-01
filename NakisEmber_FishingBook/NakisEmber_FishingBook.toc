@@ -1,0 +1,19 @@
+## Interface: 16001, 16002
+## Title: Embertrace Fishing Journal
+## Notes: Part of Embertrace, so keep it ticked. The pages of the fishing journal. Loaded only when you open them.
+## Author: Naki
+## Version: 0.50.410
+## X-License: GPL-3.0 (see LICENSE.txt and THIRD_PARTY.md)
+## LoadOnDemand: 1
+## Dependencies: NakisEmber, NakisEmber_Fishing, NakisEmber_FishingFacts
+
+Parts.lua
+Book.lua
+Journey.lua
+Waters.lua
+Map.lua
+Fish.lua
+Haul.lua
+Tackle.lua
+Notes.lua
+Last.lua

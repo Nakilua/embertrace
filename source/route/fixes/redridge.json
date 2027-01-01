@@ -1,0 +1,25 @@
+{
+ "about": "Redridge Mountains, Alliance.",
+ "steps": {
+  "116:do:1": {
+   "pos": [
+    1431,
+    73.9,
+    44.2
+   ],
+   "text": "Dry Times: Grimbooze Thunderbrew in the south of Westfall gives you a Keg of Thunderbrew for 5 hops, and Barkeep Hann in Darkshire sells a Bottle of Moonshine",
+   "obj": "Keg of Thunderbrew, Bottle of Moonshine",
+   "why": "A fresh plan has the keg and the moonshine in one step; the shipped guide has four. The keg is the reward of 117, Thunderbrew (AllTheThings, cMaNGOS): no innkeeper sells it."
+  },
+  "116:do:2": {
+   "text": "Dry Times: buy a Cask of Merlot from Roberto Pupellyverbos in Stormwind",
+   "why": "The seller had no name.",
+   "obj": "Cask of Merlot"
+  },
+  "116:do:3": {
+   "text": "Dry Times: buy a Skin of Sweet Rum from Barkeep Dobbins in Goldshire",
+   "why": "The seller had no name.",
+   "obj": "Skin of Sweet Rum"
+  }
+ }
+}

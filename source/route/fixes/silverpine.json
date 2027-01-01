@@ -1,0 +1,38 @@
+{
+ "about": "Silverpine Forest, Horde.",
+ "add": {
+  "264": "Until Death Do Us Part: Clarice Foster in Thunder Bluff sends you to Yuriv's Tomb in Silverpine, and it was handed in there in play (Dec 2026). The data files it under Thunder Bluff and the quest has no kill or collect to place it, so no route carried it.",
+  "97891": "Prompt Potion Runner: an Undercity errand (level 16) that starts and ends in the city, so no zone's route carried it. Silverpine already sends you to the Undercity at this level."
+ },
+ "pace": {
+  "264": [
+   4,
+   "picked up in Thunder Bluff"
+  ],
+  "516": [
+   2,
+   "pays about 70% of this zone's usual XP for its time"
+  ],
+  "95981": [
+   1,
+   "kept on the pace it had before the newer quests went in: they raised this zone's usual pay, and adding quests must not take one away"
+  ],
+  "451": [
+   2,
+   "pays about 80% of this zone's usual XP for its time"
+  ],
+  "479": [
+   2,
+   "pays about 70% of this zone's usual XP for its time"
+  ],
+  "98298": [
+   2,
+   "follows the part before it",
+   99
+  ],
+  "530": [
+   3,
+   "pays about a third of this zone's usual XP for its time"
+  ]
+ }
+}

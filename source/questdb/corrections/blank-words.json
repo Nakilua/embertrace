@@ -1,0 +1,8 @@
+{
+ "_note": "The open objective list leaves a blank word in this one (\"Escort NAME to safety.\"), and it showed on Krol'dok Stronghold's page. The person is not known on the Horde's side.",
+ "quests": {
+  "95056": {
+   "objective_text": "Escort the captive to safety."
+  }
+ }
+}

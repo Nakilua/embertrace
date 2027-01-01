@@ -1,0 +1,9 @@
+<Ui xmlns="http://www.blizzard.com/wow/ui/">
+	<!-- a school or a wreck on the world map (Marks.lua): the map's own pin system -->
+	<Frame name="EmbertraceFishPinTemplate" mixin="EmbertraceFishPinMixin" virtual="true">
+		<Size x="18" y="18"/>
+		<Scripts>
+			<OnLoad method="OnLoad"/>
+		</Scripts>
+	</Frame>
+</Ui>

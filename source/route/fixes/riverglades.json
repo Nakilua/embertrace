@@ -1,0 +1,81 @@
+{
+ "about": "Riverglades, Horde.",
+ "steps": {
+  "94670:do:1": {
+   "pos": [
+    2548,
+    65.4,
+    20.3
+   ],
+   "why": "The arena the fights are held in: its fighters' spawn spots pooled (checked against the Questie trace data)."
+  },
+  "94739:do:1": {
+   "pos": [
+    2548,
+    65.6,
+    20.3
+   ],
+   "why": "The arena the fights are held in: its fighters' spawn spots pooled (checked against the Questie trace data)."
+  },
+  "94962:do:1": {
+   "pos": [
+    2548,
+    65.5,
+    20.4
+   ],
+   "why": "The arena the fights are held in: its fighters' spawn spots pooled (checked against the Questie trace data)."
+  },
+  "94964:do:1": {
+   "pos": [
+    2548,
+    65.5,
+    20.2
+   ],
+   "why": "The arena the fights are held in: its fighters' spawn spots pooled (checked against the Questie trace data)."
+  },
+  "94965:do:1": {
+   "pos": [
+    2548,
+    65.4,
+    20.4
+   ],
+   "why": "The arena the fights are held in: its fighters' spawn spots pooled (checked against the Questie trace data)."
+  },
+  "95063:do:1": {
+   "pos": [
+    2548,
+    65.5,
+    20.6
+   ],
+   "why": "The arena the fights are held in: its fighters' spawn spots pooled (checked against the Questie trace data)."
+  },
+  "95417:turnin": {
+   "pos": [
+    2548,
+    49.3,
+    46.7
+   ],
+   "why": "from play: it was handed in to the Twilight Brute at 49.3,46.7; the step pointed at 48.1,48.2 (an average of three spots), over 60 yards off."
+  },
+  "95601:accept": {
+   "pos": [
+    2548,
+    49.3,
+    46.7
+   ],
+   "why": "from play (client 71542): the follow-up comes from the same Twilight Brute at 49.3,46.7, where the first part was handed in; the step pointed at 48.2,48.3."
+  },
+  "96026:do:1": {
+   "text": "Step Two: More Rock: 10 Heavy Weightstone, made by blacksmiths. Buy them at the Auction House if you need to",
+   "pos": null,
+   "made": true,
+   "why": "Blacksmithing 100."
+  },
+  "95982:do:1": {
+   "text": "Not My Circus: 10 Briny Seafood Stew. Cooks make it. Buy it at the Auction House if you need to",
+   "pos": null,
+   "made": true,
+   "why": "At the counters of banks, mailboxes and auction houses players' counts go up too, and the arrow went there. Cooking 200."
+  }
+ }
+}

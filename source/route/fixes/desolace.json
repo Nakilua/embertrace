@@ -1,0 +1,35 @@
+{
+ "about": "Desolace, Horde (Ghost Walker Post). Buying Friendship: Magram and Gelkis (forever-db level 45) were hand-added here when the zone's top level dropped them; the zone's window now keeps quests up to 6 levels above its top, so they come in on their own.",
+ "steps": {
+  "1371:do:1": {
+   "text": "Gizmo for Warug: an Advanced Target Dummy is made by engineers. Buy it at the Auction House if you need to",
+   "pos": null,
+   "made": true,
+   "why": "Engineering 185."
+  },
+  "92754:do:1": {
+   "text": "A New Need for Shadow Protection: 3 Greater Shadow Protection Potion, made by alchemists. Buy them at the Auction House if you need to",
+   "pos": null,
+   "made": true,
+   "why": "Alchemy 290."
+  },
+  "92817:do:1": {
+   "text": "Leather Technique: a Barbaric Harness is made by leatherworkers. Buy it at the Auction House if you need to",
+   "pos": null,
+   "made": true,
+   "why": "Leatherworking 165."
+  },
+  "92814:do:1": {
+   "text": "I Need a Tailor: a White Bandit Mask is made by tailors. Buy it at the Auction House if you need to",
+   "pos": null,
+   "made": true,
+   "why": "Tailoring 180."
+  },
+  "92818:do:1": {
+   "text": "Big, No, MASSIVE Iron Axes: 2 Massive Iron Axe, made by blacksmiths. Buy them at the Auction House if you need to",
+   "pos": null,
+   "made": true,
+   "why": "Blacksmithing 160."
+  }
+ }
+}

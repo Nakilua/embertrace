@@ -1,0 +1,33 @@
+{
+ "about": "Work steps that did not say where, or pointed at a counter.",
+ "steps": {
+  "5507:do:1": {
+   "text": "Mantles of the Dawn: hand in Scourgestones to Argent Officer Pureheart here for each Argent Dawn Valor Token",
+   "pos": null,
+   "made": true,
+   "why": "The token comes from 5404 and its kin."
+  },
+  "5521:do:1": {
+   "text": "Chromatic Mantle of the Dawn: hand in Scourgestones to Argent Officer Pureheart here for each Argent Dawn Valor Token",
+   "pos": null,
+   "made": true,
+   "why": "The token comes from 5404 and its kin."
+  },
+  "6185:do:1": {
+   "pos": [
+    1423,
+    24.3,
+    63.7
+   ],
+   "why": "1.12 has nothing there; it was the middle between two old marks. The thing itself lies here (pfQuest, cMaNGOS)."
+  },
+  "5903:do:1": {
+   "pos": [
+    1423,
+    36.2,
+    30.0
+   ],
+   "why": "1.12 has nothing there; it was the middle between two old marks. The thing itself lies here (pfQuest, cMaNGOS)."
+  }
+ }
+}

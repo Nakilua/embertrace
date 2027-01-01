@@ -1,0 +1,22 @@
+name: Something is wrong
+description: A step, an arrow, a page or an error
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what should have happened?
+      description: Name the quest or the step on your card if there is one. A screenshot helps.
+    validations:
+      required: true
+  - type: input
+    id: who
+    attributes:
+      label: Your level, side and class
+      placeholder: 23, Horde, druid
+    validations:
+      required: true
+  - type: textarea
+    id: selftest
+    attributes:
+      label: What does /ember selftest say?
+      description: A screenshot is fine, or just the version it names. Please leave out names you don't want to be public.

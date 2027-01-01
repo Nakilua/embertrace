@@ -1,0 +1,65 @@
+{
+ "_note": "Forever-db's build 2026.12.29.361 lists 20 dungeon quests at 1.8 to 2.7 times the XP it had for them three days before. Where players' recordings (QuestieDB's Forever traces) cover a quest whose forever-db number was raised the same way, the game paid the ordinary amount, so these keep it. Drop a row here once a recording shows what the quest really pays.",
+ "quests": {
+  "1014": {
+   "xp": 3300
+  },
+  "1098": {
+   "xp": 2000
+  },
+  "3981": {
+   "xp": 5100
+  },
+  "4123": {
+   "xp": 5650
+  },
+  "4134": {
+   "xp": 5650
+  },
+  "4136": {
+   "xp": 2650
+  },
+  "4724": {
+   "xp": 6400
+  },
+  "4729": {
+   "xp": 6400
+  },
+  "4742": {
+   "xp": 8300
+  },
+  "4768": {
+   "xp": 8300
+  },
+  "4862": {
+   "xp": 6400
+  },
+  "4866": {
+   "xp": 9950
+  },
+  "4867": {
+   "xp": 9950
+  },
+  "4903": {
+   "xp": 8300
+  },
+  "4981": {
+   "xp": 6400
+  },
+  "4982": {
+   "xp": 6400
+  },
+  "5214": {
+   "xp": 8300
+  },
+  "5243": {
+   "xp": 6600
+  },
+  "5529": {
+   "xp": 6200
+  },
+  "7201": {
+   "xp": 5450
+  }
+ }
+}

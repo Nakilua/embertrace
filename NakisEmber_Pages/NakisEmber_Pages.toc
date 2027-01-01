@@ -1,0 +1,34 @@
+## Interface: 16001, 16002
+## Title: Embertrace Pages
+## Notes: Part of Embertrace, so keep it ticked. The Journey, Professions, Gear, Splits, Themes and Settings pages, the welcome, What's new and tips, the level-up card, the rare book, Nearest, the world map strip and the dungeon offer's figures, loaded only when one is first wanted.
+## Author: Naki
+## Version: 0.50.410
+## X-License: GPL-3.0 (see LICENSE.txt and THIRD_PARTY.md)
+## LoadOnDemand: 1
+## Dependencies: NakisEmber
+
+Services.lua
+DungeonRun.lua
+Kit.lua
+DungeonOffer.lua
+Pages.lua
+SplitsBook.lua
+SplitsLists.lua
+Journey.lua
+ProfBook.lua
+ProfParts.lua
+ProfWhere.lua
+ProfCraft.lua
+GearPage.lua
+Nearest.lua
+AfterData.lua
+AfterSixty.lua
+MapStrip.lua
+LevelCard.lua
+RareBook.lua
+Stamps.lua
+Rewards.lua
+SelfTest.lua
+Hitch.lua
+Polish.lua
+Tour.lua

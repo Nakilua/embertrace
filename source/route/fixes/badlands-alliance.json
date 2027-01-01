@@ -1,0 +1,36 @@
+{
+ "about": "Badlands, Alliance.",
+ "add": {
+  "2500": "Badlands Reagent Run: Ghak Healtouch in Thelsamar wants buzzard gizzards, coyote fangs and elemental shards from the Badlands. Filed under Loch Modan (levels 10 to 20), so no route's level range took it; Thelsamar is on the way in from Ironforge."
+ },
+ "steps": {
+  "713:do:1": {
+   "text": "Coolant Heads Prevail: Frost Oil is made by alchemists. Buy it at the Auction House if you need to",
+   "made": true,
+   "why": "The arrow pointed at another map than the data. Frost Oil is a crafted item; its loot spots are stray drops on other maps. At the counters of banks, mailboxes and auction houses players' counts go up too, and the arrow went there. A made thing has no place.",
+   "pos": null
+  },
+  "714:do:1": {
+   "text": "Gyro... What?: a Gyrochronatom is made by engineers. Mazk Snipeshot in Booty Bay sometimes sells one, or buy it at the Auction House",
+   "made": true,
+   "why": "The arrow pointed far from the data. A crafted item; its loot spots are stray drops all over the world. At the counters of banks, mailboxes and auction houses players' counts go up too, and the arrow went there. A few engineering sellers have one now and then (cMaNGOS npc_vendor); Mazk is neutral.",
+   "pos": null
+  },
+  "716:do:1": {
+   "text": "Stone Is Better than Cloth: Patterned Bronze Bracers are made by blacksmiths. Buy them at the Auction House if you need to",
+   "pos": null,
+   "made": true,
+   "why": "At the counters of banks, mailboxes and auction houses players' counts go up too, and the arrow went there. Blacksmithing 95."
+  }
+ },
+ "pace": {
+  "2500": [
+   3,
+   "a ride to Thelsamar and back for one quest"
+  ],
+  "656": [
+   3,
+   "elite (Myzrael), and little XP for the fight"
+  ]
+ }
+}

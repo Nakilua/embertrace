@@ -1,0 +1,10 @@
+## Interface: 16001, 16002
+## Title: Embertrace Pets
+## Notes: Part of Embertrace, so keep it ticked. The pets that sleep on your card. Loaded with the first one you choose or look at, not at login.
+## Author: Naki
+## Version: 0.50.410
+## X-License: GPL-3.0 for code and data; art and name all rights reserved (see LICENSE.txt and THIRD_PARTY.md)
+## LoadOnDemand: 1
+## Dependencies: NakisEmber
+
+Pets.lua

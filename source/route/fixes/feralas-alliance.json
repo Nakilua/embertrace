@@ -1,0 +1,17 @@
+{
+ "about": "Work steps that did not say where, or pointed at a counter.",
+ "steps": {
+  "3785:do:1": {
+   "text": "Morrowgrain Research: Morrowgrain grows from your Evergreen Pouch, with a Packet of Tharlendris Seeds and two Un'Goro Soil",
+   "pos": null,
+   "made": true,
+   "why": "The quest's own words (cMaNGOS 3785). It grows wherever you use the pouch."
+  },
+  "3791:do:1": {
+   "text": "The Mystery of Morrowgrain: Morrowgrain grows from your Evergreen Pouch, with a Packet of Tharlendris Seeds and two Un'Goro Soil",
+   "pos": null,
+   "made": true,
+   "why": "The quest's own words (cMaNGOS 3785). It grows wherever you use the pouch."
+  }
+ }
+}

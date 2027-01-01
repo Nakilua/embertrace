@@ -1,0 +1,10 @@
+{
+ "about": "Stonetalon Mountains, Alliance.",
+ "steps": {
+  "1073:do:2": {
+   "text": "Ineptitude + Chemicals = Fun: an Elixir of Minor Fortitude is made by alchemists. Buy it at the Auction House if you need to",
+   "made": true,
+   "why": "A crafted item with no place on the map. Was written by hand in the route file; a rebuild lost it."
+  }
+ }
+}

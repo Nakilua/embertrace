@@ -1,0 +1,219 @@
+{
+ "_note": "People a source puts where they do not stand. Ancient Equine Spirit (14566): forever-db gives it Lord Grayson Shadowbreaker's spot in Stormwind (1453, 48.6, 50.0), because the two share a quest. The quest's own words have it appear inside Dire Maul once Tendris Warpwood has fallen (AllTheThings names Dire Maul for 7643, 7644 and 97183 too), so it stands at the door of Dire Maul's west wing, marked inside, like everybody else in there. The hand-in of 7643 and the pickup of the Horde's 97183 go with it; 7643 is still picked up from Lord Grayson. AllTheThings lists the chest a treasure hunt ends at as one of the things it starts from. The last part of Captain Sander's Hidden Treasure (140) is on the Old Jug where the part before it is handed in, the last Cortello's Riddle (626) on the Musty Scroll in Dustwallow Marsh; the chest itself hands out nothing. A quest that ends at a spirit or a brazier with several stands was given the wrong one of them first. The dwarf shaman's Call of Earth (94374, and 94375 after it) is about the Spirit Stone in Coldridge Valley, where the spirit was seen, and not the one in Durotar; the tauren's (1520) is about Kodo Rock in Mulgore. The dwarf's Call of Fire (94467) ends at the brazier in Loch Modan, a few steps from the one who sends you. The dwarf's Call of Water (94503, 94505) says the spirit is in Westfall; nobody has written down its spot there yet, so it is the Forgotten Shrine that calls it, and not Silverpine Forest. The Moss-twined Heart (927) drops from Blackmoss the Fetid, so it starts in the middle of the spots where that creature is found, not in Darnassus. AllTheThings puts five quests of Apothecary Renferrel (1937), who stands on the grass at the Sepulcher (42.9, 40.9, recorded in the game), on High Executor Hadrec's spot in the crypt below him (43.4, 40.8), and two of Privateer Bloads (2494; 26.8, 76.6, recorded) on Jang's in Booty Bay (27.4, 76.8), a floor lower. Both lie so near that observed.py takes them for confirmed.",
+ "npcs": {
+  "14566": {
+   "pos": [
+    [
+     1444,
+     60.3,
+     31.4
+    ]
+   ],
+   "pos_source": "foreverdb-door",
+   "inside": "Dire Maul"
+  }
+ },
+ "quests": {
+  "7643": {
+   "end_pos": [
+    [
+     1444,
+     60.3,
+     31.4
+    ]
+   ]
+  },
+  "97183": {
+   "start": [
+    "npc:14566"
+   ],
+   "start_pos": [
+    [
+     1444,
+     60.3,
+     31.4
+    ]
+   ]
+  },
+  "140": {
+   "start": [
+    "object:34"
+   ],
+   "start_pos": [
+    [
+     1436,
+     40.6,
+     17.0
+    ]
+   ]
+  },
+  "626": {
+   "start": [
+    "object:2555"
+   ],
+   "start_pos": [
+    [
+     1445,
+     31.1,
+     66.1
+    ]
+   ]
+  },
+  "927": {
+   "start": [
+    "item:5179"
+   ],
+   "start_pos": [
+    [
+     1438,
+     43.8,
+     33.2
+    ]
+   ]
+  },
+  "1520": {
+   "end_pos": [
+    [
+     1412,
+     52.0,
+     80.3
+    ]
+   ]
+  },
+  "94374": {
+   "end_pos": [
+    [
+     1426,
+     24.8,
+     61.9
+    ]
+   ]
+  },
+  "94375": {
+   "start": [
+    "npc:5891"
+   ],
+   "start_pos": [
+    [
+     1426,
+     24.8,
+     61.9
+    ]
+   ]
+  },
+  "94467": {
+   "end_pos": [
+    [
+     1432,
+     31.9,
+     64.5
+    ]
+   ]
+  },
+  "94503": {
+   "end_pos": [
+    [
+     1436,
+     45.6,
+     60.0
+    ]
+   ]
+  },
+  "94505": {
+   "start": [
+    "npc:5895"
+   ],
+   "start_pos": [
+    [
+     1436,
+     45.6,
+     60.0
+    ]
+   ]
+  },
+  "430": {
+   "start": [
+    "npc:1937"
+   ],
+   "start_pos": [
+    [
+     1421,
+     42.9,
+     40.9
+    ]
+   ]
+  },
+  "444": {
+   "start": [
+    "npc:1937"
+   ],
+   "start_pos": [
+    [
+     1421,
+     42.9,
+     40.9
+    ]
+   ]
+  },
+  "448": {
+   "start": [
+    "npc:1937"
+   ],
+   "start_pos": [
+    [
+     1421,
+     42.9,
+     40.9
+    ]
+   ]
+  },
+  "451": {
+   "start": [
+    "npc:1937"
+   ],
+   "start_pos": [
+    [
+     1421,
+     42.9,
+     40.9
+    ]
+   ]
+  },
+  "493": {
+   "start": [
+    "npc:1937"
+   ],
+   "start_pos": [
+    [
+     1421,
+     42.9,
+     40.9
+    ]
+   ]
+  },
+  "617": {
+   "start": [
+    "npc:2494"
+   ],
+   "start_pos": [
+    [
+     1434,
+     26.8,
+     76.6
+    ]
+   ]
+  },
+  "623": {
+   "start": [
+    "npc:2494"
+   ],
+   "start_pos": [
+    [
+     1434,
+     26.8,
+     76.6
+    ]
+   ]
+  }
+ }
+}

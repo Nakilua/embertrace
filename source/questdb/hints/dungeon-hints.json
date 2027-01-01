@@ -1,0 +1,1552 @@
+{
+ "_about": "Small how-to notes for dungeon quests that the game's own data does not carry, from players' notes and a public guide: facts only, written in our own words, never copied. Shown under the quest on its dungeon page. Each is 'not walked yet' until a recorded run confirms it. Keyed by quest id; `name` is checked by the tests so a note cannot drift onto the wrong quest. `giver` renames a giver the data names differently from what players see. `src` and `srcSt` say where a giver the data cannot place stands (inside, and at which stop). `strip_at` drops a spot that is only a door standing in for an inside one; `item`, `itemName` and `drops` say what starts it and who has it. `wings` says which wing (or wings) a quest is for when none of its work is at a boss: by where its people, books and beasts stand (questdb/hints/wings.json for Dire Maul; its library is reached from the west and the north wing). A quest in no list counts for every wing, so it is never left out quietly.",
+ "quests": {
+  "6502": {
+   "name": "Drakefire Amulet",
+   "hint": "Haleh only comes out when you stand on the blue rune at the far end of the Mazthoril cave."
+  },
+  "5047": {
+   "name": "Pip Quickwit, At Your Service!",
+   "hint": "Pip Quickwit only shows up after someone with Skinning 300 skins The Beast.",
+   "giver": "Pip Quickwit",
+   "src": "inside",
+   "srcSt": [
+    "upperblackrock:6"
+   ]
+  },
+  "5160": {
+   "name": "The Matron Protectorate",
+   "hint": "Awbee waits on a small ledge in the room you reach once Blackhand has fallen.",
+   "srcSt": [
+    "upperblackrock:5"
+   ]
+  },
+  "7761": {
+   "name": "Blackhand's Command",
+   "hint": "A Scarshield Quartermaster in the side hallway on the way to Blackwing Lair has it.",
+   "strip_at": true,
+   "src": "drop",
+   "item": 18987,
+   "itemName": "Blackhand's Command",
+   "drops": "Scarshield Quartermaster"
+  },
+  "3801": {
+   "name": "Dark Iron Legacy",
+   "hint": "Franclorn Forgewright can only be seen while you are dead; run back as a spirit to speak to him."
+  },
+  "6921": {
+   "name": "Amongst the Ruins",
+   "st": [
+    "blackfathom:5"
+   ],
+   "hint": "Taking the Fathom Core calls Aquanis. What he drops starts the next quest."
+  },
+  "1360": {
+   "name": "Reclaimed Treasures",
+   "work": "outside",
+   "hint": "In the tunnels, before the portal.",
+   "porch": true
+  },
+  "2342": {
+   "name": "Reclaimed Treasures",
+   "work": "outside",
+   "hint": "In the tunnels, before the portal.",
+   "porch": true
+  },
+  "2278": {
+   "name": "The Platinum Discs",
+   "srcSt": [
+    "uldaman:8"
+   ]
+  },
+  "2279": {
+   "name": "The Platinum Discs",
+   "srcSt": [
+    "uldaman:8"
+   ]
+  },
+  "2280": {
+   "name": "The Platinum Discs",
+   "srcSt": [
+    "uldaman:8"
+   ]
+  },
+  "7044": {
+   "name": "Legends of Maraudon",
+   "st": [
+    "maraudon:1",
+    "maraudon:3",
+    "maraudon:5",
+    "maraudon:10"
+   ],
+   "hint": "The rod drops from Noxxion, the diamond from Lord Vyletongue. Get both before you jump down the waterfall."
+  },
+  "7046": {
+   "name": "The Scepter of Celebras",
+   "srcSt": [
+    "maraudon:5"
+   ],
+   "st": [
+    "maraudon:5"
+   ]
+  },
+  "7066": {
+   "name": "Seed of Life",
+   "srcSt": [
+    "maraudon:11"
+   ],
+   "hint": "Zaetar only shows up once Theradras is dead."
+  },
+  "3373": {
+   "name": "The Essence of Eranikus",
+   "srcSt": [
+    "sunkentemple:8"
+   ],
+   "st": [
+    "sunkentemple:8"
+   ],
+   "hint": "The Shade of Eranikus drops the Essence. Use it on the font in his room."
+  },
+  "3447": {
+   "name": "Secret of the Circle",
+   "st": [
+    "sunkentemple:1"
+   ],
+   "hint": "Click the statues in this order: south, north, southwest, southeast, northwest, northeast. Then kill Atal'alarion."
+  },
+  "3446": {
+   "name": "Into the Depths",
+   "st": [
+    "sunkentemple:1"
+   ],
+   "hint": "The altar is at the bottom of the temple."
+  },
+  "4126": {
+   "name": "Hurley Blackbreath",
+   "st": [
+    "blackrockdepths:13"
+   ],
+   "hint": "Smash the three kegs in the side room of the bar and Hurley comes in."
+  },
+  "4134": {
+   "name": "Lost Thunderbrew Recipe",
+   "st": [
+    "blackrockdepths:13"
+   ],
+   "hint": "Smash the three kegs in the side room of the bar and Hurley comes in."
+  },
+  "4003": {
+   "name": "The Royal Rescue",
+   "hint": "Don't kill Princess Moira. Talk to her once the Emperor is dead."
+  },
+  "4362": {
+   "name": "The Fate of the Kingdom",
+   "hint": "Don't kill Princess Moira. Talk to her once the Emperor is dead."
+  },
+  "96770": {
+   "name": "The Witch Doctor's Head",
+   "st": [
+    "zulfarrak:4"
+   ]
+  },
+  "96775": {
+   "name": "Zum'rah's Head",
+   "st": [
+    "zulfarrak:4"
+   ]
+  },
+  "2398": {
+   "name": "The Lost Dwarves",
+   "st": [
+    "uldaman:9"
+   ],
+   "hint": "The dwarves are your friends. Talk to Baelog, don't fight them."
+  },
+  "2240": {
+   "name": "The Hidden Chamber",
+   "srcSt": [
+    "uldaman:9"
+   ],
+   "st": [
+    "uldaman:3"
+   ]
+  },
+  "1198": {
+   "name": "In Search of Thaelrid",
+   "st": [
+    "blackfathom:1"
+   ],
+   "hint": "He is in an alcove by Ghamoo-ra's pool."
+  },
+  "1200": {
+   "name": "Blackfathom Villainy",
+   "srcSt": [
+    "blackfathom:9"
+   ]
+  },
+  "6561": {
+   "name": "Blackfathom Villainy",
+   "srcSt": [
+    "blackfathom:9"
+   ]
+  },
+  "908": {
+   "name": "Amongst the Ruins",
+   "st": [
+    "blackfathom:5"
+   ],
+   "hint": "Taking the Fathom Core calls Aquanis. What he drops starts the next quest."
+  },
+  "6564": {
+   "name": "Allegiance to the Old Gods",
+   "at": [
+    1440,
+    14.0,
+    11.1
+   ],
+   "zone": "Ashenvale"
+  },
+  "5722": {
+   "name": "Searching for the Lost Satchel",
+   "st": [
+    "ragefire:1"
+   ],
+   "hint": "His body is in the first big room, on the right."
+  },
+  "5724": {
+   "name": "Returning the Lost Satchel",
+   "srcSt": [
+    "ragefire:1"
+   ]
+  },
+  "1098": {
+   "name": "Deathstalkers in Shadowfang",
+   "st": [
+    "shadowfang:1"
+   ],
+   "hint": "Free Adamant after Rethilgore. Vincent lies in the courtyard, right of the door."
+  },
+  "1013": {
+   "name": "The Book of Ur",
+   "st": [
+    "shadowfang:7"
+   ],
+   "hint": "In Fenrus's room: first bookcase on the left, bottom shelf."
+  },
+  "92753": {
+   "name": "Destruction in Deadmines",
+   "st": [
+    "deadmines:4"
+   ],
+   "hint": "Plant them at Gilnid's forge. Alba waits outside the back exit, on the coast."
+  },
+  "1144": {
+   "name": "Willix the Importer",
+   "srcSt": [
+    "razorfenkraul:9"
+   ],
+   "hint": "He stands past Charlga. Walk him back to the entrance."
+  },
+  "3523": {
+   "name": "Scourge of the Downs",
+   "srcSt": [
+    "razorfendowns:7"
+   ],
+   "hint": "Let everyone hand this in before somebody starts the next one."
+  },
+  "3525": {
+   "name": "Extinguishing the Idol",
+   "srcSt": [
+    "razorfendowns:7"
+   ],
+   "st": [
+    "razorfendowns:1"
+   ],
+   "hint": "Plaguemaw comes at the end of the ritual."
+  },
+  "96773": {
+   "name": "The Coldbringer's Eye",
+   "st": [
+    "razorfendowns:6"
+   ],
+   "hint": "Click the blue orb by Amnennar. He does not drop it."
+  },
+  "97196": {
+   "name": "The Coldbringer's Eye",
+   "st": [
+    "razorfendowns:6"
+   ],
+   "hint": "Click the blue orb by Amnennar. He does not drop it."
+  },
+  "96800": {
+   "name": "Past Due",
+   "st": [
+    "sm_library:2"
+   ],
+   "hint": "It lies on the table to the right of Doan."
+  },
+  "96774": {
+   "name": "Ancient Gurubashi Idol",
+   "st": [
+    "drownedcity:8"
+   ],
+   "hint": "Touching the idol starts a run of fights. Be ready first."
+  },
+  "97130": {
+   "name": "Ancient Gurubashi Secrets",
+   "st": [
+    "drownedcity:8"
+   ],
+   "hint": "Touching the idol starts a run of fights. Be ready first."
+  },
+  "95775": {
+   "name": "The Drowned City",
+   "st": [
+    "drownedcity:1",
+    "drownedcity:5",
+    "drownedcity:6",
+    "drownedcity:9"
+   ],
+   "hint": "One tablet lies near each of these bosses."
+  },
+  "95787": {
+   "name": "Take Two With Water",
+   "st": [
+    "drownedcity:1",
+    "drownedcity:5",
+    "drownedcity:6",
+    "drownedcity:9"
+   ],
+   "hint": "One tablet lies near each of these bosses."
+  },
+  "92489": {
+   "name": "Power Overwhelming",
+   "st": [
+    "dalaran:6"
+   ]
+  },
+  "95250": {
+   "name": "Abominable Creatures",
+   "st": [
+    "ruinsoflordaeron:2"
+   ]
+  },
+  "97288": {
+   "name": "Unending Torment",
+   "srcSt": [
+    "ruinsoflordaeron:2"
+   ]
+  },
+  "92401": {
+   "name": "A Frightened Request",
+   "st": [
+    "ruinsoflordaeron:6"
+   ],
+   "hint": "Look for the body beside Rath'mael."
+  },
+  "95309": {
+   "name": "No Orc Left Behind",
+   "st": [
+    "alcazprison:4"
+   ]
+  },
+  "95454": {
+   "name": "The Honor of the Kor'kron",
+   "hint": "Take it before the fight with Blazeroar."
+  },
+  "95483": {
+   "name": "Thrall Needs to Know",
+   "strip_at": true,
+   "giver": "Commander Folkar",
+   "src": "inside",
+   "srcSt": [
+    "alcazprison:4"
+   ]
+  },
+  "95263": {
+   "name": "Somber News",
+   "srcSt": [
+    "alcazprison:5"
+   ]
+  },
+  "96369": {
+   "name": "Bad News for Folkar",
+   "srcSt": [
+    "alcazprison:5"
+   ]
+  },
+  "96335": {
+   "name": "The Man in the Iron Chains",
+   "hint": "Take this before you kill The Questioner: his key opens the cell. Mason waits at the entrance.",
+   "srcSt": [
+    "alcazprison:7"
+   ]
+  },
+  "95647": {
+   "name": "Lost in the Thicket Things",
+   "st": [
+    "excavationsite:4",
+    "excavationsite:6"
+   ],
+   "hint": "He is on the platform before the Relic Guardian."
+  },
+  "95809": {
+   "name": "Heartwoven",
+   "srcSt": [
+    "excavationsite:4"
+   ]
+  },
+  "98423": {
+   "name": "The Treaty of Understanding",
+   "srcSt": [
+    "hallofthanes:4"
+   ],
+   "hint": "It is a tablet in the vault by the last boss."
+  },
+  "92066": {
+   "name": "The Twin Bears",
+   "st": [
+    "blackmawhold:6",
+    "blackmawhold:8"
+   ],
+   "hint": "One totem lies near each of these bosses."
+  },
+  "4123": {
+   "name": "The Heart of the Mountain",
+   "st": [
+    "blackrockdepths:22"
+   ]
+  },
+  "4083": {
+   "name": "The Spectral Chalice",
+   "st": [
+    "blackrockdepths:18"
+   ],
+   "hint": "For miners with 230 Mining. Talk to Gloom'rel before the fight starts, then use the chalice.",
+   "srcSt": [
+    "blackrockdepths:18"
+   ],
+   "task": "Bring 2 Star Rubies, 20 Gold Bars and 10 Truesilver Bars."
+  },
+  "4729": {
+   "name": "Kibler's Exotic Pets",
+   "st": [
+    "lowerblackrock:12"
+   ],
+   "hint": "Use the cage before your group kills all the pups."
+  },
+  "4862": {
+   "name": "En-Ay-Es-Tee-Why",
+   "st": [
+    "lowerblackrock:7"
+   ],
+   "hint": "Kill Smolderweb first, then pick up the eggs around her."
+  },
+  "4788": {
+   "name": "The Final Tablets",
+   "st": [
+    "lowerblackrock:4",
+    "lowerblackrock:6"
+   ],
+   "hint": "One tablet lies near each of these bosses."
+  },
+  "4981": {
+   "name": "Operative Bijou",
+   "st": [
+    "lowerblackrock:5"
+   ]
+  },
+  "4982": {
+   "name": "Bijou's Belongings",
+   "st": [
+    "lowerblackrock:4"
+   ],
+   "hint": "Look for small boxes past Voone."
+  },
+  "5001": {
+   "name": "Bijou's Belongings",
+   "st": [
+    "lowerblackrock:4"
+   ],
+   "hint": "Look for small boxes past Voone."
+  },
+  "8966": {
+   "name": "The Left Piece of Lord Valthalak's Amulet",
+   "at": [
+    1428,
+    32.3,
+    25.9
+   ],
+   "zone": "Burning Steppes",
+   "toAt": [
+    1428,
+    32.3,
+    25.9
+   ],
+   "st": [
+    "lowerblackrock:4"
+   ]
+  },
+  "8989": {
+   "name": "The Right Piece of Lord Valthalak's Amulet",
+   "at": [
+    1428,
+    32.3,
+    25.9
+   ],
+   "zone": "Burning Steppes",
+   "toAt": [
+    1428,
+    32.3,
+    25.9
+   ],
+   "st": [
+    "lowerblackrock:4"
+   ]
+  },
+  "4867": {
+   "name": "Urok Doomhowl",
+   "hint": "Warosh walks near the first bridge. You need the Roughshod Pike, past the second bridge, and Omokk's head."
+  },
+  "4742": {
+   "name": "Seal of Ascension",
+   "toIn": true,
+   "hint": "Vaelan wears a disguise: Scarshield Infiltrator. He stands on the ledge by the first bridge.",
+   "srcSt": [
+    "lowerblackrock:16"
+   ]
+  },
+  "4734": {
+   "name": "Egg Freezing",
+   "st": [
+    "upperblackrock:2"
+   ]
+  },
+  "4735": {
+   "name": "Egg Collection",
+   "st": [
+    "upperblackrock:2"
+   ]
+  },
+  "5166": {
+   "name": "Breastplate of the Chromatic Flight",
+   "st": [
+    "upperblackrock:5"
+   ],
+   "work": "outside"
+  },
+  "5167": {
+   "name": "Legplates of the Chromatic Defier",
+   "st": [
+    "upperblackrock:5"
+   ],
+   "work": "outside"
+  },
+  "5526": {
+   "name": "Shards of the Felvine",
+   "st": [
+    "diremaul_east:6"
+   ],
+   "hint": "The Felvine in Alzzin's room opens once he is dead."
+  },
+  "8967": {
+   "name": "The Left Piece of Lord Valthalak's Amulet",
+   "at": [
+    1428,
+    32.3,
+    25.9
+   ],
+   "zone": "Burning Steppes",
+   "toAt": [
+    1428,
+    32.3,
+    25.9
+   ],
+   "st": [
+    "diremaul_east:6"
+   ]
+  },
+  "8990": {
+   "name": "The Right Piece of Lord Valthalak's Amulet",
+   "at": [
+    1428,
+    32.3,
+    25.9
+   ],
+   "zone": "Burning Steppes",
+   "toAt": [
+    1428,
+    32.3,
+    25.9
+   ],
+   "st": [
+    "diremaul_east:6"
+   ]
+  },
+  "1193": {
+   "name": "A Broken Trap",
+   "st": [
+    "diremaul_north:4"
+   ],
+   "work": "outside",
+   "hint": "The mended trap holds Guard Slip'kik, so nobody has to kill him."
+  },
+  "7703": {
+   "name": "Unfinished Gordok Business",
+   "st": [
+    "diremaul_west:7"
+   ],
+   "hint": "He only gives it to you in the Gordok ogre suit, or after a tribute run."
+  },
+  "5528": {
+   "name": "The Gordok Taste Test",
+   "hint": "Leave him alive. He only offers it once King Gordok is dead."
+  },
+  "7461": {
+   "name": "The Madness Within",
+   "hint": "She stands on the upper bridge."
+  },
+  "7877": {
+   "name": "The Treasure of the Shen'dralar",
+   "hint": "The chest is under the ramp in the Athenaeum."
+  },
+  "98830": {
+   "name": "The Broken Glaive",
+   "src": "drop",
+   "itemName": "Tortheldrin's Broken Glaive",
+   "drops": "Prince Tortheldrin",
+   "srcSt": [
+    "diremaul_west:7"
+   ],
+   "srcGuess": true
+  },
+  "99027": {
+   "name": "A Kingly Tribute",
+   "st": [
+    "diremaul_north:7"
+   ]
+  },
+  "99030": {
+   "name": "A Kingly Tribute",
+   "st": [
+    "diremaul_north:7"
+   ]
+  },
+  "99033": {
+   "name": "A Kingly Tribute",
+   "st": [
+    "diremaul_north:7"
+   ]
+  },
+  "5122": {
+   "name": "The Medallion of Faith",
+   "st": [
+    "stratholme:6"
+   ],
+   "hint": "It is in the strongbox behind Malor. Aurius lies in the chapel on the undead side."
+  },
+  "5125": {
+   "name": "Aurius' Reckoning",
+   "st": [
+    "stratholme:19"
+   ],
+   "hint": "Once he has the medallion, Aurius joins your fight with the Baron. Talk to him after it."
+  },
+  "5848": {
+   "name": "Of Love and Family",
+   "st": [
+    "stratholme:9"
+   ]
+  },
+  "5213": {
+   "name": "The Active Agent",
+   "st": [
+    "stratholme:12",
+    "stratholme:14",
+    "stratholme:16"
+   ],
+   "hint": "Look inside their ziggurats."
+  },
+  "5262": {
+   "name": "The Truth Comes Crashing Down",
+   "hint": "Do The Archivist first. Balnazzar only drops his head for you after that."
+  },
+  "5463": {
+   "name": "Menethil's Gift",
+   "st": [
+    "stratholme:19"
+   ]
+  },
+  "5464": {
+   "name": "Menethil's Gift",
+   "srcSt": [
+    "stratholme:19"
+   ]
+  },
+  "8968": {
+   "name": "The Left Piece of Lord Valthalak's Amulet",
+   "at": [
+    1428,
+    32.3,
+    25.9
+   ],
+   "zone": "Burning Steppes",
+   "toAt": [
+    1428,
+    32.3,
+    25.9
+   ],
+   "st": [
+    "stratholme:10"
+   ]
+  },
+  "8991": {
+   "name": "The Right Piece of Lord Valthalak's Amulet",
+   "at": [
+    1428,
+    32.3,
+    25.9
+   ],
+   "zone": "Burning Steppes",
+   "toAt": [
+    1428,
+    32.3,
+    25.9
+   ],
+   "st": [
+    "stratholme:10"
+   ]
+  },
+  "8945": {
+   "name": "Dead Man's Plea",
+   "st": [
+    "stratholme:19"
+   ],
+   "toIn": true,
+   "hint": "Enter by the service gate. You have 45 minutes to reach the Baron."
+  },
+  "7647": {
+   "name": "Judgment and Redemption",
+   "st": [
+    "scholomance:3"
+   ]
+  },
+  "7668": {
+   "name": "The Darkreaver Menace",
+   "st": [
+    "scholomance:3"
+   ]
+  },
+  "8258": {
+   "name": "The Darkreaver Menace",
+   "st": [
+    "scholomance:3"
+   ]
+  },
+  "97169": {
+   "name": "The Darkreaver Menace",
+   "st": [
+    "scholomance:3"
+   ],
+   "hint": "In Rattlegore's basement, once he is dead."
+  },
+  "97185": {
+   "name": "Justice and Retribution",
+   "st": [
+    "scholomance:3"
+   ],
+   "hint": "In Rattlegore's basement, once he is dead."
+  },
+  "5341": {
+   "name": "Barov Family Fortune",
+   "hint": "Southshore: great hall. Tarren Mill: past the Chamber of Summoning. Brill: Ras Frostwhisper's lab. Caer Darrow: by Lord Barov."
+  },
+  "5343": {
+   "name": "Barov Family Fortune",
+   "hint": "Southshore: great hall. Tarren Mill: past the Chamber of Summoning. Brill: Ras Frostwhisper's lab. Caer Darrow: by Lord Barov."
+  },
+  "93314": {
+   "name": "The Gods of the Summit",
+   "src": "inside",
+   "toIn": true
+  },
+  "99600": {
+   "name": "The Darkness Below",
+   "src": "inside",
+   "toIn": true
+  },
+  "99602": {
+   "name": "The Wild King Must Die",
+   "src": "inside",
+   "st": [
+    "hyjalsummit:13"
+   ],
+   "toIn": true,
+   "hint": "The Wild King is Valdrus Blackthorne."
+  },
+  "4264": {
+   "name": "A Crumpled Up Note",
+   "drops": "any dwarf",
+   "any_monster": true
+  },
+  "704": {
+   "name": "Agmond's Fate",
+   "hint": "In the tunnels, before the portal.",
+   "porch": true
+  },
+  "709": {
+   "name": "Solution to Doom",
+   "hint": "In the tunnels, before the portal.",
+   "porch": true
+  },
+  "722": {
+   "name": "Amulet of Secrets",
+   "hint": "In the tunnels, before the portal.",
+   "porch": true
+  },
+  "17": {
+   "name": "Uldaman Reagent Run",
+   "hint": "In the tunnels, before the portal.",
+   "porch": true
+  },
+  "2202": {
+   "name": "Uldaman Reagent Run",
+   "hint": "In the tunnels, before the portal.",
+   "porch": true
+  },
+  "2418": {
+   "name": "Power Stones",
+   "work": "both",
+   "hint": "The dwarves before the portal drop them too."
+  },
+  "2283": {
+   "name": "Necklace Recovery",
+   "work": "both",
+   "hint": "The dwarves before the portal drop it too."
+  },
+  "1139": {
+   "name": "The Lost Tablets of Will",
+   "st": [
+    "uldaman:6"
+   ]
+  },
+  "2284": {
+   "name": "Necklace Recovery, Take 2",
+   "st": [
+    "uldaman:2"
+   ],
+   "hint": "The remains lie near Revelosh."
+  },
+  "2200": {
+   "name": "Back to Uldaman",
+   "st": [
+    "uldaman:2"
+   ],
+   "hint": "The remains lie near Revelosh."
+  },
+  "2948": {
+   "name": "Gnome Improvement",
+   "work": "none"
+  },
+  "2950": {
+   "name": "Nogg's Ring Redo",
+   "work": "none"
+  },
+  "2922": {
+   "name": "Save Techbot's Brain!",
+   "hint": "Techbot stands by the door before the portal.",
+   "porch": true
+  },
+  "2930": {
+   "name": "Data Rescue",
+   "work": "both",
+   "hint": "The white card and the first machine are before the portal, the next machines inside."
+  },
+  "2945": {
+   "name": "Grime-Encrusted Ring",
+   "hint": "It costs 3 silver."
+  },
+  "2904": {
+   "name": "A Fine Mess",
+   "hint": "Kernobee is in the Dormitory. Walk him out to the exit."
+  },
+  "2841": {
+   "name": "Rig Wars",
+   "st": [
+    "gnomeregan:6"
+   ],
+   "hint": "Loot Thermaplugg, then open the safe behind him."
+  },
+  "2843": {
+   "name": "Gnomer-gooooone!",
+   "hint": "After this, Scooty's teleporter takes you to Gnomeregan's door and back."
+  },
+  "1051": {
+   "name": "Vorrel's Revenge",
+   "hint": "Nancy Vishas has the ring. She is elite, in the house by Lordamere Lake, Alterac Mountains 31, 32."
+  },
+  "1221": {
+   "name": "Blueleaf Tubers",
+   "work": "inside",
+   "task": "Take a crate, a command stick and the manual beside Mebok. Inside, open the crate and let the gopher dig up 6 Blueleaf Tubers."
+  },
+  "1142": {
+   "name": "Mortality Wanes",
+   "srcSt": [
+    "razorfenkraul:9"
+   ],
+   "hint": "Heralath is near Willix, past Charlga."
+  },
+  "1109": {
+   "name": "Going, Going, Guano!",
+   "st": [
+    "razorfenkraul:7"
+   ],
+   "hint": "The bats in Agathelos' cave drop it."
+  },
+  "6521": {
+   "name": "An Unholy Alliance",
+   "hint": "Malcin is outside, before the portal. He can stand in several places.",
+   "porch": true
+  },
+  "5725": {
+   "name": "The Power to Destroy...",
+   "hint": "Searing Blade Cultists and Warlocks drop them."
+  },
+  "6563": {
+   "name": "The Essence of Aku'Mai",
+   "hint": "They grow on the tunnel walls before the portal.",
+   "porch": true
+  },
+  "1654": {
+   "name": "The Test of Righteousness",
+   "hint": "The hammer is in Shadowfang's stables. The lumber is on the Goblin Woodcarvers in the Deadmines."
+  },
+  "168": {
+   "name": "Collecting Memories",
+   "hint": "In the mine, before the portal.",
+   "porch": true
+  },
+  "167": {
+   "name": "Oh Brother...",
+   "hint": "The foreman is in a side cave of the mine, before the portal.",
+   "porch": true
+  },
+  "959": {
+   "name": "Trouble at the Docks",
+   "hint": "Mad Magglish hides in the cave, near the portal.",
+   "porch": true
+  },
+  "962": {
+   "name": "Serpentbloom",
+   "work": "both",
+   "hint": "They grow in the cave, before the portal and inside."
+  },
+  "1486": {
+   "name": "Deviate Hides",
+   "hint": "Nalpak stands on a ledge above the cave's mouth."
+  },
+  "1487": {
+   "name": "Deviate Eradication",
+   "hint": "Ebru stands on a ledge above the cave's mouth."
+  },
+  "1113": {
+   "name": "Hearts of Zeal",
+   "hint": "Scarlet humans drop them, in every wing."
+  },
+  "1050": {
+   "name": "Mythology of the Titans",
+   "hint": "On the floor by the benches, in the Library."
+  },
+  "1049": {
+   "name": "Compendium of the Fallen",
+   "hint": "A book in the Library."
+  },
+  "1160": {
+   "name": "Test of Lore",
+   "hint": "A book in the Library."
+  },
+  "1951": {
+   "name": "Rituals of Power",
+   "hint": "A book in the Library."
+  },
+  "2865": {
+   "name": "Scarab Shells",
+   "task": "Bring 5 Uncracked Scarab Shells to Tran'rek in Gadgetzan."
+  },
+  "2770": {
+   "name": "Gahz'rilla",
+   "hint": "One of you needs the Mallet of Zul'Farrak. Make it first, at Jintha'Alor in the Hinterlands."
+  },
+  "2936": {
+   "name": "The Spider God",
+   "st": [
+    "zulfarrak:2"
+   ],
+   "hint": "The tablet stands near Theka."
+  },
+  "7067": {
+   "name": "The Pariah's Instructions",
+   "work": "both",
+   "hint": "The amulet drops off the Nameless Prophet, before the portal. Three of the five khans are out there too."
+  },
+  "7068": {
+   "name": "Shadowshard Fragments",
+   "hint": "The rock elementals before the portal drop them, on the purple side.",
+   "porch": true
+  },
+  "7070": {
+   "name": "Shadowshard Fragments",
+   "hint": "The rock elementals before the portal drop them, on the purple side.",
+   "porch": true
+  },
+  "7029": {
+   "name": "Vyletongue Corruption",
+   "hint": "Fill the vial at the orange pool, before the portal."
+  },
+  "7041": {
+   "name": "Vyletongue Corruption",
+   "hint": "Fill the vial at the orange pool, before the portal."
+  },
+  "7028": {
+   "name": "Twisted Evils",
+   "hint": "Almost everything in there drops them."
+  },
+  "96776": {
+   "name": "An'she's Radiance",
+   "st": [
+    "maraudon:6"
+   ],
+   "hint": "Look behind Landslide."
+  },
+  "93404": {
+   "name": "Rot and Regret",
+   "work": "both",
+   "hint": "The water is at a geyser near Rotgrip. Use it on the burning tree by Woodwyrd."
+  },
+  "8413": {
+   "name": "Da Voodoo",
+   "hint": "From the six trolls on the balconies.",
+   "st": [
+    "sunkentemple:9"
+   ]
+  },
+  "8418": {
+   "name": "Forging the Mightstone",
+   "hint": "From the six trolls on the balconies.",
+   "st": [
+    "sunkentemple:9"
+   ]
+  },
+  "8422": {
+   "name": "Trolls of a Feather",
+   "hint": "From the six trolls on the balconies.",
+   "st": [
+    "sunkentemple:9"
+   ]
+  },
+  "8425": {
+   "name": "Voodoo Feathers",
+   "hint": "From the six trolls on the balconies.",
+   "st": [
+    "sunkentemple:9"
+   ]
+  },
+  "1445": {
+   "name": "The Temple of Atal'Hakkar",
+   "work": "both",
+   "hint": "The trolls in the outer temple drop them too."
+  },
+  "82062": {
+   "name": "Ever After",
+   "hint": "On a narrow ledge under the bridge north of the Shrine of Thaurissan. Jump from the left brazier."
+  },
+  "5518": {
+   "name": "The Gordok Ogre Suit",
+   "hint": "The tannin is in a basket upstairs, after the first ramp."
+  },
+  "7487": {
+   "name": "Attunement to the Core",
+   "hint": "The fragment lies by the Molten Core portal, deep in Blackrock Depths."
+  },
+  "4241": {
+   "name": "Marshal Windsor",
+   "st": [
+    "blackrockdepths:4"
+   ],
+   "hint": "He is in the cells by Gerstahn. She drops the key."
+  },
+  "3981": {
+   "name": "Commander Gor'shak",
+   "st": [
+    "blackrockdepths:4"
+   ],
+   "hint": "He is in the cells by Gerstahn. She drops the key."
+  },
+  "4341": {
+   "name": "Kharan Mighthammer",
+   "st": [
+    "blackrockdepths:4"
+   ],
+   "hint": "He is in the cells by Gerstahn. She drops the key."
+  },
+  "92343": {
+   "name": "Get to the Roots of It",
+   "hint": "The roots grow on the cave walls."
+  },
+  "92344": {
+   "name": "Get to the Roots of It",
+   "hint": "The roots grow on the cave walls."
+  },
+  "92456": {
+   "name": "A Green Sample",
+   "hint": "In Runeweaver Square."
+  },
+  "96987": {
+   "name": "Opportunistic Education",
+   "hint": "In the building left of the Citadel's stairs."
+  },
+  "93680": {
+   "name": "Key to the City",
+   "hint": "The key is in the warden's footlocker in the Lordamere Internment Camp."
+  },
+  "95772": {
+   "name": "Songblade Search",
+   "hint": "He lies in a tent at the Lost Dig Site.",
+   "st": [
+    "excavationsite:5"
+   ]
+  },
+  "95789": {
+   "name": "Shady Saltseers",
+   "st": [
+    "drownedcity:6"
+   ]
+  },
+  "92415": {
+   "name": "Remember That I Love You",
+   "src": "drop",
+   "item": 251270,
+   "itemName": "Blood-Stained Parchment",
+   "drops": "Edward Heartweaver's body",
+   "srcSt": [
+    "ruinsoflordaeron:6"
+   ],
+   "srcGuess": true
+  },
+  "95189": {
+   "name": "Crest of Lordaeron",
+   "hint": "It lies in a different place each run."
+  },
+  "95204": {
+   "name": "Crest of Lordaeron",
+   "hint": "It lies in a different place each run."
+  },
+  "97291": {
+   "name": "Unending Torment",
+   "hint": "All in Undercity: Tawny Grisette, the Blisterweed near 54, 49, and Ezekiel Graves."
+  },
+  "95790": {
+   "name": "Digestible Research",
+   "giver": "Something at the camp by the pond",
+   "src": "inside",
+   "hint": "Ravasaurs drop the pages."
+  },
+  "95926": {
+   "name": "The Dark Crystal",
+   "hint": "On the ground by the big Achromatic Crystal."
+  },
+  "97049": {
+   "name": "Essence of Seeping Slimes",
+   "hint": "The slimes are in the tar pits."
+  },
+  "94973": {
+   "name": "Krol'dok Moulding",
+   "hint": "Have 4 Thick Leather and 12 Iron Bars ready for the next quest."
+  },
+  "94980": {
+   "name": "Krol'dok Moulding",
+   "hint": "Have 4 Thick Leather and 12 Iron Bars ready for the next quest."
+  },
+  "96403": {
+   "name": "Important Heirlooms",
+   "work": "both",
+   "hint": "Look inside too. They are easy to miss."
+  },
+  "96337": {
+   "name": "More Valuable Than Gold",
+   "hint": "Upstairs in the inn in Moonbrook, under a loose floorboard."
+  },
+  "96334": {
+   "name": "Blood Red Bandanas",
+   "hint": "The human guards in the prison drop them."
+  },
+  "1199": {
+   "name": "Twilight Falls",
+   "hint": "The Twilight cultists drop them."
+  },
+  "1275": {
+   "name": "Researching the Corruption",
+   "hint": "Fallenroot satyrs and Blackfathom naga drop them."
+  },
+  "971": {
+   "name": "Knowledge in the Deeps",
+   "hint": "It is in the Pitted Iron Chest."
+  },
+  "1491": {
+   "name": "Smart Drinks",
+   "hint": "The ectoplasms drop it."
+  },
+  "4143": {
+   "name": "Haze of Evil",
+   "hint": "The worms, lurkers and oozes have it."
+  },
+  "4146": {
+   "name": "Zapper Fuel",
+   "hint": "The worms, lurkers and oozes have it."
+  },
+  "80411": {
+   "name": "The Talisman of Kazdor",
+   "hint": "It is in the Spellbound War Chest."
+  },
+  "78676": {
+   "name": "The Eye of Bhossca",
+   "hint": "It is in the Padlocked Reliquary."
+  },
+  "95788": {
+   "name": "Magics of the Drowned City",
+   "hint": "Risen Sentries and Profane Necromancers drop them."
+  },
+  "2924": {
+   "name": "Essential Artificials",
+   "hint": "Take them out of the Artificial Extrapolators."
+  },
+  "2962": {
+   "name": "The Only Cure is More Green Glow",
+   "hint": "The irradiated slimes and horrors have it."
+  },
+  "7581": {
+   "name": "The Prison's Bindings",
+   "hint": "The satyrs in the east wing drop it."
+  },
+  "4764": {
+   "name": "Doomrigger's Clasp",
+   "hint": "It is in Doomrigger's Coffer."
+  },
+  "92067": {
+   "name": "Feeding Time!",
+   "hint": "The Blackmaw furbolgs drop it."
+  },
+  "7201": {
+   "name": "The Last Element",
+   "hint": "Golems and fire elementals drop them."
+  },
+  "5525": {
+   "name": "Free Knot!",
+   "hint": "The Gordok ogres drop the key."
+  },
+  "1740": {
+   "name": "The Orb of Soran'ruk",
+   "hint": "Twilight Acolytes drop three of them, Shadowfang Darksouls the large one."
+  },
+  "4001": {
+   "name": "What Is Going On?",
+   "srcSt": [
+    "blackrockdepths:4"
+   ],
+   "st": [
+    "blackrockdepths:4"
+   ],
+   "hint": "Kharan is in the cells by Gerstahn."
+  },
+  "3982": {
+   "name": "What Is Going On?",
+   "srcSt": [
+    "blackrockdepths:4"
+   ]
+  },
+  "4242": {
+   "name": "Abandoned Hope",
+   "srcSt": [
+    "blackrockdepths:4"
+   ]
+  },
+  "4342": {
+   "name": "Kharan's Tale",
+   "srcSt": [
+    "blackrockdepths:4"
+   ]
+  },
+  "4361": {
+   "name": "The Bearer of Bad News",
+   "srcSt": [
+    "blackrockdepths:4"
+   ]
+  },
+  "4282": {
+   "name": "A Shred of Hope",
+   "srcSt": [
+    "blackrockdepths:4"
+   ]
+  },
+  "4322": {
+   "name": "Jail Break!",
+   "srcSt": [
+    "blackrockdepths:4"
+   ]
+  },
+  "7498": {
+   "name": "Garona: A Study on Stealth and Treachery",
+   "drops": "any boss",
+   "any_monster": true
+  },
+  "7499": {
+   "name": "Codex of Defense",
+   "drops": "any boss",
+   "any_monster": true
+  },
+  "7500": {
+   "name": "The Arcanist's Cookbook",
+   "drops": "any boss",
+   "any_monster": true
+  },
+  "7501": {
+   "name": "The Light and How To Swing It",
+   "drops": "any boss",
+   "any_monster": true
+  },
+  "7502": {
+   "name": "Harnessing Shadows",
+   "drops": "any boss",
+   "any_monster": true
+  },
+  "7503": {
+   "name": "The Greatest Race of Hunters",
+   "drops": "any boss",
+   "any_monster": true
+  },
+  "7504": {
+   "name": "Holy Bologna: What the Light Won't Tell You",
+   "drops": "any boss",
+   "any_monster": true
+  },
+  "7505": {
+   "name": "Frost Shock and You",
+   "drops": "any boss",
+   "any_monster": true
+  },
+  "7506": {
+   "name": "The Emerald Dream...",
+   "drops": "any boss",
+   "any_monster": true
+  },
+  "7507": {
+   "name": "Nostro's Compendium",
+   "drops": "any boss",
+   "any_monster": true
+  },
+  "8961": {
+   "name": "Three Kings of Flame",
+   "at": [
+    1428,
+    32.3,
+    25.9
+   ],
+   "zone": "Burning Steppes",
+   "toAt": [
+    1428,
+    32.3,
+    25.9
+   ]
+  },
+  "8969": {
+   "name": "The Left Piece of Lord Valthalak's Amulet",
+   "at": [
+    1428,
+    32.3,
+    25.9
+   ],
+   "zone": "Burning Steppes",
+   "toAt": [
+    1428,
+    32.3,
+    25.9
+   ]
+  },
+  "8992": {
+   "name": "The Right Piece of Lord Valthalak's Amulet",
+   "at": [
+    1428,
+    32.3,
+    25.9
+   ],
+   "zone": "Burning Steppes",
+   "toAt": [
+    1428,
+    32.3,
+    25.9
+   ]
+  },
+  "8995": {
+   "name": "Mea Culpa, Lord Valthalak",
+   "at": [
+    1428,
+    32.3,
+    25.9
+   ],
+   "zone": "Burning Steppes"
+  },
+  "96395": {
+   "name": "An Ancient Grudge",
+   "srcSt": [
+    "hallofthanes:5"
+   ]
+  },
+  "6626": {
+   "name": "A Host of Evil",
+   "porch": true
+  },
+  "1475": {
+   "name": "Into The Temple of Atal'Hakkar",
+   "porch": true
+  },
+  "3906": {
+   "name": "Disharmony of Flame",
+   "porch": true,
+   "task": "Kill Overmaster Pyron. He guards the quarry in Blackrock Mountain, before the portal."
+  },
+  "4262": {
+   "name": "Overmaster Pyron",
+   "porch": true,
+   "task": "Kill Overmaster Pyron. He guards the quarry in Blackrock Mountain, before the portal."
+  },
+  "5282": {
+   "name": "The Restless Souls",
+   "work": "inside",
+   "task": "Use Egan's Blaster on the ghosts in here, then once more on the soul that comes out. Free 15 Restless Souls."
+  },
+  "79946": {
+   "name": "A Brother In Need",
+   "st": [
+    "sm_cathedral:1"
+   ],
+   "hint": "Aeonas is in the room behind the altar, once Mograine and Whitemane are dead."
+  },
+  "79963": {
+   "name": "By The Light's Grace",
+   "src": "inside",
+   "srcSt": [
+    "sm_cathedral:1"
+   ]
+  },
+  "7631": {
+   "name": "Dreadsteed of Xoroth",
+   "st": [
+    "diremaul_west:5"
+   ],
+   "hint": "Kill Immol'thar first. You call the steed where he was held."
+  },
+  "9015": {
+   "name": "The Challenge",
+   "st": [
+    "blackrockdepths:7"
+   ],
+   "hint": "Use the banner in the Ring of Law before the fights start."
+  }
+ },
+ "wings": {
+  "diremaul_east": {
+   "7492": "Camp Mojache",
+   "7494": "Feathermoon Stronghold",
+   "5526": "Shards of the Felvine",
+   "5527": "A Reliquary of Purity",
+   "7581": "The Prison's Bindings",
+   "8967": "The Left Piece of Lord Valthalak's Amulet",
+   "8990": "The Right Piece of Lord Valthalak's Amulet"
+  },
+  "diremaul_west": {
+   "7631": "Dreadsteed of Xoroth",
+   "7877": "The Treasure of the Shen'dralar",
+   "98830": "The Broken Glaive"
+  },
+  "diremaul_north": {
+   "1193": "A Broken Trap",
+   "99027": "A Kingly Tribute",
+   "99030": "A Kingly Tribute",
+   "99033": "A Kingly Tribute"
+  },
+  "diremaul_west diremaul_north": {
+   "7481": "Elven Legends",
+   "7482": "Elven Legends",
+   "7483": "Libram of Rapidity",
+   "7484": "Libram of Focus",
+   "7485": "Libram of Protection",
+   "98685": "Libram of Binding",
+   "7508": "The Forging of Quel'Serrar",
+   "7509": "The Forging of Quel'Serrar",
+   "7649": "Enchanted Thorium Platemail: Volume I",
+   "7650": "Enchanted Thorium Platemail: Volume II",
+   "7651": "Enchanted Thorium Platemail: Volume III",
+   "8948": "Anthion's Old Friend",
+   "8949": "Falrin's Vendetta",
+   "8950": "The Instigator's Enchantment",
+   "9015": "The Challenge"
+  },
+  "sm_graveyard": {
+   "1051": "Vorrel's Revenge"
+  },
+  "sm_library": {
+   "1049": "Compendium of the Fallen",
+   "1050": "Mythology of the Titans",
+   "1160": "Test of Lore",
+   "1951": "Rituals of Power",
+   "96800": "Past Due"
+  },
+  "lowerblackrock": {
+   "4788": "The Final Tablets",
+   "5065": "The Lost Tablets of Mosh'aru",
+   "8181": "Confront Yeh'kinya",
+   "8182": "The Hand of Rastakhan",
+   "4729": "Kibler's Exotic Pets",
+   "4862": "En-Ay-Es-Tee-Why",
+   "4981": "Operative Bijou",
+   "4743": "Seal of Ascension",
+   "8966": "The Left Piece of Lord Valthalak's Amulet",
+   "8989": "The Right Piece of Lord Valthalak's Amulet",
+   "98325": "Blood and Thunder",
+   "5103": "Hot Fiery Death",
+   "5124": "Fiery Plate Gauntlets"
+  },
+  "upperblackrock": {
+   "4809": "Chillwind Horns",
+   "4907": "Tinkee Steamboil",
+   "4734": "Egg Freezing",
+   "4735": "Egg Collection",
+   "4764": "Doomrigger's Clasp",
+   "4765": "Delivery to Ridgewell",
+   "4766": "Mayara Brightwing",
+   "4768": "The Darkstone Tablet",
+   "4769": "Vivian Lagrave and the Darkstone Tablet",
+   "4941": "Eitrigg's Wisdom",
+   "5126": "Lorax's Tale",
+   "5161": "Wrath of the Blue Flight",
+   "5162": "Wrath of the Blue Flight",
+   "5164": "Catalogue of the Wayward",
+   "5166": "Breastplate of the Chromatic Flight",
+   "5167": "Legplates of the Chromatic Defier",
+   "6566": "What the Wind Carries",
+   "6567": "The Champion of the Horde",
+   "6568": "The Testament of Rexxar",
+   "6569": "Oculus Illusions",
+   "6570": "Emberstrife",
+   "6582": "The Test of Skulls, Scryer",
+   "6583": "The Test of Skulls, Somnus",
+   "6584": "The Test of Skulls, Chronalis",
+   "6585": "The Test of Skulls, Axtroz",
+   "6601": "Ascension...",
+   "7761": "Blackhand's Command",
+   "97883": "End of the Dark Horde"
+  }
+ },
+ "_how": "A note can also set right where the work is: `st` the stops it is done at (they replace the data's), `work` where the rest of it is (\"inside\", \"outside\", \"both\", \"none\"; with `st` and no `work` there is no rest), `porch` when ALL of its work is out here in front of the portal (the card at the door then says to do it first; not sure: leave it out), `any_monster` for a starting item that nearly any monster in there has, `srcGuess` for a start that is our own inference, `at` and `zone` for a spot the data has wrong, `to`, `toAt` and `toIn` for who takes it and where, `task` where the data's own words are wrong or say too little. Read by route/build_side.py, and by route/ties_in_place.py on the made file as it stands."
+}

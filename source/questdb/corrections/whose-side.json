@@ -1,0 +1,19 @@
+{
+ "_note": "Three people whose side the sources leave wrong or open. Loren Ravenlock (268044, Mount Hyjal) reads as Horde only because Horde players met them first; QuestieDB's recorded quests 98979, 98981 and 99039 come from Alliance players at the same person, and AllTheThings puts no side on any of the eighteen, so they serve both. Conquering the Island (98919) is the Horde's: its own words send you to Nizook Boof at The Merchant Coast, and every recording is a Horde player's (the Alliance has Conquering the Isles, 98918, at Brelinda McFarry). Venom Maws (96833) is the Alliance's: Quintus Wainworth attacks the Horde (EG Link, reaction 1), every recording is an Alliance player's, and the Horde has Farsight Guided (96830) from Thark Gorax beside them. The Horde's Mount Hyjal route had Venom Maws in it; those two rows are Farsight Guided now (route rows keep their numbers), handed in with the other one at Ortak Lomgok. A Cousin Abroad (92842) is the Alliance's for the same reason: it begins at Chillwind Camp and is handed in to Quintus Wainworth; the Horde's own is 97319 (Garush at the Bulwark, Thark Gorax).",
+ "npcs": {
+  "268044": {
+   "faction": "AH"
+  }
+ },
+ "quests": {
+  "96833": {
+   "faction": "A"
+  },
+  "98919": {
+   "faction": "H"
+  },
+  "92842": {
+   "faction": "A"
+  }
+ }
+}

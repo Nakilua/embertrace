@@ -1,0 +1,13 @@
+{
+ "about": "Burning Steppes, Horde. Few quests start here; Kargath (Badlands) feeds it.",
+ "notes": [
+  {
+   "after": "start",
+   "text": "Pick up Dreadmaul Rock at Kargath in Badlands on the way: Krom'Grul here follows it."
+  },
+  {
+   "after": "4808:accept",
+   "text": "Keep Felnok Steelspring in your log: you hand it in at Everlook, in Winterspring."
+  }
+ ]
+}

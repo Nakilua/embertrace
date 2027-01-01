@@ -1,0 +1,13 @@
+## Interface: 16001, 16002
+## Title: Embertrace Farming
+## Notes: Part of Embertrace, so keep it ticked. The Worth farming page: prices over time and what is worth your time, loaded only when you open it.
+## Author: Naki
+## Version: 0.50.410
+## X-License: GPL-3.0 (see LICENSE.txt and THIRD_PARTY.md)
+## LoadOnDemand: 1
+## Dependencies: NakisEmber
+
+FarmDrops.lua
+FarmData.lua
+FarmPage.lua
+FarmHouse.lua

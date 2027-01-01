@@ -1,0 +1,10 @@
+## Interface: 16001, 16002
+## Title: Embertrace Quest Areas
+## Notes: Part of Embertrace, so keep it ticked. Where each quest objective's mobs, drops and objects are (3025 quests, 55 maps), loaded only when the map asks.
+## Author: Naki
+## Version: 0.50.410
+## X-License: GPL-3.0 (see LICENSE.txt and THIRD_PARTY.md)
+## LoadOnDemand: 1
+
+Spawns_Quests.lua
+Spawns_Maps_1.lua

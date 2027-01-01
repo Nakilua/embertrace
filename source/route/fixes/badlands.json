@@ -1,0 +1,43 @@
+{
+ "about": "Badlands, Horde.",
+ "steps": {
+  "713:do:1": {
+   "text": "Coolant Heads Prevail: Frost Oil is made by alchemists. Buy it at the Auction House if you need to",
+   "made": true,
+   "why": "The arrow pointed at another map than the data. Frost Oil is a crafted item; its loot spots are stray drops on other maps. At the counters of banks, mailboxes and auction houses players' counts go up too, and the arrow went there. A made thing has no place.",
+   "pos": null
+  },
+  "714:do:1": {
+   "text": "Gyro... What?: a Gyrochronatom is made by engineers. Mazk Snipeshot in Booty Bay sometimes sells one, or buy it at the Auction House",
+   "made": true,
+   "why": "The arrow pointed far from the data. A crafted item; its loot spots are stray drops all over the world. At the counters of banks, mailboxes and auction houses players' counts go up too, and the arrow went there. A few engineering sellers have one now and then (cMaNGOS npc_vendor); Mazk is neutral.",
+   "pos": null
+  },
+  "782:do:1": {
+   "pos": [
+    1418,
+    12.6,
+    75.5
+   ],
+   "guess": [
+    "where"
+   ],
+   "why": "The arrow was far from the data. The Sign of the Earth has one spot in the data, at 12.6,75.5."
+  },
+  "716:do:1": {
+   "text": "Stone Is Better than Cloth: Patterned Bronze Bracers are made by blacksmiths. Buy them at the Auction House if you need to",
+   "pos": null,
+   "made": true,
+   "why": "At the counters of banks, mailboxes and auction houses players' counts go up too, and the arrow went there. Blacksmithing 95."
+  },
+  "793:do:1": {
+   "text": "Broken Alliances: free Blacklash and Hematus at the Seal of the Earth, then take Blacklash's Bindings and the Chains of Hematus",
+   "pos": [
+    1418,
+    81.7,
+    50.0
+   ],
+   "why": "The quest's own words: both are freed at the Seal of the Earth, where 795 is handed in."
+  }
+ }
+}
