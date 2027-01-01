@@ -10,8 +10,8 @@ I started building Embertrace because I feel that everyone deserves to have a ge
 
 **By hand**
 1. Close the game.
-2. Download the newest zip from Releases.
-3. Unzip it into `World of Warcraft\_forever_\Interface\AddOns`. You should see AddOns\NakisEmber. If you see one Embertrace folder instead, open it and move everything inside it up into AddOns. Keep every folder: together they are one addon.
+2. On this page, click the green Code button, then Download ZIP.
+3. Unzip it and open the folder inside. Copy every folder that starts with NakisEmber into `World of Warcraft\_forever_\Interface\AddOns`, so that you see AddOns\NakisEmber. Take all of them: together they are one addon.
 4. Start the game and log in. A small welcome shows you around. Later, `/ember` opens the book.
 
 ## What it does
